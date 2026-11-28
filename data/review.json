@@ -15,6 +15,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Abrocoma_cinerea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Abrothrix_andina": {
   "status": "approved",
   "reviewScore": 90,
@@ -391,6 +399,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Akodon_iniscatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Akodon_mollis": {
   "status": "approved",
   "reviewScore": 90,
@@ -575,6 +591,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Allactodipus_bobrinskii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Allenopithecus_nigroviridis": {
   "status": "approved",
   "reviewScore": 90,
@@ -614,6 +638,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27), passed on round 3 after corrections; reviewed by Claude against the reference photos and card"
+ },
+ "Allocricetulus_curtatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Allocricetulus_eversmanni": {
   "status": "approved",
@@ -1327,6 +1359,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Apodemus_ponticus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Apodemus_rusiges": {
   "status": "approved",
   "reviewScore": 90,
@@ -1366,6 +1406,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Apomys_insignis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Arabitragus_jayakari": {
   "status": "approved",
@@ -2408,6 +2456,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Berylmys_berdmorei": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Berylmys_bowersii": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -3615,6 +3671,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Casinycteris_argynnis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Casinycteris_campomaanensis": {
   "status": "approved",
   "reviewScore": 90,
@@ -4320,6 +4384,14 @@
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
  "Cerradomys_goytaca": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Cerradomys_langguthi": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -5039,6 +5111,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Chlorotalpa_sclateri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Chodsigoa_sodalis": {
   "status": "approved",
   "reviewScore": 90,
@@ -5511,6 +5591,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Colomys_goslingi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Condylura_cristata": {
   "status": "approved",
   "reviewScore": 90,
@@ -5943,6 +6031,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Crocidura_indochinensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Crocidura_lasiura": {
   "status": "approved",
   "reviewScore": 90,
@@ -5958,6 +6054,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Crocidura_lusitania": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Crocidura_malayana": {
   "status": "approved",
@@ -6127,6 +6231,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Crocidura_whitakeri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Crocidura_zarudnyi": {
   "status": "approved",
   "reviewScore": 90,
@@ -6134,6 +6246,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Crocidura_zimmermanni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
  },
  "Crocuta_crocuta": {
   "status": "approved",
@@ -6399,6 +6519,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Cryptotis_phillipsii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Cryptotis_pueblensis": {
   "status": "approved",
   "reviewScore": 90,
@@ -6408,6 +6536,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Cryptotis_soricinus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Cryptotis_squamipes": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -7031,6 +7167,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Dasymys_incomtus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Dasyphractus_vellerosus": {
   "status": "approved",
   "reviewScore": 90,
@@ -7583,6 +7727,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Desmomys_harringtoni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Diaemus_youngii": {
   "status": "approved",
   "reviewScore": 90,
@@ -7983,6 +8135,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Dobsonia_inermis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Dobsonia_magna": {
   "status": "approved",
   "reviewScore": 90,
@@ -8102,6 +8262,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Dremomys_ornatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Dremomys_pernyi": {
   "status": "approved",
@@ -8336,6 +8504,14 @@
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
  "Eligmodontia_dunaris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Eligmodontia_morgani": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -10191,6 +10367,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Gerbillus_pusillus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Gerbillus_pyramidum": {
   "status": "approved",
   "reviewScore": 90,
@@ -10528,6 +10712,14 @@
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
  "Gracilinanus_peruanus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Grammomys_cometes": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -11151,6 +11343,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Heteromys_nubicolens": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Heteromys_oresterus": {
   "status": "approved",
   "reviewScore": 90,
@@ -11623,6 +11823,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Hipposideros_sumbae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Hipposideros_swinhoei": {
   "status": "approved",
   "reviewScore": 90,
@@ -11640,6 +11848,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Hipposideros_turpis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Hipposideros_wollastoni": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -11744,6 +11960,14 @@
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
  "Holochilus_chacarius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Holochilus_nanus": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -11935,7 +12159,23 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Hylaeamys_tatei": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Hylaeamys_yunganus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Hylobates_abbotti": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -12054,6 +12294,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Hylomyscus_endorobae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Hylomyscus_simus": {
   "status": "approved",
@@ -13047,6 +13295,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Lasiurus_arequipae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Lasiurus_blossevillii": {
   "status": "approved",
   "reviewScore": 90,
@@ -13478,6 +13734,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Lepilemur_dorsalis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Lepilemur_edwardsi": {
   "status": "approved",
@@ -13966,6 +14230,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Liberiictis_kuhni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Lichonycteris_degener": {
   "status": "approved",
@@ -14703,6 +14975,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Macaca_siberu": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Macaca_silenus": {
   "status": "approved",
   "reviewScore": 90,
@@ -15143,6 +15423,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Marmosa_rapposa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Marmosa_robinsoni": {
   "status": "approved",
   "reviewScore": 90,
@@ -15246,6 +15534,22 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Marmosops_invictus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Marmosops_magdalenae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Marmosops_noctivagus": {
   "status": "approved",
@@ -16143,6 +16447,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Mesomys_leniceps": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Mesomys_stimulax": {
   "status": "approved",
   "reviewScore": 90,
@@ -16679,6 +16991,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Micronomus_norfolkensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Micronycteris_hirsuta": {
   "status": "approved",
   "reviewScore": 85,
@@ -16735,7 +17055,23 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Micronycteris_yatesi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Microryzomys_altissimus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Microryzomys_minutus": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -16792,6 +17128,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Microsciurus_similis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Microsciurus_simonsi": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -16887,6 +17231,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Microtus_guatemalensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Microtus_guentheri": {
   "status": "approved",
   "reviewScore": 90,
@@ -16934,6 +17286,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Microtus_majori": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Microtus_mexicanus": {
   "status": "approved",
@@ -17559,6 +17919,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Monodelphis_brevicaudata": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Monodelphis_dimidiata": {
   "status": "approved",
   "reviewScore": 90,
@@ -17624,6 +17992,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Monodelphis_ronaldi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Monodelphis_saci": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -17704,6 +18080,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Mops_brachypterus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Mops_bregullae": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -18167,6 +18551,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Murina_harrisoni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Murina_hilgendorfi": {
   "status": "approved",
   "reviewScore": 90,
@@ -18174,6 +18566,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Murina_huttonii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Murina_jaintiana": {
   "status": "approved",
@@ -18232,6 +18632,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Murina_suilla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Murina_tubinaris": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -19423,6 +19831,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Myotis_siligorensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Myotis_simus": {
   "status": "approved",
   "reviewScore": 90,
@@ -19871,6 +20287,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Neamblysomus_gunningi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Neamblysomus_julianae": {
   "status": "approved",
   "reviewScore": 90,
@@ -19886,6 +20310,22 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Necromys_urichi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Nectogale_elegans": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Nectomys_apicalis": {
   "status": "approved",
@@ -19983,6 +20423,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Neoeptesicus_innoxius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Neoeptesicus_taddeii": {
   "status": "approved",
   "reviewScore": 90,
@@ -20048,6 +20496,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Neomicroxus_bogotensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Neomicroxus_latebricola": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -20471,6 +20927,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Neotoma_melanura": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Neotoma_mexicana": {
   "status": "approved",
   "reviewScore": 90,
@@ -20584,6 +21048,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Nesokia_bunnii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Nesokia_indica": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -21615,6 +22087,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Ochotona_huanglongensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Ochotona_hyperborea": {
   "status": "approved",
   "reviewScore": 90,
@@ -21856,6 +22336,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Oecomys_speciosus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Oecomys_trinitatis": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -22567,6 +23055,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Oxymycterus_amazonicus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Oxymycterus_dasytrichus": {
   "status": "approved",
   "reviewScore": 90,
@@ -23006,6 +23502,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card; passed on round 2"
+ },
+ "Paratriaenops_furcula": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Paraxerus_alexandri": {
   "status": "approved",
@@ -23567,6 +24071,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Peromyscus_grandis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Peromyscus_gratus": {
   "status": "approved",
   "reviewScore": 90,
@@ -23574,6 +24086,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Peromyscus_gymnotis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Peromyscus_hooperi": {
   "status": "approved",
@@ -23888,6 +24408,14 @@
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Petaurillus_emiliae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Petaurillus_hosei": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -24783,6 +25311,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Phyllomys_lamarum": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Phyllomys_pattoni": {
   "status": "approved",
   "reviewScore": 90,
@@ -24983,6 +25519,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Piliocolobus_parmentieri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Piliocolobus_preussi": {
   "status": "approved",
   "reviewScore": 90,
@@ -25030,6 +25574,22 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Pipistrellus_hanaki": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Pipistrellus_hesperidus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Pipistrellus_kuhlii": {
   "status": "approved",
@@ -25799,6 +26359,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Poiana_leightoni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Poiana_richardsonii": {
   "status": "approved",
   "reviewScore": 90,
@@ -25928,6 +26496,14 @@
   "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
  },
  "Praomys_rostratus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Praomys_tullbergi": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -27879,6 +28455,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Rattus_sakeratensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Rattus_salocco": {
   "status": "approved",
   "reviewScore": 90,
@@ -28471,6 +29055,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Rhinolophus_denti": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Rhinolophus_eloquens": {
   "status": "approved",
   "reviewScore": 90,
@@ -28847,6 +29439,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Rhinolophus_stheno": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Rhinolophus_tatar": {
   "status": "approved",
   "reviewScore": 90,
@@ -29151,6 +29751,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Rhogeessa_minutilla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Rhogeessa_parvula": {
   "status": "approved",
   "reviewScore": 90,
@@ -29366,6 +29974,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Ruwenzorisorex_suncoides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Saccolaimus_flaviventris": {
   "status": "approved",
@@ -30175,6 +30791,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Scolomys_ucayalensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Scoteanax_rueppellii": {
   "status": "approved",
   "reviewScore": 90,
@@ -30855,6 +31479,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Sorex_arizonae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Sorex_bedfordiae": {
   "status": "approved",
   "reviewScore": 90,
@@ -30903,6 +31535,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Sorex_daphaenodon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
  "Sorex_dispar": {
   "status": "approved",
   "reviewScore": 90,
@@ -30910,6 +31550,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-28",
   "note": "drawn from the written description alone, no reference photo (2026-11-28); reviewed by Claude against the card only, more likely to contain mistakes"
+ },
+ "Sorex_emarginatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Sorex_fumeus": {
   "status": "approved",
@@ -32023,6 +32671,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Sundasciurus_fraterculus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Sundasciurus_hippurus": {
   "status": "approved",
   "reviewScore": 90,
@@ -32094,6 +32750,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Sundasciurus_samarensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Sundasciurus_tahan": {
   "status": "approved",
@@ -33223,6 +33887,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Thryonomys_gregorianus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Thryonomys_swinderianus": {
   "status": "approved",
   "reviewScore": 90,
@@ -34006,6 +34678,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27), passed on round 2 after corrections; reviewed by Claude against the reference photos and card"
+ },
+ "Tupaia_chrysogaster": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Tupaia_discolor": {
   "status": "approved",
