@@ -2639,6 +2639,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Castoria_angustidens": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Catagonus_wagneri": {
   "status": "approved",
   "reviewScore": 90,
@@ -11095,6 +11103,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Microtus_hartingi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Microtus_longicaudus": {
   "status": "approved",
   "reviewScore": 90,
@@ -12606,6 +12622,22 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Neoeptesicus_chiriquinus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Neoeptesicus_diminutus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Neoeptesicus_furinalis": {
   "status": "approved",
@@ -19302,6 +19334,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Sminthopsis_fuliginosa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Sminthopsis_leucopus": {
   "status": "approved",
