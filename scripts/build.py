@@ -181,10 +181,13 @@ def fetch(url, refresh=False, binary=False):
                         data = r.read()
                     break
                 except urllib.error.HTTPError as e:
-                    if attempt == 3 or e.code not in (429, 500, 502, 503, 504):
+                    retry_after = int(e.headers.get("Retry-After") or 0)
+                    # A server asking for more than two minutes (the Wikidata Query Service during an
+                    # outage asks for 1,000 s) is better skipped: callers have a fallback.
+                    if attempt == 3 or e.code not in (429, 500, 502, 503, 504) or retry_after > 120:
                         raise
                     # Throttled: wait as long as the server asks (Retry-After), at least 10 s.
-                    time.sleep(max(10, int(e.headers.get("Retry-After") or 0)) * (attempt + 1))
+                    time.sleep(max(10, retry_after) * (attempt + 1))
                 except Exception:  # noqa: BLE001 - retry any network error, then give up
                     if attempt == 3:
                         raise
@@ -278,12 +281,30 @@ def wikidata_ids(inat_ids, refresh):
         for i in range(0, len(inat_ids), 500):
             bindings += fetch(sparql_url(inat_ids[i:i + 500]), refresh)["results"]["bindings"]
     except Exception as e:  # noqa: BLE001 - Wikidata Query Service is down or rate-limiting: keep the IDs we had
-        print(f"Wikidata query failed ({e}); keeping the Wikidata/GBIF IDs from the last build", flush=True)
+        print(f"Wikidata query failed ({e}); keeping the Wikidata/GBIF IDs from the last build and looking up "
+              "the rest with the Wikidata API", flush=True)
         old = DATA / "species.json"
         for r in json.loads(old.read_text())["species"] if old.exists() else []:
             ids = {k: v for k, v in r["ids"].items() if k != "inaturalist"}
             if ids:
                 out[r["ids"]["inaturalist"]] = ids
+
+        def lookup(inat):
+            try:
+                qid = wikidata_item(inat, refresh)
+                if not qid:
+                    return inat, None
+                q = urllib.parse.urlencode({"action": "wbgetclaims", "entity": qid, "property": "P846", "format": "json"})
+                claims = fetch(f"{WIKIDATA_API}?{q}", refresh).get("claims", {}).get("P846", [])
+                gbif = next((c["mainsnak"]["datavalue"]["value"] for c in claims if c["mainsnak"].get("datavalue")), None)
+                return inat, {"wikidata": qid, "gbif": gbif}
+            except Exception:  # noqa: BLE001 - leave this species without IDs
+                return inat, None
+
+        with ThreadPoolExecutor(4) as pool:
+            for inat, ids in pool.map(lookup, [i for i in inat_ids if i not in out]):
+                if ids:
+                    out[inat] = ids
         return out
     for b in bindings:
         inat = int(b["inat"]["value"])
