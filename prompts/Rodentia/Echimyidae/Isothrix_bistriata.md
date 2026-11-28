@@ -29,7 +29,7 @@ This animal: Yellow-crowned Toró, Isothrix bistriata. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large arboreal spiny rat with a blunt rodent head and rounded ears; crown and forehead bright yellow-ochre, contrasting with darker cheeks; back dark brown to blackish brown with two clear darker lengthwise stripes running from the shoulders along the back; sides warm brown; underparts paler buff to greyish; eyes large and dark; whiskers long; feet broad with curved climbing claws; tail long, about as long as the head-and-body, densely hairy and brush-like, dark near the base and paler toward the tip.
 Difference from the most similar species (must be shown): has a bright yellow crown and two dark dorsal stripes; plain brush-tailed rat lacks the yellow crown and is more uniformly brown above
-(most similar: Isothrix pagurus).
+(most similar: Plain Toró, Isothrix pagurus).
 ```
 
 ## References

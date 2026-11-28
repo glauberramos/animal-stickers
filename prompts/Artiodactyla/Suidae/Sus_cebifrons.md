@@ -29,7 +29,7 @@ This animal: Visayan Warty Pig, Sus cebifrons. Draw the adult male boar with man
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: compact dark charcoal-brown wild pig with a high arched back; head large and wedge-shaped with a long blunt snout and round nostrils; three pairs of fleshy warts on the face, including large cheek warts below the eyes; pale whitish band across the bridge of the snout and cheeks; long black bristly mane from forehead over the shoulders and along the back, standing upright like a crest; short legs with black hooves; thin tail with a small tuft at the tip.
 Difference from the most similar species (must be shown): male has a taller black mane, obvious paired facial warts and a pale snout band; Philippine warty pig is usually browner with less extreme cresting and different pale facial striping
-(most similar: Sus philippensis).
+(most similar: Philippine Warty Pig, Sus philippensis).
 ```
 
 ## References

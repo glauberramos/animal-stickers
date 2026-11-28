@@ -29,7 +29,7 @@ This animal: Large Japanese Field Mouse, Apodemus speciosus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: medium-large field mouse with large rounded ears and large black eyes; upperparts rich reddish brown to orange-brown from head to rump; flanks warmer buff; belly and throat clean white with a sharp colour boundary; feet white; tail moderately furred and dark, shorter than the head-and-body length, about four fifths of body length, not tufted; slim pointed muzzle; long whiskers.
 Difference from the most similar species (must be shown): larger and heavier with a relatively shorter tail and richer reddish-brown back; small Japanese field mouse is smaller with a tail about as long as or longer than the body
-(most similar: Apodemus argenteus).
+(most similar: Small Japanese Field Mouse, Apodemus argenteus).
 ```
 
 ## References

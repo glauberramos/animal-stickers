@@ -29,7 +29,7 @@ This animal: Pink Fairy Armadillo, Chlamyphorus truncatus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: tiny hand-length armadillo; rose-pink flexible shell over the back with many narrow bands; shell does not cover the white furry sides; dense silky white fur on face, belly and flanks; blunt squared vertical pink rump shield; tiny black eyes; small rounded ears; shovel-like forefeet with oversized pale claws; thin tail tucked beneath the body and shorter than the shell.
 Difference from the most similar species (must be shown): smaller, brighter pink and more delicate, with exposed silky white side fur and a sharply truncated vertical rump shield; Calyptophractus retusus is larger, yellower and more completely armored
-(most similar: Calyptophractus retusus).
+(most similar: Greater Fairy Armadillo, Calyptophractus retusus).
 ```
 
 ## References

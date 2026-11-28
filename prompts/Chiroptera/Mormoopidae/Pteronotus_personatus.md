@@ -29,7 +29,7 @@ This animal: Wagner's Lesser Mustached Bat, Pteronotus personatus. Draw the adul
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small mustached bat with slim brown to orange-brown body; narrow long wings; face plain without a noseleaf; upper lip covered by bristly moustache-like folds and small warts; muzzle pointed; ears triangular and separate, about as long as the muzzle; tail enclosed in the tail membrane with the tip projecting slightly beyond it; back furred, not naked; overall delicate, lesser mustached shape.
 Difference from the most similar species (must be shown): smaller and slimmer with a more delicate face and ears; Pteronotus parnellii is larger and heavier-headed with broader ears and a bulkier mustached face
-(most similar: Pteronotus parnellii).
+(most similar: Parnell's Common Mustached Bat, Pteronotus parnellii).
 ```
 
 ## References

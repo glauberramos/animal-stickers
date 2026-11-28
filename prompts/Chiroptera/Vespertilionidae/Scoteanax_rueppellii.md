@@ -29,7 +29,7 @@ This animal: Greater Broad-nosed Bat, Scoteanax rueppellii. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: large robust broad-nosed bat; body fur dark chocolate-brown to reddish brown, slightly paler on the belly; head broad with a short wide muzzle and swollen cheeks; no nose leaf and no facial stripes; ears short, broad and rounded-triangular, set apart on the head; tragus short and curved; wings broad and dark brown; tail enclosed in the tail membrane, with the tail membrane stretched between the hind legs.
 Difference from the most similar species (must be shown): much larger and heavier-headed, with a broader muzzle and darker reddish-brown fur; little broad-nosed bat is smaller and finer-faced
-(most similar: Scotorepens greyii).
+(most similar: Little Broad-nosed Bat, Scotorepens greyii).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This animal: Sooty Moustached Bat, Pteronotus quadridens. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: very small sooty-brown moustached bat; back fully furred, not naked; short narrow muzzle with stiff pale moustache hairs along the lips; no nose leaf; large funnel-shaped ears; dark narrow wings; broad tail membrane with a tiny tail tip protruding.
 Difference from the most similar species (must be shown): much smaller and darker sooty brown; face is short and delicate, not the larger robust Parnell's moustached bat
-(most similar: Pteronotus parnellii).
+(most similar: Parnell's Common Mustached Bat, Pteronotus parnellii).
 ```
 
 ## References

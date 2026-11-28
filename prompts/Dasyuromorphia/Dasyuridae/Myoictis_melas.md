@@ -29,7 +29,7 @@ This animal: Three-striped Dasyure, Myoictis melas. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small New Guinea marsupial carnivore with a slim weasel-like body; blackish-brown head, legs and underside; three clear pale buff to orange stripes running lengthwise from shoulders to rump, one down the spine and one along each side of the back; narrow pointed muzzle; small rounded ears; dark eyes; long hairy tail about the same length as the body, dark brown to black and only slightly bushy; short legs with small clawed feet.
 Difference from the most similar species (must be shown): draw exactly three pale lengthwise back stripes on a dark animal; Wallace's dasyure is often shown with a different striped pattern and paler, more mottled sides
-(most similar: Myoictis wallacii).
+(most similar: Wallace's Three-striped Dasyure, Myoictis wallacii).
 ```
 
 ## References

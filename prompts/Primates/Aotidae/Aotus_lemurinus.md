@@ -29,7 +29,7 @@ This animal: Colombian Night Monkey, Aotus lemurinus. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small owl-faced monkey; round head with tiny ears mostly hidden in fur; very large forward-facing brown eyes; white eyebrow patches and pale grey-white cheeks; three black stripes on the forehead, one down the middle and one above each eye; grey-brown back and arms; grey neck sides, not orange; buff to pale orange belly; long thick tail about the same length as the body, non-prehensile, grey-brown with a darker tip.
 Difference from the most similar species (must be shown): has grey sides of the neck and a grey-brown coat with only buff-orange underparts; do not draw it as a brighter red-necked night monkey or with a squirrel-monkey face
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

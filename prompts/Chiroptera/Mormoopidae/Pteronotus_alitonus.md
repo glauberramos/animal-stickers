@@ -29,7 +29,7 @@ This animal: Amazonian Common Mustached Bat, Pteronotus alitonus. Draw the adult
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium mustached bat with long narrow wings; face naked pinkish brown and deeply wrinkled around the nose and lips; no upright leaf nose; dense stiff moustache bristles fringe the upper lip; ears pointed and funnel-shaped, set apart on the head; fur warm reddish brown to ochre-brown above and slightly paler below; tail enclosed in the tail membrane, with the tail tip emerging on the upper surface near the membrane edge.
 Difference from the most similar species (must be shown): draw as the warm Amazonian common mustached bat, usually a little smaller and more reddish-brown; keep the same wrinkled moustached face but avoid an exaggerated leaf-nosed bat shape
-(most similar: Pteronotus parnellii).
+(most similar: Parnell's Common Mustached Bat, Pteronotus parnellii).
 ```
 
 ## References

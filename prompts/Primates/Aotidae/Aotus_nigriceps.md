@@ -29,7 +29,7 @@ This animal: Black-headed Night Monkey, Aotus nigriceps. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small owl monkey with a round head and no long muzzle; very large forward-facing brown eyes in pale grey-white eye patches; crown and forehead a solid black to dark charcoal cap; narrow dark stripe between the eyes and dark cheek lines; small rounded ears mostly hidden in fur; back and outer limbs grey-brown; throat, chest, belly, and inner limbs rich orange-rufous; tail thick, non-prehensile, about body length, darker toward a blackish tip.
 Difference from the most similar species (must be shown): black-headed night monkey has a solid dark cap and bright orange underparts; three-striped night monkey shows three separate dark head stripes on a paler head and usually duller underparts
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

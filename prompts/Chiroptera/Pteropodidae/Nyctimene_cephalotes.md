@@ -29,7 +29,7 @@ This animal: Pallas's Tube-nosed Fruit Bat, Nyctimene cephalotes. Draw the adult
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small fruit bat; paired tubular nostrils project forward from the short muzzle like two small pipes; large dark eyes; rounded ears; fur grey-brown with yellow-green speckling; narrow dark stripe running down the centre of the back; wings brown with scattered round yellow spots; tail very short, with only a small tip visible near the tail membrane; tail membrane narrow.
 Difference from the most similar species (must be shown): darker and more strongly patterned, with a clear dark dorsal stripe and spotted wings; common tube-nosed fruit bat is paler below and usually less boldly marked
-(most similar: Nyctimene albiventer).
+(most similar: Common Tube-nosed Fruit Bat, Nyctimene albiventer).
 ```
 
 ## References

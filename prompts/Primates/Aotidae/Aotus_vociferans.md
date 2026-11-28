@@ -29,7 +29,7 @@ This animal: Spix's Night Monkey, Aotus vociferans. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small owl monkey with round head and no visible ear pinnae; enormous forward-facing brown eyes; pale grey face with white eye surrounds and dark mask edges; three dark vertical stripes on the forehead and crown, one central and one above each eye; grey-brown back, shoulders and outer limbs; rich orange to rufous chest, belly and inner limbs; long thick non-prehensile tail about the length of the body, grey-brown with a blackish tip; hands and feet grasping, body held horizontally on all fours.
 Difference from the most similar species (must be shown): show the Spix's night monkey with warm orange underparts and the bold three-striped crown; do not make a plainer grey night monkey with reduced orange below
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

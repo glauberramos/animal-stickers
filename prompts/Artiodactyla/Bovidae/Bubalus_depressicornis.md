@@ -29,7 +29,7 @@ This animal: Lowland Anoa, Bubalus depressicornis. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small wild buffalo, only pony-sized, with compact heavy body and short legs; coat dark brown to blackish and sparse, showing smooth skin; head long and narrow with a blunt muzzle; both sexes have short straight horns, about a quarter of the head-and-body height, triangular at the base and swept backward in line with the face; no shoulder hump; pale or whitish marks on lower legs like short stockings; small pale crescent or patch on throat; tail thin with a small dark tuft.
 Difference from the most similar species (must be shown): larger and smoother-coated, with longer straighter triangular horns and clearer pale lower-leg markings; mountain anoa is smaller, woollier, and has shorter rounder horns
-(most similar: Bubalus quarlesi).
+(most similar: Mountain Anoa, Bubalus quarlesi).
 ```
 
 ## References

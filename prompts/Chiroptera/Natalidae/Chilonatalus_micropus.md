@@ -29,7 +29,7 @@ This animal: Caribbean Lesser Funnel-eared Bat, Chilonatalus micropus. Draw the 
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: very small delicate bat; fur pale buff to yellowish tan on the body, slightly paler below; face narrow and pinkish-brown with a short muzzle; ears very large, thin, and funnel-shaped, flaring upward and outward from the sides of the head; tragus tall and narrow inside each ear; wings broad and translucent brown; legs long and spidery; tail long and thin, enclosed in the tail membrane to the rounded edge, not projecting free; no nose leaf.
 Difference from the most similar species (must be shown): smaller and more delicate, with proportionally very large funnel ears and a shorter forearm; do not draw a larger woolly funnel-eared bat with a heavier body
-(most similar: Natalus stramineus).
+(most similar: Mexican Funnel-eared Bat, Natalus stramineus).
 ```
 
 ## References

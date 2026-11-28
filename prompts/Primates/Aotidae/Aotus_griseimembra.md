@@ -29,7 +29,7 @@ This animal: Grey-handed Night Monkey, Aotus griseimembra. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small owl-faced night monkey with a round head and very large forward-facing brown eyes; white facial mask around eyes and muzzle; three dark brown-black stripes on the crown, the middle stripe running down toward the nose; grey-brown back and shoulders; orange-rufous belly, inner arms and inner legs; hands and feet grey; long thick nonprehensile tail about as long as the body, grey with a darker tip.
 Difference from the most similar species (must be shown): shows grey hands and feet with a grey-brown back and orange underside; not the plainer northern night monkey pattern with less contrasting grey hands
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

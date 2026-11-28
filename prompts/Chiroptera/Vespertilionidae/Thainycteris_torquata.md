@@ -29,7 +29,7 @@ This animal: Necklace Sprite, Thainycteris torquata. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small dark vesper bat with no nose leaf; muzzle short and rounded; ears short, rounded-triangular and blackish, about one third of the head length; fur blackish brown on the head, back and belly; conspicuous narrow pale buff to yellowish collar crossing the throat and sides of the neck like a necklace; wing membranes and tail membrane dark charcoal; tail fully enclosed in the tail membrane; overall delicate, short-faced sprite-like bat.
 Difference from the most similar species (must be shown): neck mark is a narrow necklace-like collar, not a broad bright golden mantle over the whole neck and shoulders as in T. aureocollaris
-(most similar: Thainycteris aureocollaris).
+(most similar: Collared Sprite, Thainycteris aureocollaris).
 ```
 
 ## References

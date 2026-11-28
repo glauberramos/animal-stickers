@@ -29,7 +29,7 @@ This animal: Panamanian Night Monkey, Aotus zonalis. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small night monkey with a round owl-like head; very large forward-facing brown eyes; short muzzle with white fur around the mouth and between the eyes; black crown with three dark lengthwise stripes running from forehead toward the nape; grey-brown back and limbs; warm buff-orange belly and inner limbs; small rounded ears mostly hidden in fur; long thick non-prehensile tail about body length, darker toward the tip.
 Difference from the most similar species (must be shown): Panamanian night monkey should be drawn with a darker striped crown and warm buff-orange underparts; do not make it the plainer pale grey, lightly marked three-striped night monkey
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

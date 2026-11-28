@@ -29,7 +29,7 @@ This animal: Masoala Sportive Lemur, Lepilemur scottorum. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: medium nocturnal lemur with a round head and short muzzle; very large forward-facing orange-brown eyes; small rounded ears; dense reddish-brown to cinnamon back and shoulders with a darker brown line along the middle of the back; grey-brown face; pale grey to buff-grey belly; long powerful hind legs; hands and feet gripping; tail furred, about the same length as the body, reddish-brown above and not bushy.
 Difference from the most similar species (must be shown): richer rufous-cinnamon on the back and shoulders and a clearer grey-buff underside; keep the sportive-lemur shape with huge eyes, short muzzle, long hind legs, and a non-bushy tail
-(most similar: Lepilemur seali).
+(most similar: Seal's Sportive Lemur, Lepilemur seali).
 ```
 
 ## References

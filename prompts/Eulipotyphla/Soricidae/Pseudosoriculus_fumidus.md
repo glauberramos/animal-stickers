@@ -29,7 +29,7 @@ This animal: Taiwanese Brown-toothed Shrew, Pseudosoriculus fumidus. Draw the ad
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: very small shrew with a narrow body and short legs; long pointed flexible snout with many pale whiskers; eyes minute black dots; ears tiny and mostly hidden in the fur; fur velvety smoky dark brown above, only slightly paler grey-brown below; tail slender, about half the head-and-body length, dark above and paler below, with sparse short bristles; feet small and pale brown; if the mouth is visible, the tooth tips are reddish brown.
 Difference from the most similar species (must be shown): darker smoky-brown and heavier-bodied, with a shorter-looking tail; C. sodalis is smaller and usually shows a longer, paler, more distinctly bicolored tail
-(most similar: Chodsigoa sodalis).
+(most similar: Lesser Taiwanese Shrew, Chodsigoa sodalis).
 ```
 
 ## References

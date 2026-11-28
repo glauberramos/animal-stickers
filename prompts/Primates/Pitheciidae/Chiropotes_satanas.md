@@ -29,7 +29,7 @@ This animal: Black-bearded Saki, Chiropotes satanas. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: medium-sized New World monkey with an all-black shaggy coat; bare dark face framed by long cheek hair; very thick black beard hanging from chin and throat onto the chest; rounded cap of longer crown hair with a slight central part; arms and legs black and fairly long; hands and feet black; tail very bushy, non-prehensile, about as long as the body and carried low or arched behind.
 Difference from the most similar species (must be shown): body and back are black, not reddish or chestnut-backed; beard and crown are wholly dark
-(most similar: Chiropotes chiropotes).
+(most similar: Red-backed Bearded Saki, Chiropotes chiropotes).
 ```
 
 ## References

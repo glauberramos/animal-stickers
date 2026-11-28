@@ -29,7 +29,7 @@ This animal: Lesser Japanese Mole, Mogera imaizumii. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small true mole with a cylindrical body; dense velvety charcoal-grey to blackish fur; head tapers into a long bare pale-pink snout with nostrils at the tip; eyes tiny pinpoints hidden in fur; no external ear flaps; forefeet very broad pink spades turned outward, wider than the head, each with five long pale claws; hindfeet small; tail short, narrow and sparsely haired, about one sixth of the head-and-body length.
 Difference from the most similar species (must be shown): smaller and slimmer, with a narrower snout and less massive forequarters; do not draw the bulky large Japanese mole shape
-(most similar: Mogera wogura).
+(most similar: Greater Japanese Mole, Mogera wogura).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This animal: Karoo Round-eared Sengi, Macroscelides proboscideus. Draw the adult
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: tiny desert sengi with a round body and long thin legs; flexible trunk-like snout projects well beyond the mouth; eyes large and black; ears very large, round, and nearly as high as the head; back pale sandy grey-buff; underparts clean white; forelegs short, hind legs long for hopping; feet narrow; tail thin, about the same length as the body, carried low, sandy at the base with a dark upper side and small dark tip; no bold eye ring or shoulder stripe.
 Difference from the most similar species (must be shown): tail is dark-tipped and dusky above rather than yellow-orange; coat is cooler sandy grey rather than warmer Namib desert tones
-(most similar: Macroscelides flavicaudatus).
+(most similar: Namib Round-eared Sengi, Macroscelides flavicaudatus).
 ```
 
 ## References

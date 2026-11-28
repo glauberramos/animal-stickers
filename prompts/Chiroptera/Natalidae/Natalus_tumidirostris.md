@@ -29,7 +29,7 @@ This animal: Trinidadian Funnel-eared Bat, Natalus tumidirostris. Draw the adult
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: tiny fragile funnel-eared bat; soft yellowish buff to orange-brown fur; very large funnel-shaped ears rising from the sides of the head; swollen rounded muzzle with no nose leaf; small dark eyes; very long thin legs and feet; long tail completely enclosed in a broad triangular tail membrane; long narrow wings.
 Difference from the most similar species (must be shown): has a noticeably swollen, rounded rostrum and a more compact face; do not draw a slim, straight-snouted straw-coloured Natalus
-(most similar: Natalus stramineus).
+(most similar: Mexican Funnel-eared Bat, Natalus stramineus).
 ```
 
 ## References

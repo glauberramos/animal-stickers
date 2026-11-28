@@ -29,7 +29,7 @@ This animal: Brazilian Funnel-eared Bat, Natalus macrourus. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: delicate funnel-eared bat; silky cinnamon-orange to golden-brown fur, paler on the belly; small dark eyes and domed forehead; long narrow muzzle; ears tall, flared and funnel-shaped, about the length of the head; very long thin legs; long narrow translucent brown wings; tail about body length and fully enclosed in a large triangular tail membrane.
 Difference from the most similar species (must be shown): show a longer-tailed, brighter Brazilian funnel-eared bat with warm cinnamon-orange fur; keep the tail entirely inside the membrane, not free-tailed
-(most similar: Natalus stramineus).
+(most similar: Mexican Funnel-eared Bat, Natalus stramineus).
 ```
 
 ## References

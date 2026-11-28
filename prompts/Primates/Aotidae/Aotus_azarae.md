@@ -29,7 +29,7 @@ This animal: Azara’s Night Monkey, Aotus azarae. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: compact owl monkey with round head; enormous forward-facing brown eyes in a pale cream facial mask; three dark vertical crown stripes, one between the eyes and one above each eye; very small ears hidden in fur; grey-brown agouti back and head; warm orange-rufous throat, belly, flanks and inner limbs; long thick non-prehensile tail, a little longer than the body, carried behind the animal.
 Difference from the most similar species (must be shown): warmer orange-rufous underparts and flanks; face has a pale mask with three dark crown stripes, not a plainer grey night-monkey face
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

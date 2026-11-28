@@ -29,7 +29,7 @@ This animal: Nancy Ma’s Night Monkey, Aotus nancymai. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small night monkey with very large round brown eyes; short rounded head and small ears hidden in fur; pale whitish face mask around eyes and muzzle; three dark brown to black head stripes, one central stripe from crown to nose and one over each eye; grey agouti crown, back, arms, and legs; rich orange-rufous throat, sides of neck, chest, belly, and inner limbs; long thick non-prehensile tail about body length, grey-brown with a darker tip.
 Difference from the most similar species (must be shown): has bright orange-rufous neck and underparts; three-striped night monkey is greyer below and lacks the strong red-orange throat and belly
-(most similar: Aotus trivirgatus).
+(most similar: Northern Night Monkey, Aotus trivirgatus).
 ```
 
 ## References

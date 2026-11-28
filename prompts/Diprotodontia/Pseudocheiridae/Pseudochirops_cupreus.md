@@ -29,7 +29,7 @@ This animal: Coppery Ringtail, Pseudochirops cupreus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: stocky arboreal ringtail possum with dense plush fur; body rich coppery red-brown to burnished orange-brown; head rounded with short muzzle; small rounded ears mostly hidden in fur; underparts paler buff to cream; dark line along the middle of the back faint or absent; tail thick and furry, about the same length as the body, carried curved, with a paler naked gripping pad near the tip; hands and feet broad for climbing.
 Difference from the most similar species (must be shown): overall coppery red-brown rather than grey or brown-grey, and lacks the colder grizzled coat of Pseudochirops corinnae
-(most similar: Pseudochirops corinnae).
+(most similar: Plush-coated Ringtail, Pseudochirops corinnae).
 ```
 
 ## References

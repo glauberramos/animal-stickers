@@ -29,7 +29,7 @@ This animal: terraced rice rat, Cerradomys subflavus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: slender rice rat with a pointed muzzle and long whiskers; ears large, round, thin, and almost hairless; upperparts warm yellow-brown to ochre, brightest orange-buff along the flanks; belly, throat, and inner legs clean white to cream with a sharp side line; tail slim, about as long as or slightly longer than the head and body, dark brown above and pale below; feet long and whitish; body rat-like but lighter and longer-legged than a house rat.
 Difference from the most similar species (must be shown): warmer yellow-ochre with orange-buff sides and a clean pale belly; Cerradomys scotti is usually greyer-brown and less golden overall
-(most similar: Cerradomys scotti).
+(most similar: Lindbergh's Rice Rat, Cerradomys scotti).
 ```
 
 ## References

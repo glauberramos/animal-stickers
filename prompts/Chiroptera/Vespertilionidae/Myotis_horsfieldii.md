@@ -29,7 +29,7 @@ This animal: Horsfield's Bat, Myotis horsfieldii. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium-small brown mouse-eared bat with wings spread; upper fur dark brown with slightly paler tips; belly grey-brown to buff-grey; plain pointed muzzle with no nose leaf; ears narrow, dark and rounded at the tips, about a third of the head length; long straight pointed tragus; feet relatively large with noticeable curved claws; tail fully enclosed in the tail membrane.
 Difference from the most similar species (must be shown): larger and darker, with a longer forearm and more robust feet; avoid making it the smaller, paler lesser large-footed myotis
-(most similar: Myotis hasseltii).
+(most similar: lesser large-footed bat, Myotis hasseltii).
 ```
 
 ## References

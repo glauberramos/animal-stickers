@@ -29,7 +29,7 @@ This animal: ashy roundleaf bat, Hipposideros cineraceus. Draw the adult in flig
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: tiny roundleaf bat; fur ashy grey to grey-brown above and paler grey below; short blunt muzzle with a simple rounded shield-like noseleaf, not a horseshoe and not a tall spear; ears large, rounded, and separate; small dark eyes; wings broad and dark; tail enclosed in the tail membrane with only the last few millimetres projecting or reaching the edge.
 Difference from the most similar species (must be shown): smaller and more ashy grey, with a simpler round shield noseleaf; Pomona roundleaf bat is usually larger and warmer brown
-(most similar: Hipposideros pomona).
+(most similar: Pomona Roundleaf Bat, Hipposideros pomona).
 ```
 
 ## References

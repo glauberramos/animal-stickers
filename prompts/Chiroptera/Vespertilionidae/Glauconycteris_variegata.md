@@ -29,7 +29,7 @@ This animal: Variegated Butterfly Bat, Glauconycteris variegata. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small vesper bat with no nose leaf; short blunt muzzle; large rounded ears; soft fur mottled yellow-buff, orange-brown and dark brown; broad dark wings boldly blotched and netted with pale yellow-orange panels like a butterfly; tail enclosed in the tail membrane with only the tip barely showing; narrow dark flight fingers.
 Difference from the most similar species (must be shown): has strongly variegated yellow-orange and dark wing membranes and mottled body fur; silvered butterfly bat is plainer silvery grey-brown with much less bold wing blotching
-(most similar: Glauconycteris argentata).
+(most similar: Silvered Bat, Glauconycteris argentata).
 ```
 
 ## References

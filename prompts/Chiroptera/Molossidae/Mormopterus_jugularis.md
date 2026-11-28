@@ -29,7 +29,7 @@ This animal: Peters's wrinkle-lipped bat, Mormopterus jugularis. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small free-tailed bat with long narrow wings; short velvety dark brown fur, slightly paler below; blunt muzzle with wrinkled upper lips; no nose leaf; rounded ears separate on the forehead, not joined into a single cap; tail thick at base and projecting beyond the tail membrane by about a third of its length; tail membrane dark and angular.
 Difference from the most similar species (must be shown): ears are separate rather than joined across the forehead; build is smaller and slimmer, with a more mormopterus-like free tail
-(most similar: Mops leucostigma).
+(most similar: Malagasy White-bellied Free-tailed Bat, Mops leucostigma).
 ```
 
 ## References

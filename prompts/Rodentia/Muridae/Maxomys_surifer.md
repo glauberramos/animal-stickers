@@ -29,7 +29,7 @@ This animal: Red Spiny Rat, Maxomys surifer. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: medium forest rat with coarse stiff spiny fur; back and sides bright fox-red to orange-brown with scattered dark guard hairs; belly, throat and inner legs pure white, sharply demarcated from the reddish sides; pointed muzzle with long whiskers; rounded dark ears; feet white; tail scaly and nearly head-and-body length, dark brown above and paler below, with a darker tip; no stripes on face or back.
 Difference from the most similar species (must be shown): brighter red-orange upperparts and cleaner white belly; Rajah spiny rat is duller brown with less fox-red sides
-(most similar: Maxomys rajah).
+(most similar: Rajah Spiny Rat, Maxomys rajah).
 ```
 
 ## References

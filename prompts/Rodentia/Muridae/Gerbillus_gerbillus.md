@@ -29,7 +29,7 @@ This animal: Lesser Egyptian Gerbil, Gerbillus gerbillus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small delicate desert gerbil; pale sand-coloured back and head; pure white belly, throat, cheeks and feet; very large black eyes; large oval ears; long narrow hind feet, about one third of the body length, held under the body; tiny forefeet; slender tail longer than the head and body, sandy above and pale below, ending in a small dark pencil-like tuft.
 Difference from the most similar species (must be shown): smaller and more delicate, with a paler sandy coat and a smaller tail tuft; greater Egyptian gerbil is bulkier with larger hind feet and a heavier dark tail tuft
-(most similar: Gerbillus pyramidum).
+(most similar: Greater Egyptian Gerbil, Gerbillus pyramidum).
 ```
 
 ## References

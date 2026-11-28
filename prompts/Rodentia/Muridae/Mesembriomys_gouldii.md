@@ -29,7 +29,7 @@ This animal: Black-footed Tree Rat, Mesembriomys gouldii. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large shaggy tree rat with a blunt head; big black eyes; rounded dark ears; long white whiskers; back and flanks grey-brown, not golden; chest and belly creamy white; forefeet and hindfeet sooty black; tail thickly furred, a little longer than the body, dark for most of its length with a conspicuous white brush at the tip.
 Difference from the most similar species (must be shown): lacks the bright golden back of the golden-backed tree-rat; feet are black and the body is plainer grey-brown
-(most similar: Mesembriomys macrurus).
+(most similar: Golden-backed Tree Rat, Mesembriomys macrurus).
 ```
 
 ## References

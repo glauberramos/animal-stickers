@@ -29,7 +29,7 @@ This animal: Northern Broad-nosed Bat, Scotorepens sanborni. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small vesper bat with a broad flattened face and square blunt muzzle; short rounded ears set wide apart, each ear about one third the head length; fur plain sandy grey-brown above and paler grey-buff below; dark brown naked nose, wing membranes and ears; wings moderately broad; tail completely enclosed in the tail membrane with only a tiny tip showing; no nose leaf, no facial stripes.
 Difference from the most similar species (must be shown): larger and heavier-looking, with a broader muzzle and warmer sandy-brown coat; not the very small Little Broad-nosed Bat with a narrower head
-(most similar: Scotorepens greyii).
+(most similar: Little Broad-nosed Bat, Scotorepens greyii).
 ```
 
 ## References

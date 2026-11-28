@@ -29,7 +29,7 @@ This animal: Cordillera Deermouse, Peromyscus cordillerae. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: medium-sized deer mouse with large rounded ears; dark warm brown to tawny-brown back; ochre-buff sides grading sharply to clean white belly; white feet; long whiskers and pointed muzzle; eyes large and black; tail about equal to the head-and-body length, thin and sharply bicolored, dark brown above and white below, with only a small terminal tuft.
 Difference from the most similar species (must be shown): draw a Cordillera form as a dark warm-brown highland deer mouse with a sharply white belly and bicolored tail; avoid making it greyer or more uniformly dusky like an Aztec deermouse
-(most similar: Peromyscus aztecus).
+(most similar: Aztec Deermouse, Peromyscus aztecus).
 ```
 
 ## References

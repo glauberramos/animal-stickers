@@ -29,7 +29,7 @@ This animal: Hoary Bamboo Rat, Rhizomys pruinosus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large heavy burrowing rodent with a cylindrical body and no waist; blunt broad head with a short muzzle; coarse grey-brown fur heavily frosted with pale tips, giving a hoary silver look; underside dull grey, not white; eyes tiny black beads; ears very small rounded nubs half hidden in the fur; legs very short with broad clawed feet; tail nearly naked and scaly, only about one sixth of the head-and-body length, held low; orange chisel incisors visible at the mouth.
 Difference from the most similar species (must be shown): more hoary silver-grey and frosted overall, with dull grey underparts; not the darker, cleaner brown-and-white look often shown for the Chinese bamboo rat
-(most similar: Rhizomys sinensis).
+(most similar: Chinese Bamboo Rat, Rhizomys sinensis).
 ```
 
 ## References

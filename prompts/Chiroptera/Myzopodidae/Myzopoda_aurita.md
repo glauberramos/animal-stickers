@@ -29,7 +29,7 @@ This animal: Eastern Sucker-footed Bat, Myzopoda aurita. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small Madagascar bat with plain golden-brown to reddish-brown fur; very large rounded funnel-like ears, nearly as long as the head; no nose leaf, just a simple muzzle; wings broad and brown; round suction-cup pads visible at the bases of the thumbs/wrists and on the soles/ankles; tail enclosed in a broad tail membrane, with the tip reaching near the membrane edge; hind feet small; face plain, without stripes.
 Difference from the most similar species (must be shown): larger and darker reddish-brown with especially long ears; M. schliemanni is smaller, paler, and shorter-eared
-(most similar: Myzopoda schliemanni).
+(most similar: Western sucker-footed bat, Myzopoda schliemanni).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This animal: Sepia Short-tailed Opossum, Monodelphis adusta. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small ground opossum shaped like a shrew; uniform sepia-brown back and sides; underside only slightly paler grey-brown, not bright white; pointed pinkish snout; small rounded naked ears; black bead-like eyes; four short legs with pale toes; tail short for an opossum, about half the head-and-body length, thin, scaly and mostly naked.
 Difference from the most similar species (must be shown): more uniformly dark sepia-brown with little reddish colour on the sides; short-tailed opossum is usually stockier and often has richer reddish-brown flanks
-(most similar: Monodelphis brevicaudata).
+(most similar: Northern Red-sided Opossum, Monodelphis brevicaudata).
 ```
 
 ## References
