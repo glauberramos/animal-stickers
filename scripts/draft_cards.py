@@ -20,14 +20,16 @@ import urllib.parse
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from build import MAMMALIA, POSES, species_counts  # noqa: E402
+from build import POSES, TAXON, species_counts  # noqa: E402
+from groups import GROUP, NAME as GROUP_NAME  # noqa: E402
 from generate import api_key  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CARDS = ROOT / "data" / "field-marks.json"
-EXAMPLES = ["Odocoileus hemionus", "Tamias striatus", "Callithrix penicillata", "Artibeus lituratus"]
+CARDS = GROUP["data"] / "field-marks.json"
+EXAMPLES = {"mammals": ["Odocoileus hemionus", "Tamias striatus", "Callithrix penicillata", "Artibeus lituratus"],
+            "butterflies": ["Danaus plexippus", "Vanessa atalanta", "Callophrys rubi", "Papilio glaucus"]}[GROUP_NAME]
 
-INSTRUCTIONS = """You write field-mark cards for a set of realistic mammal stickers. An image model draws
+INSTRUCTIONS = {"mammals": """You write field-mark cards for a set of realistic mammal stickers. An image model draws
 each species from its card, so the card must say exactly what to draw and how to tell it from the
 species the model is most likely to draw instead. Be concrete about proportions and colours
 ("tail about a third of the body length, held low", not "long tail"); name the obvious parts too.
@@ -43,11 +45,32 @@ For each species return an object with:
 - "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
 - "difference": how it differs from that look-alike, briefly.
 
-Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else."""
+Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else.""",
+"butterflies": """You write field-mark cards for a set of realistic butterfly stickers. An image model draws
+each species from its card, so the card must say exactly what to draw and how to tell it from the
+species the model is most likely to draw instead. Be concrete about the wing pattern: the ground colour,
+the number, shape and position of bands, spots, eyespots and borders on each wing, and the wing shape and
+tails ("a single row of six orange crescents along the hindwing edge", not "orange markings"). Describe
+one typical adult; say which sex where they differ, and pick the one most often photographed.
+
+For each species return an object with:
+- "pose": one of {poses}. Use "open-dorsal" when the species is usually seen and identified with its wings
+  open (most swallowtails, whites, admirals, fritillaries, most skippers that bask), and "closed-lateral" when
+  it usually rests with its wings closed and the underside carries the field marks (most hairstreaks,
+  many blues, ringlets and satyrs, leafwings, owl butterflies, some skippers).
+- "draw": what to draw, including which side of the wings shows, e.g. "adult male, upperside" or
+  "adult, underside (wings closed)".
+- "marks": the key field marks of the side that is drawn, plus body and antennae, as one line of short
+  clauses separated by semicolons.
+- "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
+- "difference": how it differs from that look-alike, on the side that is drawn, briefly.
+
+Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else.""",
+}[GROUP_NAME]
 
 
 def top_species(n):
-    rows = species_counts({"taxon_id": MAMMALIA, "quality_grade": "research"}, n + 20, False)
+    rows = species_counts({"taxon_id": TAXON, "quality_grade": "research"}, n + 20, False)
     return [(r["taxon"]["name"], r["taxon"].get("preferred_common_name") or "", r["taxon"].get("iconic_taxon_name"))
             for r in rows if r["taxon"]["rank"] == "species"][:n]
 
