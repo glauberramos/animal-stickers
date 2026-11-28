@@ -1,0 +1,1227 @@
+{
+ "version": "0.10.0-draft",
+ "taxonomy": "iNaturalist",
+ "count": 12,
+ "built": "2026-11-28",
+ "species": [
+  {
+   "id": "Danaus_plexippus",
+   "rank": 1,
+   "scientificName": "Danaus plexippus",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Danaus"
+   },
+   "names": {
+    "en": "Monarch",
+    "ar": "فراشة ملكية",
+    "bg": "Монарх",
+    "ca": "monarca",
+    "cs": "danaus stěhovavý",
+    "da": "Monark",
+    "de": "Monarch",
+    "es": "Mariposa monarca",
+    "fi": "Monarkkiperhonen",
+    "fr": "Monarque",
+    "he": "דנאית מלכותית",
+    "hu": "pompás királylepke",
+    "it": "Monarca",
+    "ja": "オオカバマダラ",
+    "nl": "Monarchvlinder",
+    "oj": "Ashkibag",
+    "pl": "Danaid wędrowny",
+    "pt": "Borboleta-monarca",
+    "ro": "Fluture Monarh",
+    "ru": "Данаида монарх",
+    "sr": "Лептир Монарх",
+    "sv": "Monark",
+    "th": "ผีเสื้อโมนาร์ก",
+    "uk": "Монарх",
+    "zh": "帝王斑蝶",
+    "zh-CN": "君主斑蝶"
+   },
+   "ids": {
+    "inaturalist": 48662,
+    "wikidata": "Q212398",
+    "gbif": "5133088"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 546878,
+    "wikipedia": "https://en.wikipedia.org/wiki/Danaus plexippus",
+    "lists": {
+     "global": 1
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult male, upperside",
+    "marks": "large butterfly with long, rounded forewings; bright orange ground colour with thick black veins; broad black borders on all wings with two rows of small white dots; forewing tip black with a few larger orange and white spots; male has a small black scent patch on a vein in the middle of each hindwing; black body with white dots on the head and thorax; antennae black with clubbed tips",
+    "similar": "Limenitis archippus",
+    "difference": "no black line crossing the hindwing; larger, with longer forewings and paler orange"
+   },
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Danaus_plexippus.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Danaus_plexippus_(by)_(3).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/ComputerHotline_-_Danaus_plexippus_%28by%29_%283%29.jpg/1280px-ComputerHotline_-_Danaus_plexippus_%28by%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Thomas Bresson",
+       "license": "CC BY 2.0",
+       "attribution": "Thomas Bresson, CC BY 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_(70387).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Monarch_butterfly_%2870387%29.jpg/1280px-Monarch_butterfly_%2870387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Rhododendrites",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:20260916_monarch_butterfly_casa_PD09022.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/20260916_monarch_butterfly_casa_PD09022.jpg/1280px-20260916_monarch_butterfly_casa_PD09022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Paul Danese",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Paul Danese, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:At_Mariposario_del_Drago_2022_020.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/At_Mariposario_del_Drago_2022_020.jpg/1280px-At_Mariposario_del_Drago_2022_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Photograph by Mike Peel (www.mikepeel.net).",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Vanessa_atalanta",
+   "rank": 2,
+   "scientificName": "Vanessa atalanta",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Vanessa"
+   },
+   "names": {
+    "en": "Red Admiral",
+    "ar": "أدميرال أحمر",
+    "bg": "Адмирал",
+    "ca": "Atalanta",
+    "cs": "babočka admirál",
+    "da": "Admiral",
+    "de": "Admiral",
+    "el": "Κόκκινος ναύαρχος",
+    "es": "Mariposa Almirante Rojo",
+    "et": "Admiral",
+    "fi": "Amiraali",
+    "fr": "Vulcain",
+    "he": "נימפית הסרפד",
+    "hr": "Ljepokrili admiral",
+    "hu": "Atalantalepke",
+    "it": "Vanessa atalanta",
+    "ja": "ヨーロッパアカタテハ",
+    "lb": "Amirol",
+    "lt": "Admirolas",
+    "lv": "Lielais nātru raibenis",
+    "nb": "admiral",
+    "nl": "Atalanta",
+    "pl": "rusałka admirał",
+    "pt": "Almirante-vermelho",
+    "ro": "Fluturele amiral",
+    "ru": "Адмирал",
+    "sk": "babôčka admirálska",
+    "sl": "Admiral",
+    "sq": "Admirali i kuq",
+    "sr": "Црвени адмирал",
+    "sv": "Amiral",
+    "tr": "Atalanta",
+    "uk": "Сонцевик адмірал",
+    "zh": "優紅蛺蝶",
+    "zh-CN": "优红蛱蝶"
+   },
+   "ids": {
+    "inaturalist": 49133,
+    "wikidata": "Q156454",
+    "gbif": "1898286"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 286290,
+    "wikipedia": "https://en.wikipedia.org/wiki/Vanessa atalanta",
+    "lists": {
+     "global": 2
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside",
+    "marks": "medium-sized; velvety black-brown ground colour; a bright orange-red band crossing the middle of each forewing diagonally; forewing tip black with a cluster of white spots and a small blue patch at the edge; hindwing black-brown with a broad orange-red band along the outer edge containing a row of small black dots, and a small blue spot near the tail corner; wing edges slightly scalloped; black body",
+    "similar": "Vanessa indica",
+    "difference": "red band on the forewing narrow and unbroken, hindwing almost all dark apart from its red border"
+   },
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Vanessa_atalanta.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Red_Admiral_near_Lerik_Hirkan_National_Park_WDPA_ID_313470.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Red_Admiral_near_Lerik_Hirkan_National_Park_WDPA_ID_313470.jpg/1280px-Red_Admiral_near_Lerik_Hirkan_National_Park_WDPA_ID_313470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Toni Wöhrl",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Toni Wöhrl, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:2014.04.24.-01-Kirschgartshaeuser_Schlaege_Mannheim-Admiral.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2014.04.24.-01-Kirschgartshaeuser_Schlaege_Mannheim-Admiral.jpg/1280px-2014.04.24.-01-Kirschgartshaeuser_Schlaege_Mannheim-Admiral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Andreas Eichler",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Andreas Eichler, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Admiral_auf_einer_Silberdistel_2.JPG",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Admiral_auf_einer_Silberdistel_2.JPG/1280px-Admiral_auf_einer_Silberdistel_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Böhringer Friedrich",
+       "license": "CC BY-SA 2.5",
+       "attribution": "Böhringer Friedrich, CC BY-SA 2.5, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Admiral_Vanessa_atalanta_rb.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Admiral_Vanessa_atalanta_rb.jpg/1280px-Admiral_Vanessa_atalanta_rb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Richard Bartz",
+       "license": "CC BY-SA 2.5",
+       "attribution": "Richard Bartz, CC BY-SA 2.5, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Pieris_rapae",
+   "rank": 3,
+   "scientificName": "Pieris rapae",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Pieridae",
+    "genus": "Pieris"
+   },
+   "names": {
+    "en": "Small White",
+    "ar": "أبو دقيق الملفوف",
+    "bg": "Рапична пеперуда",
+    "ca": "Blanqueta de la col",
+    "cs": "bělásek řepový",
+    "da": "Lille Kålsommerfugl",
+    "de": "Kleiner Kohlweißling",
+    "el": "Πιερίδα των γογγυλίων",
+    "es": "Blanquilla de la col",
+    "et": "Väike-kapsaliblikas",
+    "fi": "Naurisperhonen",
+    "fr": "Piéride de la rave",
+    "he": "לבנין הצנון",
+    "hr": "Repičin bijelac",
+    "hu": "Répalepke",
+    "it": "Cavolaia minore",
+    "ja": "モンシロチョウ",
+    "ko": "배추흰나비",
+    "lb": "Klenge Kabespäiperlek",
+    "lt": "Ropinis baltukas",
+    "lv": "Rāceņu baltenis",
+    "nb": "liten kålsommerfugl",
+    "nl": "Klein koolwitje",
+    "pl": "Bielinek rzepnik",
+    "pt": "Borboleta-das-couves",
+    "ro": "Fluturele verzei",
+    "ru": "Белянка репная",
+    "sk": "mlynárik repový",
+    "sl": "Repin belin",
+    "sr": "Лептир купусар",
+    "sv": "Rovfjäril",
+    "th": "ผีเสื้อหนอนกะหล่ำเล็ก",
+    "tr": "Küçük Beyazmelek",
+    "uk": "Білан ріп'яний",
+    "zh": "菜粉蝶",
+    "zh-CN": "菜粉蝶"
+   },
+   "ids": {
+    "inaturalist": 55626,
+    "wikidata": "Q27653",
+    "gbif": "1920496"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 244789,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pieris rapae",
+    "lists": {
+     "global": 3
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Pieridae/Pieris_rapae.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:2012.08.10.-1-Mannheim_Vogelstang-Kleiner_Kohl-Wei%C3%9Fling-Paarung.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2012.08.10.-1-Mannheim_Vogelstang-Kleiner_Kohl-Wei%C3%9Fling-Paarung.jpg/1280px-2012.08.10.-1-Mannheim_Vogelstang-Kleiner_Kohl-Wei%C3%9Fling-Paarung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Andreas Eichler",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Andreas Eichler, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:20220702_Pieris_rapae_01.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/20220702_Pieris_rapae_01.jpg/1280px-20220702_Pieris_rapae_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "attribution": "Flocci Nivis, CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_November_2007-7.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Butterfly_November_2007-7.jpg/1280px-Butterfly_November_2007-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Alvesgaspar",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Alvesgaspar, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Cabbage_white_(13362).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cabbage_white_%2813362%29.jpg/1280px-Cabbage_white_%2813362%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Rhododendrites",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Vanessa_cardui",
+   "rank": 4,
+   "scientificName": "Vanessa cardui",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Vanessa"
+   },
+   "names": {
+    "en": "Painted Lady",
+    "af": "Sondagsrokkie",
+    "ar": "سيدة الملونه",
+    "bg": "Дяволска пеперуда",
+    "ca": "Migradora dels cards",
+    "cs": "babočka bodláková",
+    "da": "Tidselsommerfugl",
+    "de": "Distelfalter",
+    "el": "Βανέσα του Κάρδου",
+    "es": "Mariposa Vanesa pintada",
+    "et": "Ohakaliblikas",
+    "eu": "Kardu-vanesa",
+    "fi": "ohdakeperhonen",
+    "fr": "Vanesse des Chardons",
+    "he": "נימפית החורשף",
+    "hr": "Stričkovac",
+    "hu": "Bogáncslepke",
+    "it": "Vanessa del cardo",
+    "ja": "ヒメアカタテハ",
+    "ko": "작은멋쟁이나비",
+    "lb": "Dëschtelpäiperlek",
+    "lt": "Usninukas",
+    "lv": "Dadžu raibenis",
+    "nb": "tistelsommerfugl",
+    "nl": "Distelvlinder",
+    "pl": "Rusałka osetnik",
+    "pt": "Bela-dama",
+    "ro": "Fluturele De Scaieți",
+    "ru": "Репейница",
+    "sk": "Babôčka bodliaková",
+    "sl": "osatnik",
+    "sr": "Чкаљевац",
+    "sv": "Tistelfjäril",
+    "th": "ผีเสื้อแดงยุโรป",
+    "tr": "Diken Kelebeği",
+    "uk": "Сонцевик будяковий",
+    "zh": "小紅蛺蝶",
+    "zh-CN": "小红蛱蝶"
+   },
+   "ids": {
+    "inaturalist": 48548,
+    "wikidata": "Q158603",
+    "gbif": "4299368"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 209879,
+    "wikipedia": "https://en.wikipedia.org/wiki/Vanessa cardui",
+    "lists": {
+     "global": 4
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Vanessa_cardui.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Close_wing_position_of_Vanessa_cardui,_Linnaeus,_1758_%E2%80%93_Painted_Lady_WLB.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Close_wing_position_of_Vanessa_cardui%2C_Linnaeus%2C_1758_%E2%80%93_Painted_Lady_WLB.jpg/1280px-Close_wing_position_of_Vanessa_cardui%2C_Linnaeus%2C_1758_%E2%80%93_Painted_Lady_WLB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Sayan Sanyal",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Sayan Sanyal, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_August_2008-3.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Butterfly_August_2008-3.jpg/1280px-Butterfly_August_2008-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Alvesgaspar",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Cynthia_cardui_Malm%C3%B6_Folkets_Park_2.JPG",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cynthia_cardui_Malm%C3%B6_Folkets_Park_2.JPG/1280px-Cynthia_cardui_Malm%C3%B6_Folkets_Park_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Korall",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Korall, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Distelfalter_,_Vanessa_cardui.JPG",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Distelfalter_%2C_Vanessa_cardui.JPG/1280px-Distelfalter_%2C_Vanessa_cardui.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Böhringer Friedrich",
+       "license": "CC BY-SA 2.5",
+       "attribution": "Böhringer Friedrich, CC BY-SA 2.5, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Dione_vanillae",
+   "rank": 5,
+   "scientificName": "Dione vanillae",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Dione"
+   },
+   "names": {
+    "en": "Gulf Fritillary",
+    "es": "Mariposa pasionaria motas blancas",
+    "fr": "Nacré américain",
+    "ja": "ヒョウモンドクチョウ",
+    "pt": "Borboleta-paixão",
+    "ru": "Геликонида диона",
+    "zh-CN": "红银纹袖蝶"
+   },
+   "ids": {
+    "inaturalist": 49150,
+    "wikidata": "Q130279113",
+    "gbif": "11701883"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 195018,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dione vanillae",
+    "lists": {
+     "global": 5
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Dione_vanillae.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Dione_vanillae_(Linnaeus,_1758)_5938432746.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dione_vanillae_%28Linnaeus%2C_1758%29_5938432746.jpg/1280px-Dione_vanillae_%28Linnaeus%2C_1758%29_5938432746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "iNaturalist.org (Dennis Vollmar)",
+       "license": "CC BY 4.0",
+       "attribution": "iNaturalist.org (Dennis Vollmar), CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/407895801",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/407895801/large.jpg",
+       "author": "ISAAC FELIPE 8425",
+       "license": "CC BY-SA",
+       "attribution": "(c) ISAAC FELIPE 8425, some rights reserved (CC BY-SA)"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/407895811",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/407895811/large.jpg",
+       "author": "José Roberto Peruca",
+       "license": "CC BY",
+       "attribution": "(c) José Roberto Peruca, some rights reserved (CC BY)"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/134111335",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/134111335/large.jpg",
+       "author": "Leonel Roget",
+       "license": "CC BY",
+       "attribution": "(c) Leonel Roget, some rights reserved (CC BY), uploaded by Leonel Roget"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Papilio_glaucus",
+   "rank": 6,
+   "scientificName": "Papilio glaucus",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Papilionidae",
+    "genus": "Papilio"
+   },
+   "names": {
+    "en": "Eastern Tiger Swallowtail",
+    "da": "Østlig tiger svalehale",
+    "de": "Östlicher Tigerschwalbenschwanz",
+    "es": "Mariposa cometa oriental",
+    "fr": "papillon tigré de l'Est",
+    "it": "Macaone tigrato orientale",
+    "ja": "メスグロトラフアゲハ",
+    "oj": "Ozaawi-memengwaa",
+    "pl": "cyprysowiec żółtawoskrzydły",
+    "ru": "Парусник главк",
+    "zh": "美洲虎紋鳳蝶",
+    "zh-CN": "美洲虎纹凤蝶"
+   },
+   "ids": {
+    "inaturalist": 60551,
+    "wikidata": "Q310069",
+    "gbif": "1938016"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 170737,
+    "wikipedia": "https://en.wikipedia.org/wiki/Papilio glaucus",
+    "lists": {
+     "global": 6
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult male, upperside (yellow form)",
+    "marks": "very large swallowtail; pale yellow ground colour with four broad black tiger stripes across the forewing and two continuing onto the hindwing; broad black borders with a row of yellow crescents; hindwing with a long black tail and an orange spot and some blue scaling near the inner corner; black body with yellow sides; antennae black",
+    "similar": "Papilio canadensis",
+    "difference": "larger; the yellow crescent spots along the forewing underside border separate, not merged into a band; hindwing black border narrower"
+   },
+   "sticker": {
+    "file": "butterflies/stickers/Papilionidae/Papilio_glaucus.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Pristine_Eastern_Tiger_Swallowtail.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pristine_Eastern_Tiger_Swallowtail.jpg/1280px-Pristine_Eastern_Tiger_Swallowtail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "HaarFager at English Wikipedia",
+       "license": "CC BY-SA 3.0",
+       "attribution": "HaarFager at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Eastern_Tiger_Swallowtail_Papilio_glaucus_Flower_2345px.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Eastern_Tiger_Swallowtail_Papilio_glaucus_Flower_2345px.jpg/1280px-Eastern_Tiger_Swallowtail_Papilio_glaucus_Flower_2345px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Photo by and (c)2007 Derek Ramsey (Ram-Man). Co-attribution must be given to the Chanticleer Garden. Both parties have s",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Photo by and (c)2007 Derek Ramsey (Ram-Man). Co-attribution must be given to the Chanticleer Garden. Both parties have s, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Three_Creeks_-_Papilio_glaucus_(female)_on_Echinacea_purpurea_1.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Three_Creeks_-_Papilio_glaucus_%28female%29_on_Echinacea_purpurea_1.jpg/1280px-Three_Creeks_-_Papilio_glaucus_%28female%29_on_Echinacea_purpurea_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Sixflashphoto",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Sixflashphoto, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tiger_swallowtail_(74863).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tiger_swallowtail_%2874863%29.jpg/1280px-Tiger_swallowtail_%2874863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Rhododendrites",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Papilio_polyxenes",
+   "rank": 7,
+   "scientificName": "Papilio polyxenes",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Papilionidae",
+    "genus": "Papilio"
+   },
+   "names": {
+    "en": "Black Swallowtail",
+    "es": "Mariposa cometa negra",
+    "fr": "papillon du céleri",
+    "it": "Macaone nero americano",
+    "ja": "メスクロキアゲハ",
+    "pl": "paź czarny",
+    "ru": "Парусник поликсена",
+    "zh": "珀鳳蝶",
+    "zh-CN": "珀凤蝶"
+   },
+   "ids": {
+    "inaturalist": 58523,
+    "wikidata": "Q134744",
+    "gbif": "7259494"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 145639,
+    "wikipedia": "https://en.wikipedia.org/wiki/Papilio polyxenes",
+    "lists": {
+     "global": 7
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Papilionidae/Papilio_polyxenes.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Black_Swallowtail,_male,_Ottawa.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Black_Swallowtail%2C_male%2C_Ottawa.jpg/1280px-Black_Swallowtail%2C_male%2C_Ottawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "D. Gordon E. Robertson",
+       "license": "CC BY-SA 3.0",
+       "attribution": "D. Gordon E. Robertson, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Pristine_Black_Swallowtail.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pristine_Black_Swallowtail.jpg/1280px-Pristine_Black_Swallowtail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Kenneth Dwain Harrelson at en.wikipedia",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Kenneth Dwain Harrelson at en.wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:252_365_-_Black_Swallowtail_-_Papilio_polyxenes,_Eldon_Farm,_Sperryville,_Virginia,_September_9,_2023_(53175996437).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/252_365_-_Black_Swallowtail_-_Papilio_polyxenes%2C_Eldon_Farm%2C_Sperryville%2C_Virginia%2C_September_9%2C_2023_%2853175996437%29.jpg/1280px-252_365_-_Black_Swallowtail_-_Papilio_polyxenes%2C_Eldon_Farm%2C_Sperryville%2C_Virginia%2C_September_9%2C_2023_%2853175996437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Judy Gallagher",
+       "license": "CC BY 2.0",
+       "attribution": "Judy Gallagher, CC BY 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Black_Swallowtail_(14415234866).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Black_Swallowtail_%2814415234866%29.jpg/1280px-Black_Swallowtail_%2814415234866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Michael Mulqueen",
+       "license": "CC BY 2.0",
+       "attribution": "Michael Mulqueen, CC BY 2.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Pararge_aegeria",
+   "rank": 8,
+   "scientificName": "Pararge aegeria",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Pararge"
+   },
+   "names": {
+    "en": "Speckled Wood",
+    "ar": "فراشة الغابة المرقطة",
+    "ca": "Bruna boscana",
+    "cs": "okáč pýrový",
+    "da": "Skovrandøje",
+    "de": "Waldbrettspiel",
+    "el": "Παράργη η αιγερία",
+    "es": "Mariposa de los muros",
+    "et": "Orasheinasilmik",
+    "fi": "täpläpapurikko",
+    "fr": "Tircis",
+    "gl": "apincharada común",
+    "he": "חומית מנומרת",
+    "hr": "Lugar",
+    "hu": "erdei szemeslepke",
+    "it": "Egeria",
+    "ja": "キマダラジャノメ",
+    "lt": "Margasis satyras",
+    "lv": "Eglāju samtenis",
+    "nb": "Skogringvinge",
+    "nl": "Bont zandoogje",
+    "pl": "osadnik egeria",
+    "pt": "Ariana",
+    "ru": "Краеглазка эгерия",
+    "sk": "očkáň pýrový",
+    "sl": "gozdni pegavček",
+    "sr": "Сенкар",
+    "sv": "Kvickgräsfjäril",
+    "tr": "Karanlık Orman Esmeri",
+    "uk": "Осадець Егерія",
+    "zh": "帕眼蝶",
+    "zh-CN": "帕眼蝶"
+   },
+   "ids": {
+    "inaturalist": 52592,
+    "wikidata": "Q663181",
+    "gbif": "8049830"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 139705,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pararge aegeria",
+    "lists": {
+     "global": 8
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Pararge_aegeria.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_April_2008-2a.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Butterfly_April_2008-2a.jpg/1280px-Butterfly_April_2008-2a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Alvesgaspar",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Alvesgaspar, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Speckled_wood_(Pararge_aegeria)_female_3.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Speckled_wood_%28Pararge_aegeria%29_female_3.jpg/1280px-Speckled_wood_%28Pararge_aegeria%29_female_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:2014.04.24.-03-Kirschgartshaeuser_Schlaege_Mannheim-Waldbrettspiel.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2014.04.24.-03-Kirschgartshaeuser_Schlaege_Mannheim-Waldbrettspiel.jpg/1280px-2014.04.24.-03-Kirschgartshaeuser_Schlaege_Mannheim-Waldbrettspiel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Andreas Eichler",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Andreas Eichler, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_Speckled_Wood_-_Pararge_aegeria_01.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Butterfly_Speckled_Wood_-_Pararge_aegeria_01.jpg/1280px-Butterfly_Speckled_Wood_-_Pararge_aegeria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Zeynel Cebeci",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Aglais_io",
+   "rank": 9,
+   "scientificName": "Aglais io",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Aglais"
+   },
+   "names": {
+    "en": "European Peacock Butterfly",
+    "bg": "Дневно пауново око",
+    "ca": "Paó de dia",
+    "cs": "babočka paví oko",
+    "da": "Dagpåfugleøje",
+    "de": "Tagpfauenauge",
+    "el": "Πεταλούδα παγώνι",
+    "es": "Mariposa pavorreal",
+    "et": "Päevapaabusilm",
+    "eu": "Pauma tximeleta",
+    "fi": "Neitoperhonen",
+    "fr": "Paon-du-jour",
+    "gl": "Bolboreta pavo real",
+    "he": "נימפית הטווס",
+    "hr": "Danji paun",
+    "hu": "Nappali pávaszem",
+    "it": "Occhio di pavone",
+    "ja": "クジャクチョウ",
+    "ko": "공작나비",
+    "lb": "Pohunnena",
+    "lt": "Spungė",
+    "lv": "Acainais raibenis",
+    "nb": "Dagpåfugløye",
+    "nl": "Dagpauwoog",
+    "pl": "rusałka pawik",
+    "pt": "Pavão‑diurno",
+    "ro": "Ochi de păun de zi",
+    "ru": "Дневной павлиний глаз",
+    "sk": "babôčka pávooká",
+    "sl": "dnevni pavlinček",
+    "sr": "Дневни пауновац",
+    "sv": "Påfågelöga",
+    "tr": "Tavus Kelebeği",
+    "uk": "Павиче око",
+    "zh": "孔雀蛺蝶",
+    "zh-CN": "孔雀蛱蝶"
+   },
+   "ids": {
+    "inaturalist": 207977,
+    "wikidata": "Q158699",
+    "gbif": "4535827"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 132385,
+    "wikipedia": "https://en.wikipedia.org/wiki/Aglais io",
+    "lists": {
+     "global": 9
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Aglais_io.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Inachis_io_Lill-Jansskogen.JPG",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Inachis_io_Lill-Jansskogen.JPG/1280px-Inachis_io_Lill-Jansskogen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Korall",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Korall, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:2017.06.21.-01-Vogelstangsee_Mannheim--Tagpfauenauge.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2017.06.21.-01-Vogelstangsee_Mannheim--Tagpfauenauge.jpg/1280px-2017.06.21.-01-Vogelstangsee_Mannheim--Tagpfauenauge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Andreas Eichler",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Andreas Eichler, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Aglais_io_Mitterbach_01.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Aglais_io_Mitterbach_01.jpg/1280px-Aglais_io_Mitterbach_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Uoaei1",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Uoaei1, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Aglais_io_top_MichaD.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Aglais_io_top_MichaD.jpg/1280px-Aglais_io_top_MichaD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Michael Apel",
+       "license": "CC BY-SA 2.5",
+       "attribution": "Michael Apel, CC BY-SA 2.5, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Limenitis_arthemis",
+   "rank": 10,
+   "scientificName": "Limenitis arthemis",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Limenitis"
+   },
+   "names": {
+    "en": "Red-spotted Admiral",
+    "es": "Mariposa almirante",
+    "fr": "amiral",
+    "ja": "ルリオビイチモンジ",
+    "ru": "Ленточник артемида",
+    "zh": "擬斑蛺蝶",
+    "zh-CN": "拟斑蛱蝶"
+   },
+   "ids": {
+    "inaturalist": 60607,
+    "wikidata": "Q2661300",
+    "gbif": "5132084"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 121827,
+    "wikipedia": "https://en.wikipedia.org/wiki/Limenitis arthemis",
+    "lists": {
+     "global": 10
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Limenitis_arthemis.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Limenitis_arthemis_arthemis.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Limenitis_arthemis_arthemis.jpg/1280px-Limenitis_arthemis_arthemis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "User:Dlanglois",
+       "license": "CC BY-SA 3.0",
+       "attribution": "User:Dlanglois, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Limenitis_arthemis_astyanax_718710203.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Limenitis_arthemis_astyanax_718710203.jpg/1280px-Limenitis_arthemis_astyanax_718710203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Susan Blayney",
+       "license": "CC BY 4.0",
+       "attribution": "Susan Blayney, CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:American_White_Admiral,_La_Malbaie,_QC_G5A_2E7,_Canada_imported_from_iNaturalist_photo_528134813.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/American_White_Admiral%2C_La_Malbaie%2C_QC_G5A_2E7%2C_Canada_imported_from_iNaturalist_photo_528134813.jpg/1280px-American_White_Admiral%2C_La_Malbaie%2C_QC_G5A_2E7%2C_Canada_imported_from_iNaturalist_photo_528134813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "(c) Keith Wauthy, some rights reserved (CC BY)",
+       "license": "CC BY 4.0",
+       "attribution": "(c) Keith Wauthy, some rights reserved (CC BY), CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Limenitis_arthemis_722883913.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Limenitis_arthemis_722883913.jpg/1280px-Limenitis_arthemis_722883913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Alex Abair",
+       "license": "CC BY 4.0",
+       "attribution": "Alex Abair, CC BY 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Junonia_coenia",
+   "rank": 11,
+   "scientificName": "Junonia coenia",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "genus": "Junonia"
+   },
+   "names": {
+    "en": "Common Buckeye",
+    "de": "Nordamerikanisches Pfauenauge",
+    "es": "Mariposa ojo de venado común",
+    "fr": "Papillon ocellé",
+    "ja": "アメリカタテハモドキ",
+    "pt": "Castanheira",
+    "ru": "Юнония коения",
+    "zh": "北美眼蛺蝶",
+    "zh-CN": "北美眼蛱蝶"
+   },
+   "ids": {
+    "inaturalist": 48505,
+    "wikidata": "Q1257151",
+    "gbif": "5130514"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 115913,
+    "wikipedia": "https://en.wikipedia.org/wiki/Junonia coenia",
+    "lists": {
+     "global": 11
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": "LC"
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Nymphalidae/Junonia_coenia.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Common_buckeye_in_Jamaica_Bay_Wildlife_Refuge_(41100).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Common_buckeye_in_Jamaica_Bay_Wildlife_Refuge_%2841100%29.jpg/1280px-Common_buckeye_in_Jamaica_Bay_Wildlife_Refuge_%2841100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Rhododendrites",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:254_365_-_Common_Buckeye_-_Junonia_coenia,_Meadowood_SRMA,_Mason_Neck,_Virginia,_September_11,_2023_(53183219432).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/254_365_-_Common_Buckeye_-_Junonia_coenia%2C_Meadowood_SRMA%2C_Mason_Neck%2C_Virginia%2C_September_11%2C_2023_%2853183219432%29.jpg/1280px-254_365_-_Common_Buckeye_-_Junonia_coenia%2C_Meadowood_SRMA%2C_Mason_Neck%2C_Virginia%2C_September_11%2C_2023_%2853183219432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Judy Gallagher",
+       "license": "CC BY 2.0",
+       "attribution": "Judy Gallagher, CC BY 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:2585_Buckeye_(2960404004).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2585_Buckeye_%282960404004%29.jpg/1280px-2585_Buckeye_%282960404004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "John Flannery from Richmond County, North Carolina, USA",
+       "license": "CC BY-SA 2.0",
+       "attribution": "John Flannery from Richmond County, North Carolina, USA, CC BY-SA 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:AstoriaPk-Sep2019-common_buckeye4909.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/AstoriaPk-Sep2019-common_buckeye4909.jpg/1280px-AstoriaPk-Sep2019-common_buckeye4909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Kiyoweap",
+       "license": "CC BY-SA 4.0",
+       "attribution": "Kiyoweap, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  },
+  {
+   "id": "Hylephila_phyleus",
+   "rank": 12,
+   "scientificName": "Hylephila phyleus",
+   "taxonomy": {
+    "system": "iNaturalist",
+    "order": "Lepidoptera",
+    "family": "Hesperiidae",
+    "genus": "Hylephila"
+   },
+   "names": {
+    "en": "Fiery Skipper",
+    "es": "Saltarina encendida",
+    "fr": "Hespérie orangée grise",
+    "ja": "コツノセセリ",
+    "zh": "火弄蝶",
+    "zh-CN": "火弄蝶"
+   },
+   "ids": {
+    "inaturalist": 50340,
+    "wikidata": "Q1945717",
+    "gbif": "5715127"
+   },
+   "inaturalist": {
+    "researchGradeObservations": 113150,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hylephila phyleus",
+    "lists": {
+     "global": 12
+    }
+   },
+   "traits": {
+    "massG": null,
+    "source": null
+   },
+   "conservation": {
+    "iucn": null
+   },
+   "fieldMarks": null,
+   "sticker": {
+    "file": "butterflies/stickers/Hesperiidae/Hylephila_phyleus.webp",
+    "status": "pending",
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:FierySkipper.JPG",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/FierySkipper.JPG/1280px-FierySkipper.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Regular Daddy",
+       "license": "CC BY-SA 3.0",
+       "attribution": "Regular Daddy, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Fiery_skipper_(21733443000).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fiery_skipper_%2821733443000%29.jpg/1280px-Fiery_skipper_%2821733443000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Melissa McMasters from Memphis, TN, United States",
+       "license": "CC BY 2.0",
+       "attribution": "Melissa McMasters from Memphis, TN, United States, CC BY 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Fiery_Skipper_(2647234161).jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fiery_Skipper_%282647234161%29.jpg/1280px-Fiery_Skipper_%282647234161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "John Flannery from Richmond County, North Carolina, USA",
+       "license": "CC BY-SA 2.0",
+       "attribution": "John Flannery from Richmond County, North Carolina, USA, CC BY-SA 2.0, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Fiery_skipper_(Hylephia_phyleus)_male,_ventral.jpg",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fiery_skipper_%28Hylephia_phyleus%29_male%2C_ventral.jpg/1280px-Fiery_skipper_%28Hylephia_phyleus%29_male%2C_ventral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Anne Toal from US",
+       "license": "CC BY 2.0",
+       "attribution": "Anne Toal from US, CC BY 2.0, via Wikimedia Commons"
+      }
+     ]
+    },
+    "referenceTerms": "open"
+   }
+  }
+ ]
+}

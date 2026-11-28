@@ -1,0 +1,31 @@
+{
+ "_about": "Field-mark cards for the butterfly stickers, the input scripts/build.py turns into prompts (STICKER_GROUP=butterflies). DRAFT: the four examples were written by hand from general field-guide knowledge; the rest were drafted by gpt-5.5 and are marked \"drafted\". None have been checked by a lepidopterist. Keyed by iNaturalist scientific name. pose: open-dorsal or closed-lateral (see BUTTERFLY_POSES in scripts/groups.py). similar: the look-alike the model is most likely to draw instead.",
+ "Danaus plexippus": {
+  "pose": "open-dorsal",
+  "draw": "adult male, upperside",
+  "marks": "large butterfly with long, rounded forewings; bright orange ground colour with thick black veins; broad black borders on all wings with two rows of small white dots; forewing tip black with a few larger orange and white spots; male has a small black scent patch on a vein in the middle of each hindwing; black body with white dots on the head and thorax; antennae black with clubbed tips",
+  "similar": "Limenitis archippus",
+  "difference": "no black line crossing the hindwing; larger, with longer forewings and paler orange"
+ },
+ "Vanessa atalanta": {
+  "pose": "open-dorsal",
+  "draw": "adult, upperside",
+  "marks": "medium-sized; velvety black-brown ground colour; a bright orange-red band crossing the middle of each forewing diagonally; forewing tip black with a cluster of white spots and a small blue patch at the edge; hindwing black-brown with a broad orange-red band along the outer edge containing a row of small black dots, and a small blue spot near the tail corner; wing edges slightly scalloped; black body",
+  "similar": "Vanessa indica",
+  "difference": "red band on the forewing narrow and unbroken, hindwing almost all dark apart from its red border"
+ },
+ "Callophrys rubi": {
+  "pose": "closed-lateral",
+  "draw": "adult, underside (wings closed)",
+  "marks": "small butterfly; underside of both wings bright emerald green; a faint broken line of tiny white dots across the hindwing (often only two or three); forewing underside green with a brown inner edge; wings with a short rounded tail-less lobe at the hindwing corner; thin white fringe around the wings; grey-green body; antennae black and white ringed with orange-tipped clubs; eye ringed white",
+  "similar": "Callophrys avis",
+  "difference": "white line on the hindwing faint and broken, and no reddish-brown on the head"
+ },
+ "Papilio glaucus": {
+  "pose": "open-dorsal",
+  "draw": "adult male, upperside (yellow form)",
+  "marks": "very large swallowtail; pale yellow ground colour with four broad black tiger stripes across the forewing and two continuing onto the hindwing; broad black borders with a row of yellow crescents; hindwing with a long black tail and an orange spot and some blue scaling near the inner corner; black body with yellow sides; antennae black",
+  "similar": "Papilio canadensis",
+  "difference": "larger; the yellow crescent spots along the forewing underside border separate, not merged into a band; hindwing black border narrower"
+ }
+}
