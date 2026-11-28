@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has much larger rounde
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jan van Leeuwen](https://commons.wikimedia.org/wiki/File:Idiurus_macrotis.jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Idiurus_macrotis.jpg/500px-Idiurus_macrotis.jpg)
 
 ## Review
 

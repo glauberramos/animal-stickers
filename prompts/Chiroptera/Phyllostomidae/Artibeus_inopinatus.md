@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-- [Turcios-Casco MA, Ávila-Palma HD, Ordoñez Trejo EJ, Soler Orellana JA, Ordoñez Mazier DI, Meza-Flores DE, Velásquez A (2](https://commons.wikimedia.org/wiki/File:Artibeus_inopinatus_(10.3897-evolsyst.4.49377)_Figure_4.jpg), CC BY 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/6/6b/Artibeus_inopinatus_%2810.3897-evolsyst.4.49377%29_Figure_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-- [Turcios-Casco MA, Ávila-Palma HD, LaVal RК, Stevens RD, Ordoñez-Trejo EJ, Soler-Orellana JA, Ordoñez-Mazier DI (2020) A ](https://commons.wikimedia.org/wiki/File:Artibeus_inopinatus_(10.3897-zse.96.51059)_Figure_1.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Artibeus_inopinatus_%2810.3897-zse.96.51059%29_Figure_1.jpg/1280px-Artibeus_inopinatus_%2810.3897-zse.96.51059%29_Figure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

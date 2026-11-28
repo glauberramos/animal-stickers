@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Gilbert's Potoroo is s
 
 ## References
 
-- [Mick wackers at English Wikipedia](https://commons.wikimedia.org/wiki/File:GilbertsPotoroo.JPG), CC BY 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/b/b1/GilbertsPotoroo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

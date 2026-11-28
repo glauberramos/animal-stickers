@@ -34,7 +34,6 @@ Difference from the most similar species (must be shown): very similar to the Ga
 
 ## References
 
-- [Shiana1](https://commons.wikimedia.org/wiki/File:Indus_river_Dolphin_,_The_National_Aquatic_Animal_of_Pakistan.jpg), CC0 · [image](https://upload.wikimedia.org/wikipedia/commons/f/f0/Indus_river_Dolphin_%2C_The_National_Aquatic_Animal_of_Pakistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 - [Tony King](https://www.inaturalist.org/photos/254054195), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/254054195/large.jpeg)
 
 ## Review

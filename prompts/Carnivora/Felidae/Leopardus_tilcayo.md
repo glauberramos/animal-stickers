@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw it as a pale grey
 
 ## References
 
-- [Paola Nogales Ascarrunz](https://commons.wikimedia.org/wiki/File:Leopardus_tilcayo_(5x3_cropped).jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/b/bb/Leopardus_tilcayo_%285x3_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+- [Paola Nogales Ascarrunz](https://www.inaturalist.org/photos/736661771), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/736661771/large.jpg)
 
 ## Review
 

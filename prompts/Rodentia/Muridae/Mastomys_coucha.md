@@ -34,8 +34,8 @@ Difference from the most similar species (must be shown): tail is shorter than t
 
 ## References
 
-- [Marcus33](https://commons.wikimedia.org/wiki/File:Mastomys.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/4/40/Mastomys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-- [Valentin Moser](https://commons.wikimedia.org/wiki/File:Mastomys_coucha_331774231.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mastomys_coucha_331774231.jpg/1280px-Mastomys_coucha_331774231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Valentin Moser](https://www.inaturalist.org/photos/331774231), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/331774231/large.jpeg)
+- [Marcus33](https://www.inaturalist.org/photos/258409), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258409/large.jpg)
 
 ## Review
 

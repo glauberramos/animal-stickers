@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and darker, wi
 
 ## References
 
-- [Jorge Cárdenas](https://www.inaturalist.org/photos/9722317), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9722317/large.jpg)
+- [Jorge Cárdenas](https://commons.wikimedia.org/wiki/File:Abrothrix_sanborni.jpg), CC BY 2.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Abrothrix_sanborni.jpg/960px-Abrothrix_sanborni.jpg)
 
 ## Review
 

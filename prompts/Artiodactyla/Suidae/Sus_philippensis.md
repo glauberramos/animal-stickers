@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): has obvious facial war
 
 ## References
 
-- [shankar s. from Dubai, united arab emirates](https://commons.wikimedia.org/wiki/File:Philippine_warty_pig_(9105598572).jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Philippine_warty_pig_%289105598572%29.jpg/1280px-Philippine_warty_pig_%289105598572%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Julia Sumangil](https://commons.wikimedia.org/wiki/File:Philippine_warty_pig_(Sus_philippensis)_in_Philippine_Eagle_Center,_Davao,_Philippines.jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/2/2e/Philippine_warty_pig_%28Sus_philippensis%29_in_Philippine_Eagle_Center%2C_Davao%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-- [Mohamed Yassine Thabet](https://commons.wikimedia.org/wiki/File:Philippine_Warty_Pigs.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Philippine_Warty_Pigs.jpg/1280px-Philippine_Warty_Pigs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Lsj](https://commons.wikimedia.org/wiki/File:Sus_philippinesis.JPG), CC BY-SA 3.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sus_philippinesis.JPG/1280px-Sus_philippinesis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Lsj](https://www.inaturalist.org/photos/1075907), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1075907/large.jpeg)
+- [shankar s.](https://www.inaturalist.org/photos/19196973), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/19196973/large.jpg)
+- [Forest Botial-Jarvis](https://www.inaturalist.org/photos/13306705), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13306705/large.jpg)
+- [Peter Quakenbush](https://www.inaturalist.org/observations/314482502), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/568002687/large.jpg)
 
 ## Review
 

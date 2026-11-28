@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Er-wiki](https://commons.wikimedia.org/wiki/File:Ctenomys_tucumanus.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ctenomys_tucumanus.jpg/960px-Ctenomys_tucumanus.jpg)
 
 ## Review
 

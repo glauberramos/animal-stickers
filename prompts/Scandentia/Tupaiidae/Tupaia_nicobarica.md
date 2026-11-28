@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker and more rufous
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Shreeram M V](https://commons.wikimedia.org/wiki/File:Nicobar_Treeshrew_(Tupaia_nicobarica_nicobarica).jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Nicobar_Treeshrew_%28Tupaia_nicobarica_nicobarica%29.jpg/500px-Nicobar_Treeshrew_%28Tupaia_nicobarica_nicobarica%29.jpg)
 
 ## Review
 

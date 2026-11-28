@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): Emilie's Opossum shoul
 
 ## References
 
-- [Kristof Zyskowski](https://commons.wikimedia.org/wiki/File:Gracilinanus_emiliae_2.jpg), CC BY 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/c/cf/Gracilinanus_emiliae_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-- [Natural History Museum](https://commons.wikimedia.org/wiki/File:Gracilinanus_emiliae_dorsal.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gracilinanus_emiliae_dorsal.jpg/1280px-Gracilinanus_emiliae_dorsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger, darker, and mu
 
 ## References
 
-- [Diego Carús](https://www.inaturalist.org/photos/38864099), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/38864099/large.jpeg)
+- [Diego Carús](https://commons.wikimedia.org/wiki/File:Ctenomys_tuconax_38864099.jpg), CC0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ctenomys_tuconax_38864099.jpg/960px-Ctenomys_tuconax_38864099.jpg)
 
 ## Review
 

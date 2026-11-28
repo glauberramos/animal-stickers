@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): tail is shorter and no
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [No machine-readable author provided. Aranae assumed (based on copyright claims).](https://commons.wikimedia.org/wiki/File:Lophuromyssikapusi.jpg), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Lophuromyssikapusi.jpg/500px-Lophuromyssikapusi.jpg)
 
 ## Review
 

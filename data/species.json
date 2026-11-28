@@ -286010,11 +286010,14 @@
    },
    "sticker": {
     "file": "stickers/Rodentia/Cricetidae/Dicrostonyx_hudsonius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "commons",
@@ -286139,11 +286142,14 @@
    },
    "sticker": {
     "file": "stickers/Rodentia/Sciuridae/Pteromys_momonga.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "board",
      "items": [
@@ -286293,11 +286299,14 @@
    },
    "sticker": {
     "file": "stickers/Eulipotyphla/Soricidae/Sorex_granarius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "inaturalist",
@@ -286360,15 +286369,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Cryptotis_montivagus.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Cryptotis_montivagus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Unknown authorUnknown author",
-     "license": "CC BY 4.0",
-     "attribution": "Unknown authorUnknown author, CC BY 4.0, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -286484,11 +286485,14 @@
    },
    "sticker": {
     "file": "stickers/Eulipotyphla/Talpidae/Euroscaptor_klossi.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "commons",
@@ -286610,11 +286614,14 @@
    },
    "sticker": {
     "file": "stickers/Primates/Callitrichidae/Mico_marcai.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "commons",
@@ -286693,7 +286700,7 @@
      "type": "photo",
      "source": "commons",
      "page": "https://commons.wikimedia.org/wiki/File:Gelbbrustmaus_004.JPG",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Gelbbrustmaus_004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Gelbbrustmaus_004.JPG/960px-Gelbbrustmaus_004.JPG",
      "author": "Eu-151",
      "license": "CC0",
      "attribution": "Eu-151, CC0, via Wikimedia Commons"
@@ -286751,11 +286758,14 @@
    },
    "sticker": {
     "file": "stickers/Primates/Indriidae/Avahi_cleesei.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "commons",
@@ -286928,11 +286938,14 @@
    },
    "sticker": {
     "file": "stickers/Rodentia/Ctenomyidae/Ctenomys_rionegrensis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "board",
      "items": [
@@ -287199,11 +287212,14 @@
    },
    "sticker": {
     "file": "stickers/Rodentia/Nesomyidae/Nesomys_audeberti.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "commons",
@@ -287390,15 +287406,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Sciurocheirus_gabonensis.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sciurocheirus_gabonensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Katie Sayers",
-     "license": "CC0",
-     "attribution": "Katie Sayers, CC0, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -287461,11 +287469,14 @@
    },
    "sticker": {
     "file": "stickers/Primates/Cercopithecidae/Simias_concolor.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "board",
      "items": [
@@ -287706,11 +287717,14 @@
    },
    "sticker": {
     "file": "stickers/Rodentia/Cricetidae/Sigmodon_zanjonensis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "photo",
      "source": "inaturalist",
@@ -287876,15 +287890,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Rodent_on_a_rock_in_South_America-8.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rodent_on_a_rock_in_South_America-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Alex Lee from Miami, Fl, USA",
-     "license": "CC BY 2.0",
-     "attribution": "Alex Lee from Miami, Fl, USA, CC BY 2.0, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -288271,11 +288277,14 @@
    },
    "sticker": {
     "file": "stickers/Primates/Cheirogaleidae/Cheirogaleus_grovesi.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-28",
+    "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card",
     "reference": {
      "type": "board",
      "items": [
@@ -292574,7 +292583,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Treeshrew_(Tupaia_nicobarica_nicobarica).jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Nicobar_Treeshrew_%28Tupaia_nicobarica_nicobarica%29.jpg/500px-Nicobar_Treeshrew_%28Tupaia_nicobarica_nicobarica%29.jpg",
+     "author": "Shreeram M V",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Shreeram M V, CC BY-SA 4.0, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -293357,7 +293374,7 @@
      "type": "photo",
      "source": "commons",
      "page": "https://commons.wikimedia.org/wiki/File:Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg/500px-Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg",
      "author": "Reeder D, Helgen K, Vodzak M, Lunde D, Ejotre I",
      "license": "CC BY 3.0",
      "attribution": "Reeder D, Helgen K, Vodzak M, Lunde D, Ejotre I, CC BY 3.0, via Wikimedia Commons"
@@ -298126,36 +298143,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Philippine_warty_pig_(9105598572).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Philippine_warty_pig_%289105598572%29.jpg/1280px-Philippine_warty_pig_%289105598572%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "shankar s. from Dubai, united arab emirates",
-       "license": "CC BY 2.0",
-       "attribution": "shankar s. from Dubai, united arab emirates, CC BY 2.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Philippine_warty_pig_(Sus_philippensis)_in_Philippine_Eagle_Center,_Davao,_Philippines.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Philippine_warty_pig_%28Sus_philippensis%29_in_Philippine_Eagle_Center%2C_Davao%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Julia Sumangil",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Julia Sumangil, CC BY-SA 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Philippine_Warty_Pigs.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Philippine_Warty_Pigs.jpg/1280px-Philippine_Warty_Pigs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Mohamed Yassine Thabet",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Mohamed Yassine Thabet, CC BY-SA 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sus_philippinesis.JPG",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sus_philippinesis.JPG/1280px-Sus_philippinesis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/1075907",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/1075907/large.jpeg",
        "author": "Lsj",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Lsj, CC BY-SA 3.0, via Wikimedia Commons"
+       "license": "CC BY-SA",
+       "attribution": "(c) Lsj, some rights reserved (CC BY-SA)"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/19196973",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/19196973/large.jpg",
+       "author": "shankar s.",
+       "license": "CC BY",
+       "attribution": "(c) shankar s., some rights reserved (CC BY)"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/13306705",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/13306705/large.jpg",
+       "author": "Forest Botial-Jarvis",
+       "license": "CC BY",
+       "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY), uploaded by Forest Botial-Jarvis"
+      },
+      {
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/314482502",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/568002687/large.jpg",
+       "author": "Peter Quakenbush",
+       "license": "CC BY",
+       "attribution": "(c) Peter Quakenbush, some rights reserved (CC BY)"
       }
      ]
     }
@@ -304502,7 +304519,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Haida_Ermine_(Mustela_haidarum).jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Haida_Ermine_%28Mustela_haidarum%29.jpg/960px-Haida_Ermine_%28Mustela_haidarum%29.jpg",
+     "author": "USDA Forest Service Northern Region",
+     "license": "Public domain",
+     "attribution": "USDA Forest Service Northern Region, Public domain, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -306379,9 +306404,7 @@
     "ru": "Тресмариасская ночница"
    },
    "ids": {
-    "inaturalist": 40282,
-    "wikidata": "Q1829465",
-    "gbif": "2432458"
+    "inaturalist": 40282
    },
    "inaturalist": {
     "researchGradeObservations": 4,
@@ -310059,7 +310082,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Idiurus_macrotis.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Idiurus_macrotis.jpg/500px-Idiurus_macrotis.jpg",
+     "author": "Jan van Leeuwen",
+     "license": "CC BY-SA 4.0",
+     "attribution": "Jan van Leeuwen, CC BY-SA 4.0, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -311613,20 +311644,20 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Mastomys.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mastomys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Marcus33",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Marcus33, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/331774231",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/331774231/large.jpeg",
+       "author": "Valentin Moser",
+       "license": "CC BY",
+       "attribution": "(c) Valentin Moser, some rights reserved (CC BY), uploaded by Valentin Moser"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Mastomys_coucha_331774231.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mastomys_coucha_331774231.jpg/1280px-Mastomys_coucha_331774231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Valentin Moser",
-       "license": "CC BY 4.0",
-       "attribution": "Valentin Moser, CC BY 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/258409",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/258409/large.jpg",
+       "author": "Marcus33",
+       "license": "CC BY-SA",
+       "attribution": "(c) Marcus33, some rights reserved (CC BY-SA)"
       }
      ]
     }
@@ -312830,12 +312861,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "inaturalist",
-     "page": "https://www.inaturalist.org/photos/9722317",
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/9722317/large.jpg",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Abrothrix_sanborni.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Abrothrix_sanborni.jpg/960px-Abrothrix_sanborni.jpg",
      "author": "Jorge Cárdenas",
-     "license": "CC BY",
-     "attribution": "(c) Jorge Cárdenas, some rights reserved (CC BY)"
+     "license": "CC BY 2.0",
+     "attribution": "Jorge Cárdenas, CC BY 2.0, via Wikimedia Commons"
     }
    }
   },
@@ -319260,27 +319291,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "board",
-     "items": [
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Artibeus_inopinatus_(10.3897-evolsyst.4.49377)_Figure_4.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Artibeus_inopinatus_%2810.3897-evolsyst.4.49377%29_Figure_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Turcios-Casco MA, Ávila-Palma HD, Ordoñez Trejo EJ, Soler Orellana JA, Ordoñez Mazier DI, Meza-Flores DE, Velásquez A (2",
-       "license": "CC BY 4.0",
-       "attribution": "Turcios-Casco MA, Ávila-Palma HD, Ordoñez Trejo EJ, Soler Orellana JA, Ordoñez Mazier DI, Meza-Flores DE, Velásquez A (2, CC BY 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Artibeus_inopinatus_(10.3897-zse.96.51059)_Figure_1.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Artibeus_inopinatus_%2810.3897-zse.96.51059%29_Figure_1.jpg/1280px-Artibeus_inopinatus_%2810.3897-zse.96.51059%29_Figure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Turcios-Casco MA, Ávila-Palma HD, LaVal RК, Stevens RD, Ordoñez-Trejo EJ, Soler-Orellana JA, Ordoñez-Mazier DI (2020) A ",
-       "license": "CC BY 4.0",
-       "attribution": "Turcios-Casco MA, Ávila-Palma HD, LaVal RК, Stevens RD, Ordoñez-Trejo EJ, Soler-Orellana JA, Ordoñez-Mazier DI (2020) A , CC BY 4.0, via Wikimedia Commons"
-      }
-     ]
-    }
+    "reference": null
    }
   },
   {
@@ -320631,15 +320642,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:GilbertsPotoroo.JPG",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/GilbertsPotoroo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Mick wackers at English Wikipedia",
-     "license": "CC BY 3.0",
-     "attribution": "Mick wackers at English Wikipedia, CC BY 3.0, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -321651,7 +321654,7 @@
      "type": "photo",
      "source": "commons",
      "page": "https://commons.wikimedia.org/wiki/File:Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg/500px-Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg",
      "author": "Jean-Pierre Hugot",
      "license": "CC BY 2.5",
      "attribution": "Jean-Pierre Hugot, CC BY 2.5, via Wikimedia Commons"
@@ -321716,15 +321719,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Dipodillus_campestris_-_North_African_Gerbil.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dipodillus_campestris_-_North_African_Gerbil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Micktherocktapper",
-     "license": "CC BY-SA 4.0",
-     "attribution": "Micktherocktapper, CC BY-SA 4.0, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -322402,15 +322397,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Rattus_baluensis_visiting_Nepenthes_rajah.png",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Rattus_baluensis_visiting_Nepenthes_rajah.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Ch'ien Lee",
-     "license": "CC BY 2.5",
-     "attribution": "Ch'ien Lee, CC BY 2.5, via Wikimedia Commons"
-    }
+    "reference": null
    }
   },
   {
@@ -324608,7 +324595,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Ctenomys_tucumanus.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ctenomys_tucumanus.jpg/960px-Ctenomys_tucumanus.jpg",
+     "author": "Er-wiki",
+     "license": "CC BY-SA 3.0",
+     "attribution": "Er-wiki, CC BY-SA 3.0, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -324668,12 +324663,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "inaturalist",
-     "page": "https://www.inaturalist.org/photos/38864099",
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/38864099/large.jpeg",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Ctenomys_tuconax_38864099.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ctenomys_tuconax_38864099.jpg/960px-Ctenomys_tuconax_38864099.jpg",
      "author": "Diego Carús",
      "license": "CC0",
-     "attribution": "no rights reserved, uploaded by Diego Carús"
+     "attribution": "Diego Carús, CC0, via Wikimedia Commons"
     }
    }
   },
@@ -325945,13 +325940,34 @@
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "source": "inaturalist",
-     "page": "https://www.inaturalist.org/photos/292073213",
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/292073213/large.jpeg",
-     "author": "André Ambrozio",
-     "license": "CC BY",
-     "attribution": "(c) André Ambrozio, some rights reserved (CC BY), uploaded by André Ambrozio"
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Cavia_intermedia_f825.JPG",
+       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Cavia_intermedia_f825.JPG/500px-Cavia_intermedia_f825.JPG",
+       "author": "Carlos H. Salvador",
+       "license": "Public domain",
+       "attribution": "Carlos H. Salvador, Public domain, via Wikimedia Commons"
+      },
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Caviidae.png",
+       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Caviidae.png/1280px-Caviidae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "author": "Lynx Edicions",
+       "license": "CC BY 4.0",
+       "attribution": "Lynx Edicions, CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "inaturalist",
+       "type": "photo",
+       "page": "https://www.inaturalist.org/photos/292073213",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/292073213/large.jpeg",
+       "author": "André Ambrozio",
+       "license": "CC BY",
+       "attribution": "(c) André Ambrozio, some rights reserved (CC BY), uploaded by André Ambrozio"
+      }
+     ]
     }
    }
   },
@@ -326245,7 +326261,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Bornean_Mountain_Ground_Squirrel_(Dremomys_everetti)_(7113326479).jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bornean_Mountain_Ground_Squirrel_%28Dremomys_everetti%29_%287113326479%29.jpg/960px-Bornean_Mountain_Ground_Squirrel_%28Dremomys_everetti%29_%287113326479%29.jpg",
+     "author": "Thomas Brown",
+     "license": "CC BY 2.0",
+     "attribution": "Thomas Brown, CC BY 2.0, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -331625,26 +331649,13 @@
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "board",
-     "items": [
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Indus_river_Dolphin_,_The_National_Aquatic_Animal_of_Pakistan.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Indus_river_Dolphin_%2C_The_National_Aquatic_Animal_of_Pakistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Shiana1",
-       "license": "CC0",
-       "attribution": "Shiana1, CC0, via Wikimedia Commons"
-      },
-      {
-       "source": "inaturalist",
-       "type": "photo",
-       "page": "https://www.inaturalist.org/photos/254054195",
-       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/254054195/large.jpeg",
-       "author": "Tony King",
-       "license": "CC BY",
-       "attribution": "(c) Tony King, alguns direitos reservados (CC BY), carregado por Tony King"
-      }
-     ]
+     "type": "photo",
+     "source": "inaturalist",
+     "page": "https://www.inaturalist.org/photos/254054195",
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/254054195/large.jpeg",
+     "author": "Tony King",
+     "license": "CC BY",
+     "attribution": "(c) Tony King, alguns direitos reservados (CC BY), carregado por Tony King"
     }
    }
   },
@@ -332186,12 +332197,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Leopardus_tilcayo_(5x3_cropped).jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Leopardus_tilcayo_%285x3_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "source": "inaturalist",
+     "page": "https://www.inaturalist.org/photos/736661771",
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/736661771/large.jpg",
      "author": "Paola Nogales Ascarrunz",
-     "license": "CC BY-SA 4.0",
-     "attribution": "Paola Nogales Ascarrunz, CC BY-SA 4.0, via Wikimedia Commons"
+     "license": "CC BY",
+     "attribution": "(c) \nPaola Nogales Ascarrunz, some rights reserved (CC BY)"
     }
    }
   },
@@ -334127,12 +334138,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Pteralopex_anceps.jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Pteralopex_anceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "source": "inaturalist",
+     "page": "https://www.inaturalist.org/photos/465894809",
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/465894809/large.jpg",
      "author": "DeadMonkey8984",
-     "license": "CC BY-SA 3.0",
-     "attribution": "DeadMonkey8984, CC BY-SA 3.0, via Wikimedia Commons"
+     "license": "CC BY-SA",
+     "attribution": "(c) \nDeadMonkey8984, some rights reserved (CC BY-SA)"
     }
    }
   },
@@ -334926,7 +334937,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Molossops_neglectus_(10.3897-zoologia.37.e36514)_Figures_18%E2%80%9329_(cropped).jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg/500px-Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg",
+     "author": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Bot",
+     "license": "CC BY 4.0",
+     "attribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Bot, CC BY 4.0, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -335744,27 +335763,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "board",
-     "items": [
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Gracilinanus_emiliae_2.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gracilinanus_emiliae_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Kristof Zyskowski",
-       "license": "CC BY 4.0",
-       "attribution": "Kristof Zyskowski, CC BY 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Gracilinanus_emiliae_dorsal.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gracilinanus_emiliae_dorsal.jpg/1280px-Gracilinanus_emiliae_dorsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Natural History Museum",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Natural History Museum, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-     ]
-    }
+    "reference": null
    }
   },
   {
@@ -337700,7 +337699,7 @@
       {
        "source": "commons",
        "page": "https://commons.wikimedia.org/wiki/File:Sigmodon_hispidus1.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sigmodon_hispidus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sigmodon_hispidus1.jpg/500px-Sigmodon_hispidus1.jpg",
        "author": "James Gathany",
        "license": "Public domain",
        "attribution": "James Gathany, Public domain, via Wikimedia Commons"
@@ -338826,12 +338825,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "inaturalist",
-     "page": "https://www.inaturalist.org/photos/163601501",
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/163601501/large.jpg",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA_%D0%B1%D1%80%D0%B0%D0%BD%D0%B4%D1%82%D0%B0.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA_%D0%B1%D1%80%D0%B0%D0%BD%D0%B4%D1%82%D0%B0.jpg/500px-%D0%A5%D0%BE%D0%BC%D1%8F%D0%BA_%D0%B1%D1%80%D0%B0%D0%BD%D0%B4%D1%82%D0%B0.jpg",
      "author": "Епись",
-     "license": "CC BY-SA",
-     "attribution": "(c) Епись, some rights reserved (CC BY-SA)"
+     "license": "CC BY-SA 4.0",
+     "attribution": "Епись, CC BY-SA 4.0, via Wikimedia Commons"
     }
    }
   },
@@ -347207,27 +347206,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "board",
-     "items": [
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Carollia_benkeithi_I.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Carollia_benkeithi_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Unknown authorUnknown author",
-       "license": "CC BY 4.0",
-       "attribution": "Unknown authorUnknown author, CC BY 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Carollia_benkeithi.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Carollia_benkeithi.jpg/1280px-Carollia_benkeithi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Aaron dp",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Aaron dp, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-     ]
-    }
+    "reference": null
    }
   },
   {
@@ -347439,7 +347418,7 @@
       {
        "source": "commons",
        "page": "https://commons.wikimedia.org/wiki/File:Macaca_leucogenys_female.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Macaca_leucogenys_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Macaca_leucogenys_female.jpg/500px-Macaca_leucogenys_female.jpg",
        "author": "Cheng Li",
        "license": "CC BY-SA 3.0",
        "attribution": "Cheng Li, CC BY-SA 3.0, via Wikimedia Commons"
@@ -354446,12 +354425,12 @@
     "license": "CC-BY-4.0",
     "reference": {
      "type": "photo",
-     "source": "commons",
-     "page": "https://commons.wikimedia.org/wiki/File:De_Winton%27s_golden_mole_(Cryptochloris_wintoni).jpg",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/De_Winton%27s_golden_mole_%28Cryptochloris_wintoni%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "source": "inaturalist",
+     "page": "https://www.inaturalist.org/photos/337842804",
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/337842804/large.jpeg",
      "author": "Jp le Roux",
-     "license": "CC BY-SA 4.0",
-     "attribution": "Jp le Roux, CC BY-SA 4.0, via Wikimedia Commons"
+     "license": "CC BY-SA",
+     "attribution": "(c) Jp le Roux, some rights reserved (CC BY-SA), uploaded by Jp le Roux"
     }
    }
   },
@@ -360638,7 +360617,15 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "photo",
+     "source": "commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Lophuromyssikapusi.jpg",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Lophuromyssikapusi.jpg/500px-Lophuromyssikapusi.jpg",
+     "author": "No machine-readable author provided. Aranae assumed (based on copyright claims).",
+     "license": "Public domain",
+     "attribution": "No machine-readable author provided. Aranae assumed (based on copyright claims)., Public domain, via Wikimedia Commons"
+    }
    }
   },
   {
@@ -362749,27 +362736,7 @@
     "reviewScore": null,
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
-    "reference": {
-     "type": "board",
-     "items": [
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fam.Ctenomyidae,_Ctenomys_emilianus_-Tuco-tuco_neuquino,_Salto_El_Agrio,_2015_03_10_IMG_8452.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fam.Ctenomyidae%2C_Ctenomys_emilianus_-Tuco-tuco_neuquino%2C_Salto_El_Agrio%2C_2015_03_10_IMG_8452.jpg/1280px-Fam.Ctenomyidae%2C_Ctenomys_emilianus_-Tuco-tuco_neuquino%2C_Salto_El_Agrio%2C_2015_03_10_IMG_8452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Juan Diego Döke",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Juan Diego Döke, CC BY-SA 4.0, via Wikimedia Commons"
-      },
-      {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tuco_tuco.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tuco_tuco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-       "author": "Valentín González Feltrup",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Valentín González Feltrup, CC BY-SA 4.0, via Wikimedia Commons"
-      }
-     ]
-    }
+    "reference": null
    }
   },
   {
@@ -375083,13 +375050,26 @@
     "meetsQualityBar": false,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "source": "inaturalist",
-     "page": "https://www.inaturalist.org/photos/589627918",
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/589627918/large.jpg",
-     "author": "Unknown author",
-     "license": "CC BY",
-     "attribution": "(c) Unknown author, some rights reserved (CC BY)"
+     "type": "board",
+     "items": [
+      {
+       "source": "commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Neogale_africana.jpg",
+       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Neogale_africana.jpg/500px-Neogale_africana.jpg",
+       "author": "Unknown authorUnknown author",
+       "license": "CC BY 4.0",
+       "attribution": "Unknown authorUnknown author, CC BY 4.0, via Wikimedia Commons"
+      },
+      {
+       "source": "inaturalist",
+       "type": "photo",
+       "page": "https://www.inaturalist.org/photos/589627918",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/589627918/large.jpg",
+       "author": "Unknown author",
+       "license": "CC BY",
+       "attribution": "(c) Unknown author, some rights reserved (CC BY)"
+      }
+     ]
     }
    }
   },

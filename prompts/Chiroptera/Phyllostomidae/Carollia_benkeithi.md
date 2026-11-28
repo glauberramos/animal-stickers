@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): smaller and darker, wi
 
 ## References
 
-- [Unknown authorUnknown author](https://commons.wikimedia.org/wiki/File:Carollia_benkeithi_I.jpg), CC BY 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/1/1b/Carollia_benkeithi_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-- [Aaron dp](https://commons.wikimedia.org/wiki/File:Carollia_benkeithi.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Carollia_benkeithi.jpg/1280px-Carollia_benkeithi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

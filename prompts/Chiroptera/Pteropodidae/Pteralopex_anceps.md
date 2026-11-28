@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): much shorter blunt mon
 
 ## References
 
-- [DeadMonkey8984](https://commons.wikimedia.org/wiki/File:Pteralopex_anceps.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/6/67/Pteralopex_anceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+- [DeadMonkey8984](https://www.inaturalist.org/photos/465894809), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/465894809/large.jpg)
 
 ## Review
 

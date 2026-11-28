@@ -34,6 +34,7 @@ Difference from the most similar species (must be shown): plain dark tail lacks 
 
 ## References
 
+- [Unknown authorUnknown author](https://commons.wikimedia.org/wiki/File:Neogale_africana.jpg), CC BY 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Neogale_africana.jpg/500px-Neogale_africana.jpg)
 - [Unknown author](https://www.inaturalist.org/photos/589627918), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/589627918/large.jpg)
 
 ## Review

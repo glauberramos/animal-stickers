@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler and sandier, wit
 
 ## References
 
-- [Eu-151](https://commons.wikimedia.org/wiki/File:Gelbbrustmaus_004.JPG), CC0 · [image](https://upload.wikimedia.org/wikipedia/commons/e/e1/Gelbbrustmaus_004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+- [Eu-151](https://commons.wikimedia.org/wiki/File:Gelbbrustmaus_004.JPG), CC0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Gelbbrustmaus_004.JPG/960px-Gelbbrustmaus_004.JPG)
 
 ## Review
 

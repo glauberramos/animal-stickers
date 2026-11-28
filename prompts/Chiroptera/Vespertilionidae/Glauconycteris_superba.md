@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): bold panda-like black-
 
 ## References
 
-- [Reeder D, Helgen K, Vodzak M, Lunde D, Ejotre I](https://commons.wikimedia.org/wiki/File:Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg), CC BY 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/b/bb/Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+- [Reeder D, Helgen K, Vodzak M, Lunde D, Ejotre I](https://commons.wikimedia.org/wiki/File:Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg), CC BY 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg/500px-Niumbaha_superba_nostril_shape_and_orientation_-_ZooKeys-285-089-g003-top-right.jpeg)
 
 ## Review
 

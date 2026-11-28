@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): externally very simila
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [USDA Forest Service Northern Region](https://commons.wikimedia.org/wiki/File:Haida_Ermine_(Mustela_haidarum).jpg), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Haida_Ermine_%28Mustela_haidarum%29.jpg/960px-Haida_Ermine_%28Mustela_haidarum%29.jpg)
 
 ## Review
 
