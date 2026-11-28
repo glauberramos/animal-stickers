@@ -29,7 +29,7 @@ This butterfly: Red-spotted Admiral, Limenitis arthemis. Draw the adult, uppersi
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: large admiral with broad rounded wings and no tails; dark black-brown ground colour with strong blue iridescence on the hindwings and outer forewings; no continuous white band across the wings; forewing tip has a small cluster of white spots near the leading edge; forewing outer margin has a row of orange-red spots; hindwing has black veins over blue sheen and a row of orange-red crescent spots just inside the outer edge; wing edges scalloped with pale checks in the fringe; body black above; antennae black with clubbed tips.
 Difference from the most similar species (must be shown): has no hindwing tails and has white spots near the forewing tip plus orange-red marginal spots; Battus philenor has tailed hindwings and a smoother solid blue hindwing field
-(most similar: Battus philenor).
+(most similar: Pipevine Swallowtail, Battus philenor).
 ```
 
 ## References

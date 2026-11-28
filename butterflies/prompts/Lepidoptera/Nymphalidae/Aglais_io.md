@@ -29,7 +29,7 @@ This butterfly: European Peacock Butterfly, Aglais io. Draw the adult, upperside
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: large butterfly with broad scalloped wings; rich red to maroon ground colour; each forewing has a huge eyespot near the tip, made of blue, black, yellow and white rings within a dark apical patch; forewing leading edge has black and yellow blotches near the base and tip; each hindwing has a large round blue-centred black eyespot near the outer leading corner; hindwing inner half dark brown to black with red outer area; outer borders dark and scalloped; body dark brown and furry; antennae black with clubbed tips.
 Difference from the most similar species (must be shown): has four very large blue-centred eyespots, while Aglais urticae has rows of small black spots on orange wings and no large peacock eyespots
-(most similar: Aglais urticae).
+(most similar: Small Tortoiseshell, Aglais urticae).
 ```
 
 ## References

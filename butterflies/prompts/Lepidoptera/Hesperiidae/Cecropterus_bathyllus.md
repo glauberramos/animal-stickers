@@ -1,0 +1,49 @@
+# Southern Cloudywing · *Cecropterus bathyllus*
+
+`Lepidoptera / Hesperiidae` · sticker: `butterflies/stickers/Hesperiidae/Cecropterus_bathyllus.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Southern Cloudywing, Cecropterus bathyllus. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-small dark skipper with a stout body and pointed forewings; wings uniform dark chocolate-brown with a cloudy grey-brown sheen; forewing has three small translucent white subapical spots in a short diagonal row, two larger glassy spots across the middle, and a small opaque whitish spot at the end of the cell; hindwing upperside plain dark brown with no bright spots, only faint darker bands; fringe pale grey-brown; body dark brown and furry; antennae brown with pale rings and hooked clubs.
+Difference from the most similar species (must be shown): forewing has a clearer set of glassy white spots and an opaque pale cell-end spot; C. pylades is plainer, usually with fewer or duller forewing spots
+(most similar: Northern Cloudywing, Cecropterus pylades).
+```
+
+## References
+
+- [Kristof Zyskowski &amp; Yulia Bereshpolova](https://commons.wikimedia.org/wiki/File:Cecropterus_bathyllus_(Southern_Cloudywing).jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cecropterus_bathyllus_%28Southern_Cloudywing%29.jpg/1280px-Cecropterus_bathyllus_%28Southern_Cloudywing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Judy Gallagher](https://www.inaturalist.org/photos/4877958), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4877958/large.jpg)
+- [Arlo Sitimans](https://www.inaturalist.org/observations/337321141), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/613173979/large.jpg)
+- [Dan Riley](https://www.inaturalist.org/observations/294731898), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/530517715/large.jpg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

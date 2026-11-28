@@ -29,7 +29,7 @@ This butterfly: Black Swallowtail, Papilio polyxenes. Draw the adult male, upper
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: large black swallowtail with broad triangular forewings; black ground colour; forewing has two rows of yellow spots, a broken row of small yellow spots near the outer edge and a row of larger yellow spots across the middle; hindwing has a broad curved band of large yellow spots, blue dusting between that band and the edge, and an orange-red eyespot with a black centre near the inner tail corner; each hindwing has one short black tail tipped with yellow; wing edges scalloped with yellow marginal spots; body black with yellow side spots; antennae black.
 Difference from the most similar species (must be shown): shows two clear rows of yellow spots on the forewing and a yellow-spotted hindwing band; Battus philenor is mostly black with a solid blue hindwing sheen and lacks the yellow bands
-(most similar: Battus philenor).
+(most similar: Pipevine Swallowtail, Battus philenor).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This butterfly: Speckled Wood, Pararge aegeria. Draw the adult, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: medium-small woodland butterfly with rounded wings; dark chocolate-brown ground colour; forewing has several irregular pale cream to yellow patches along the leading edge and outer half; one black eyespot with a white pupil sits near the forewing tip inside a pale patch; hindwing has a row of three to four black eyespots with white pupils, each set in a pale yellow patch; outer margins lightly scalloped and fringed brown and cream; body brown and hairy; antennae brown with pale-ringed clubs.
 Difference from the most similar species (must be shown): overall dark brown with separate cream spots, not orange-brown with broad orange bands; forewing normally has one apical eyespot rather than two large forewing eyespots
-(most similar: Lasiommata megera).
+(most similar: Wall Brown, Lasiommata megera).
 ```
 
 ## References

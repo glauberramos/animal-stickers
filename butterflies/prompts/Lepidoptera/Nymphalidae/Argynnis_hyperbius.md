@@ -1,0 +1,49 @@
+# Tropical Fritillary · *Argynnis hyperbius*
+
+`Lepidoptera / Nymphalidae` · sticker: `butterflies/stickers/Nymphalidae/Argynnis_hyperbius.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Tropical Fritillary, Argynnis hyperbius. Draw the adult female, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large fritillary with long rounded forewings; basal half of forewing bright orange with several round black spots and black bars; outer half of forewing dark brown to black, cut by a diagonal band of five white oval spots and two smaller white spots near the tip; hindwing upperside orange with neat rows of round black spots, black chevrons before the edge, and a dark scalloped outer border; wing fringe pale and dark checked; body dark brown with orange hairs; antennae dark with pale-ringed shafts and clubbed tips.
+Difference from the most similar species (must be shown): female has a black forewing apex and outer half with a bold diagonal white band; Silver-washed Fritillary lacks this black-and-white forewing panel
+(most similar: Silver-washed Fritillary, Argynnis paphia).
+```
+
+## References
+
+- [Atanu Bose Photography](https://commons.wikimedia.org/wiki/File:Close_wing_mud-puddling_position_of_Argynnis_hyperbius_(Linnaeus,1763)_-_Tropical_Fritillary.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Close_wing_mud-puddling_position_of_Argynnis_hyperbius_%28Linnaeus%2C1763%29_-_Tropical_Fritillary.jpg/1280px-Close_wing_mud-puddling_position_of_Argynnis_hyperbius_%28Linnaeus%2C1763%29_-_Tropical_Fritillary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [池田正樹 (talk)masaki ikeda](https://commons.wikimedia.org/wiki/File:Argynnis_butterfly_SEP01sai.jpg), CC BY-SA 3.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Argynnis_butterfly_SEP01sai.jpg/1280px-Argynnis_butterfly_SEP01sai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Bennylie](https://commons.wikimedia.org/wiki/File:9025_bennylie_002.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/9025_bennylie_002.jpg/1280px-9025_bennylie_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Laitche](https://commons.wikimedia.org/wiki/File:A_argynnis_butterfly_in_front_of_my_house.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/A_argynnis_butterfly_in_front_of_my_house.jpg/1280px-A_argynnis_butterfly_in_front_of_my_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

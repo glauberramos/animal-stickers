@@ -1,0 +1,49 @@
+# Lesbia Clouded Yellow · *Colias lesbia*
+
+`Lepidoptera / Pieridae` · sticker: `butterflies/stickers/Pieridae/Colias_lesbia.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Lesbia Clouded Yellow, Colias lesbia. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium clouded yellow with rounded wings; ground colour rich lemon-yellow to orange-yellow; forewing has a single small black discal spot and a broad black outer border, widest at the apex and cut by yellow vein streaks; hindwing has a round orange discal spot and a narrower black outer border; fringes pale pinkish to yellow-white; body yellow-haired above with darker thorax; antennae pink-brown with darker clubs.
+Difference from the most similar species (must be shown): usually clearer yellow and less deep orange; black borders are more strongly broken by yellow veins, and the hindwing discal spot is a distinct orange round spot
+(most similar: Colias croceus).
+```
+
+## References
+
+- [Josef Grieshuber](https://www.inaturalist.org/photos/66367980), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/66367980/large.jpg)
+- [Kahio Tiberio Mazon](https://www.inaturalist.org/photos/21388311), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/21388311/large.jpeg)
+- [Tomás Tamagno](https://www.inaturalist.org/observations/129068171), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/219292291/large.jpeg)
+- [Holger Braun](https://www.inaturalist.org/observations/80280721), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/131567935/large.jpg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

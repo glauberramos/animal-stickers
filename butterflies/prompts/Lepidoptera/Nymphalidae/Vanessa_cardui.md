@@ -29,7 +29,7 @@ This butterfly: Painted Lady, Vanessa cardui. Draw the adult, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: medium-sized butterfly with angular forewings; salmon-orange ground colour crossed by black patches and bars; forewing tip black with four to five white spots of different sizes; forewing has a black basal patch, a black bar across the middle, and black marks along the outer edge; hindwing orange-brown with a row of four small black eyespots near the outer margin, the rear spots often blue-centred; outer borders black with pale checks in the fringe; body brown and furry; antennae black with pale-tipped clubs.
 Difference from the most similar species (must be shown): hindwing upperside has four small black eyespots rather than two large eyespots, and the forewing lacks a single conspicuous white spot set in the orange middle area
-(most similar: Vanessa virginiensis).
+(most similar: American Lady, Vanessa virginiensis).
 ```
 
 ## References

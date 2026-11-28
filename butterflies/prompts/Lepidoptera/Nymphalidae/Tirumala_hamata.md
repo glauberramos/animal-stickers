@@ -1,0 +1,49 @@
+# Blue Wanderer · *Tirumala hamata*
+
+`Lepidoptera / Nymphalidae` · sticker: `butterflies/stickers/Nymphalidae/Tirumala_hamata.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Blue Wanderer, Tirumala hamata. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large danain with long rounded forewings; dark chocolate-brown to black ground colour; forewing filled with translucent blue-white streaks, including two long streaks in the cell and a short hooked pale mark near the cell end; outer forewing has long oval blue-white dashes between the veins and a row of small pale dots near the margin; hindwing with seven long blue-white radial streaks from the base and a complete row of oval blue-white spots inside the dark border; margins smooth and tailless; black body spotted with white; antennae black.
+Difference from the most similar species (must be shown): forewing cell has a distinctive short hooked pale mark and the blue-white marks are larger and more glassy; the overall colour is bluer rather than grey-white
+(most similar: Blue Tiger, Tirumala limniace).
+```
+
+## References
+
+- [Jacqui Geux](https://www.inaturalist.org/observations/44844748), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/71092987/large.jpeg)
+- [Cheongweei Gan](https://www.inaturalist.org/observations/191835944), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/336638754/large.jpg)
+- [Oliver Spnović](https://www.inaturalist.org/observations/288928133), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/519638671/large.jpg)
+- [Marilyn Connell](https://www.inaturalist.org/observations/78437559), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/128369221/large.jpeg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

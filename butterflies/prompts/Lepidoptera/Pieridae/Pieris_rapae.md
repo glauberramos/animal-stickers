@@ -29,7 +29,7 @@ This butterfly: Small White, Pieris rapae. Draw the adult female, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: small white butterfly with rounded wings; clean white ground colour; forewing tip has a small charcoal-grey triangular patch that runs along the leading edge and only a short way down the outer edge; each forewing has two round black spots in the middle and a dark dash on the inner edge; each hindwing has one black spot near the leading edge; thin grey dusting at the wing bases; body dark grey with white hairs; antennae black and white with clubbed tips.
 Difference from the most similar species (must be shown): smaller, with a much smaller grey-black forewing tip patch and smaller round forewing spots
-(most similar: Pieris brassicae).
+(most similar: Large White, Pieris brassicae).
 ```
 
 ## References

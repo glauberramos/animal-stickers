@@ -29,7 +29,7 @@ This butterfly: Eastern Tiger Swallowtail, Papilio glaucus. Draw the adult male,
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: very large swallowtail; pale yellow ground colour with four broad black tiger stripes across the forewing and two continuing onto the hindwing; broad black borders with a row of yellow crescents; hindwing with a long black tail and an orange spot and some blue scaling near the inner corner; black body with yellow sides; antennae black.
 Difference from the most similar species (must be shown): larger; the yellow crescent spots along the forewing underside border separate, not merged into a band; hindwing black border narrower
-(most similar: Papilio canadensis).
+(most similar: Canadian Tiger Swallowtail, Papilio canadensis).
 ```
 
 ## References

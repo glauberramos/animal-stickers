@@ -1,0 +1,49 @@
+# Guatemalan Cracker · *Hamadryas guatemalena*
+
+`Lepidoptera / Nymphalidae` · sticker: `butterflies/stickers/Nymphalidae/Hamadryas_guatemalena.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Guatemalan Cracker, Hamadryas guatemalena. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-large cracker butterfly with wings held flat and squared; upperside mottled black, brown, grey, and pale blue-white like bark; forewing has a dark basal area, a pale blue-grey median patch broken into angular tiles, several small white subapical spots, and a dark outer border with pale blue crescent marks; hindwing similarly marbled with a broad pale blue-grey central area and a row of pale blue submarginal crescents; wing edges slightly scalloped; body dark and speckled grey-blue; antennae black with small clubs.
+Difference from the most similar species (must be shown): more blue-grey and boldly tiled above, with clearer pale blue submarginal crescents and a broader pale central patch than the plainer grey-brown Hamadryas februa
+(most similar: Gray Cracker, Hamadryas februa).
+```
+
+## References
+
+- [Anne Toal Camera location26° 11′ 08.5″ N, 98° 22′ 51.8″ W View this and other nearby images on: OpenStreetMap 26.185694;](https://commons.wikimedia.org/wiki/File:Guatemalan_Cracker_(Hamadryas_guatemalena),_ventral.jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Guatemalan_Cracker_%28Hamadryas_guatemalena%29%2C_ventral.jpg/1280px-Guatemalan_Cracker_%28Hamadryas_guatemalena%29%2C_ventral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Bernard DUPONT from FRANCE](https://commons.wikimedia.org/wiki/File:Guatemalan_Cracker_(Hamadryas_guatemalena)_(8370178961).jpg), CC BY-SA 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Guatemalan_Cracker_%28Hamadryas_guatemalena%29_%288370178961%29.jpg/1280px-Guatemalan_Cracker_%28Hamadryas_guatemalena%29_%288370178961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Anne Toal](https://commons.wikimedia.org/wiki/File:Guatemalan_Cracker_(Hamadryas_guatemalena)_2.jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Guatemalan_Cracker_%28Hamadryas_guatemalena%29_2.jpg/1280px-Guatemalan_Cracker_%28Hamadryas_guatemalena%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Giovana A. Valencia](https://commons.wikimedia.org/wiki/File:Hamadryas_guatemalena_252813166.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hamadryas_guatemalena_252813166.jpg/1280px-Hamadryas_guatemalena_252813166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

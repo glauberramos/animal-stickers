@@ -1,0 +1,49 @@
+# Juba Skipper · *Hesperia juba*
+
+`Lepidoptera / Hesperiidae` · sticker: `butterflies/stickers/Hesperiidae/Hesperia_juba.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Juba Skipper, Hesperia juba. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-large skipper with pointed forewings; upperside golden-orange to tawny; forewing with a wide dark-brown outer border, dark costa, dark veins, a long narrow black male stigma angled across the centre, and a curved row of small pale translucent subapical spots; hindwing orange with a broad smoky-brown border and darker scaling along the leading edge; fringe pale buff with slight dark checks; body furry brown above with tawny sides; antennae brown, pale-ringed, with hooked clubs.
+Difference from the most similar species (must be shown): larger and broader-winged, with a wider dark forewing border and a longer black stigma; the look-alike usually shows more numerous bright square pale spots and a narrower border
+(most similar: Common Branded Skipper, Hesperia comma).
+```
+
+## References
+
+- [Terry Spivey, USDA Forest Service, Bugwood.org](https://commons.wikimedia.org/wiki/File:Hesperia_juba_1374466.jpg), CC BY 3.0 us · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hesperia_juba_1374466.jpg/1280px-Hesperia_juba_1374466.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Walter Siegmund (talk)](https://commons.wikimedia.org/wiki/File:Hesperia_juba_0093.JPG), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hesperia_juba_0093.JPG/1280px-Hesperia_juba_0093.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Robbie Hannawacker](https://www.inaturalist.org/photos/18046924), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/18046924/large.jpg)
+- [Eric Habisch](https://www.inaturalist.org/observations/134544316), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/229352189/large.jpeg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

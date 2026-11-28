@@ -29,7 +29,7 @@ This butterfly: Common Buckeye, Junonia coenia. Draw the adult, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: medium-sized butterfly with squared forewings and scalloped edges; warm brown ground colour; each forewing has two orange bars near the base and a broad pale cream band before the tip; forewing has two eyespots, one small black-and-white spot near the leading edge and one larger black eyespot with yellow and blue rings in the lower outer half; each hindwing has two large eyespots, the front one smaller and the rear one large with black, yellow, blue and orange rings; hindwing outer margin has an orange submarginal band and a pale tan edge; body brown and hairy; antennae dark with pale-tipped clubs.
 Difference from the most similar species (must be shown): has a bold pale cream forewing band and two strongly ringed eyespots on each hindwing; Junonia evarete is plainer brown with less contrasting bands and smaller, less colourful eyespots
-(most similar: Junonia evarete).
+(most similar: South American Tropical Buckeye, Junonia evarete).
 ```
 
 ## References

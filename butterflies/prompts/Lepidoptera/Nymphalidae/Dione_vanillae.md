@@ -29,7 +29,7 @@ This butterfly: Gulf Fritillary, Dione vanillae. Draw the adult male, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: large, long-winged fritillary with narrow pointed forewings and rounded hindwings; bright pumpkin-orange ground colour; forewing has three black spots in the cell, several round black spots beyond the cell, and black streaks along the veins near the outer half; forewing outer edge has a narrow black border; hindwing orange with scattered black spots near the base and middle, plus a broad dark border containing a row of pale orange crescents; no tails; body orange-brown above; antennae thin and black with clubbed tips.
 Difference from the most similar species (must be shown): has many black spots on both wings and a dark bordered hindwing, while Dryas iulia is mostly plain orange with only a black forewing tip and edge
-(most similar: Dryas iulia).
+(most similar: Julia Heliconian, Dryas iulia).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This butterfly: Fiery Skipper, Hylephila phyleus. Draw the adult male, upperside
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: small compact skipper with stout body and pointed forewings; brilliant orange to golden ground colour; forewing has a jagged black outer border, black along the leading edge and base, and a short thick black diagonal stigma in the middle; a few small dark spots sit near the forewing outer half; hindwing bright orange with a broad uneven black border, especially along the outer and leading edges; fringe checkered orange and black; body orange-brown and furry; antennae short with hooked dark clubs.
 Difference from the most similar species (must be shown): brighter fiery orange with a more jagged black border and a short thick stigma; Atalopedes campestris is duller and browner with a longer, more oblique black stigma
-(most similar: Atalopedes campestris).
+(most similar: Field Skipper, Atalopedes campestris).
 ```
 
 ## References

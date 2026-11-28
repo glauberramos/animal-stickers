@@ -29,7 +29,7 @@ This butterfly: Monarch, Danaus plexippus. Draw the adult male, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: large butterfly with long, rounded forewings; bright orange ground colour with thick black veins; broad black borders on all wings with two rows of small white dots; forewing tip black with a few larger orange and white spots; male has a small black scent patch on a vein in the middle of each hindwing; black body with white dots on the head and thorax; antennae black with clubbed tips.
 Difference from the most similar species (must be shown): no black line crossing the hindwing; larger, with longer forewings and paler orange
-(most similar: Limenitis archippus).
+(most similar: Viceroy, Limenitis archippus).
 ```
 
 ## References

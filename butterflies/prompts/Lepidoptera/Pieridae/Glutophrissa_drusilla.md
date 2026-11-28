@@ -1,0 +1,49 @@
+# Florida White · *Glutophrissa drusilla*
+
+`Lepidoptera / Pieridae` · sticker: `butterflies/stickers/Pieridae/Glutophrissa_drusilla.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Florida White, Glutophrissa drusilla. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium white butterfly with rounded wings; upperside clean chalky white; forewing has a black triangular apical patch along the costa and wing tip, enclosing two or three small white spots near the tip; outer margin of forewing narrowly black near the apex but mostly white below; hindwing plain white with no dark border and only faint yellowish shading near the base; body white below and grey above; antennae dark with pale clubs.
+Difference from the most similar species (must be shown): forewing apex has a compact black triangular patch with small white spots, while the hindwing upperside is plain white and lacks the heavier dark marginal markings of Ascia monuste
+(most similar: Great Southern White, Ascia monuste).
+```
+
+## References
+
+- [Dennis Vollmar](https://www.inaturalist.org/photos/147916846), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/147916846/large.jpg)
+- [Drew Baxter](https://www.inaturalist.org/observations/146436850), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/251760095/large.jpeg)
+- [Francisco Farriols Sarabia](https://www.inaturalist.org/observations/1119171), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1406760/large.JPG)
+- [Hugo Hulsberg](https://www.inaturalist.org/observations/322456470), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/583337341/large.jpg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.

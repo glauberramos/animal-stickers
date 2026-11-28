@@ -29,7 +29,7 @@ This butterfly: Red Admiral, Vanessa atalanta. Draw the adult, upperside.
 Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
 Key points: medium-sized; velvety black-brown ground colour; a bright orange-red band crossing the middle of each forewing diagonally; forewing tip black with a cluster of white spots and a small blue patch at the edge; hindwing black-brown with a broad orange-red band along the outer edge containing a row of small black dots, and a small blue spot near the tail corner; wing edges slightly scalloped; black body.
 Difference from the most similar species (must be shown): red band on the forewing narrow and unbroken, hindwing almost all dark apart from its red border
-(most similar: Vanessa indica).
+(most similar: Indian Red Admiral, Vanessa indica).
 ```
 
 ## References

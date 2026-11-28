@@ -1,0 +1,49 @@
+# Mexican Silverspot · *Dione moneta*
+
+`Lepidoptera / Nymphalidae` · sticker: `butterflies/stickers/Nymphalidae/Dione_moneta.webp`
+
+Attach the reference photos listed below as image 1 (one image, or a board of several).
+
+```
+WINGS: draw all four wings complete, at their true shape for this species, with any
+hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
+shorten or fold the wings, tails or antennae to make them fit.
+
+Image 1: reference photos of this species (several may be combined). Use them only
+to check the wing pattern and colours (upperside and underside), wing shape, tails,
+body and antennae; pose and angle follow the written rules, don't copy the photos;
+don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+
+1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
+around; wing tips, hindwing tails and antenna tips inside the frame. The whole
+background flat light grey #D9D9D9, no shadow; no white outline or sticker border
+around the butterfly. Realistic photographic look, crisp wing scales and a furry
+body, like a standard plate in an authoritative field guide; not an illustration,
+not a cartoon. The left and right wings are mirror images of each other. Copy the
+wing pattern of this species faithfully: the number, shape and position of bands,
+spots, eyespots and veins; never invent eyespots, bands, colours or iridescence the
+species doesn't have, and never draw patterns as neat grids. No text, labels,
+captions, pins, diagrams, comparison panels or insets anywhere.
+
+This butterfly: Mexican Silverspot, Dione moneta. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
+Key points: medium orange silverspot with long forewings and rounded hindwings; forewing underside bright orange at the base with black spots and short black bars, outer third paler tan with black-edged pale patches; hindwing underside reddish brown to tan, covered with many large oval metallic silver spots, each narrowly edged dark, including a row of silver ovals near the outer margin and several larger silver spots through the middle; outer margins thinly black and slightly scalloped; body orange-brown with pale underside; antennae dark with pale tips.
+Difference from the most similar species (must be shown): hindwing underside has many neat oval silver spots on a tan-brown ground, not long smeared silver streaks on a mottled brown ground; forewing is less elongated and less sharply pointed
+(most similar: Agraulis vanillae).
+```
+
+## References
+
+- [Hugo Hulsberg](https://www.inaturalist.org/photos/110649656), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/110649656/large.jpeg)
+- [John Rosford](https://www.inaturalist.org/observations/171137994), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/296933548/large.jpg)
+- [Juan Cruzado Cortés](https://www.inaturalist.org/observations/2373067), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2642932/large.JPG)
+- [Sandino Guerrero](https://www.inaturalist.org/observations/19954642), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30786189/large.jpeg)
+
+## Review
+
+Score 0–4 on each: identification, wing pattern and colours, wing shape and tails,
+body, head and antennae, proportions. Passes only if every score is at least 3,
+identification is 4, and it would work as this species' plate in a field guide. If
+it fails, write 1–3 corrections as sentences that can go straight into the prompt
+(e.g. "a single white band across the forewing, not two"), add them under
+"Corrections (these win over anything above):" and generate again.
