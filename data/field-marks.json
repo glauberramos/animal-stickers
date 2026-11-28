@@ -16366,7 +16366,10 @@
   "marks": "small tailless ape with very long arms reaching near the ground; body slim and upright; shaggy fur glossy black over head, body, arms and legs; two clean white eyebrow streaks above the eyes, separated by a black gap in the middle; dark bare face framed by black fur; no white hands, no white feet, no pale face ring; fingers long and hook-like",
   "similar": "Hylobates lar",
   "difference": "male is all black except for two white eyebrow streaks; lar gibbon usually has a pale face ring and white hands and feet, which this species lacks",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Gibbons have no tail at all: draw no tail of any kind; the rump is rounded and tailless."
+  ]
  },
  "Hsunycteris thomasi": {
   "pose": "flying-bat",
