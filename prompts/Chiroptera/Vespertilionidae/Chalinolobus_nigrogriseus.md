@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): hoary wattled bat is s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/130912), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/130912/large.jpg)
+- [Shanay Smyly](https://www.inaturalist.org/observations/369574339), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/675089375/large.jpg)
+- [Jon Luly](https://www.inaturalist.org/observations/163073533), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/282019130/large.jpg)
+- [Isabella Guerrieri](https://www.inaturalist.org/observations/406263132), All rights reserved · [image](https://static.inaturalist.org/photos/746381914/large.jpg)
 
 ## Review
 

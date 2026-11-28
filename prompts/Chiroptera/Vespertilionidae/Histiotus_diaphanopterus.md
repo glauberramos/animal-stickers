@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): wings are much paler a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Frederico Acaz Sonntag](https://www.inaturalist.org/photos/97780913), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/97780913/large.jpeg)
+- [Matheus C. Heinzelmann](https://www.inaturalist.org/observations/249775175), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/446565380/large.jpeg)
+- [Michael Speidel](https://www.inaturalist.org/observations/123702135), All rights reserved · [image](https://static.inaturalist.org/photos/209573100/large.jpeg)
+- [pabiophilia](https://www.inaturalist.org/observations/400386115), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/734730557/large.jpg)
 
 ## Review
 

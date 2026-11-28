@@ -4,9 +4,16 @@ Realistic, white-outlined stickers for the **mammal species with the most resear
 
 It follows the model of [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), whose bird stickers power the [Bird Collage](https://glauberramos.github.io/inat/bird-collage.html), so the same kind of collage can work for mammals.
 
-> **Status: draft.** **2,755 stickers** cover the **global top 3,000** mammal species on iNaturalist (Brazil's top 100 are all among them). The other 245 have no openly licensed photo on Wikimedia Commons or iNaturalist to draw from, so they have data and a prompt but no sticker yet.
+> **Status: draft.** **4,532 stickers**, one for **every mammal species with research-grade observations on iNaturalist** (Brazil's top 100 are all among them).
+>
+> Like [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), species without openly licensed photos are drawn from iNaturalist photos under other licenses, or from the written description alone. By reference terms: 3,177 `open`, 16 `mixed`, 1,281 `restricted`, 58 `none` (text only).
 
-- **Reference photos:** every sticker is drawn from a board of up to four CC0 / CC BY / CC BY-SA photos. They come from Wikimedia Commons first, with iNaturalist filling in only when Commons doesn't have enough.
+- **Reference photos:** stickers are drawn from a board of up to four photos.
+  - Openly licensed photos (CC0 / CC BY / CC BY-SA) come first: from Wikimedia Commons, with iNaturalist filling in when Commons doesn't have enough.
+  - When a species has fewer than two of those, the board is filled with iNaturalist photos under any license (CC BY-NC, ND, all rights reserved), as [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) does.
+  - A species with no photo anywhere is drawn from its written description alone. Those stickers are more likely to contain mistakes.
+  - `sticker.referenceTerms` says which case applies: `open`, `mixed`, `restricted` or `none`. Filter on it if the license of the references matters for your use.
+  - The photos are only shown to the image model, never included here. Whether a drawing made from a photo is bound by that photo's license is not settled law.
 - **Images:** `gpt-image-2.5-flare` (medium quality), via the OpenAI Images API.
 - **Field-mark cards:** about 300 were written one at a time. The rest were drafted in batches by `gpt-5.5` and are marked `"drafted"`. None have been checked by an expert.
 - **Review:** each sticker was reviewed by Claude against its reference photos and card. That is an AI check, not an expert one.
@@ -23,6 +30,7 @@ On iNaturalist, mammal observations are concentrated in few species: the top 100
 | `data/species.csv`, `data/names.csv`, `data/stickers.json` | Flattened and index versions of the same |
 | `data/field-marks.json` | The field-mark cards the prompts are built from, with reviewer corrections |
 | `data/review.json` | Review results of finished stickers |
+| `data/rejected-references.json` | Reference photos rejected in review (museum skins, skulls, paintings, maps, dead animals), with the reason; the picker never uses them |
 | `data/mdd/` | The Mammal Diversity Database v2.5, the full global mammal checklist (CC BY 4.0) |
 | `scripts/build.py` | Fetches the species list, data and reference photos, and writes everything in `data/` and `prompts/` |
 | `scripts/generate.py` | Generates a sticker image from a species' prompt and reference board with the OpenAI Images API |
@@ -48,7 +56,7 @@ Each prompt also works by hand: attach its reference photos and send it to any i
 ## Rebuilding the data
 
 ```bash
-python3 scripts/build.py                     # global top 3,000; uses the cache in .cache/
+python3 scripts/build.py --count 4600        # every species with research-grade observations; uses the cache in .cache/
 python3 scripts/build.py --refresh           # fetch everything again
 python3 scripts/build.py --count 3500        # extend the list
 python3 scripts/build.py --place 6878:100    # also include a place's top species (here Brazil's top 100)

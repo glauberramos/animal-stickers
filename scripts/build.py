@@ -20,6 +20,7 @@ import contextlib
 import csv
 import hashlib
 import json
+import os
 import pathlib
 import re
 import threading
@@ -38,9 +39,13 @@ INAT = "https://api.inaturalist.org/v1"
 MAMMALIA = 40151
 ELTON_URL = "https://ndownloader.figshare.com/files/5631084"  # EltonTraits 1.0 MamFuncDat.txt, CC0
 UA = "mammal-stickers/0.9 (https://github.com/glauberramos/mammal-stickers) python-urllib"
-VERSION = "0.9.0-draft"
+VERSION = "0.10.0-draft"
 REF_LICENSES = "cc0,cc-by,cc-by-sa"  # photo licenses that allow reuse and adaptation, including commercial
 REF_PHOTOS = 4
+# A species with fewer open photos than this gets its board filled with iNaturalist photos under any
+# license (CC BY-NC, ND, all rights reserved), as huashu-bird-sticker does. They are only looked at by
+# the image model, never redistributed; each item records its license and "open": false.
+MIN_OPEN = 2
 
 # EltonTraits follows Mammal Species of the World 3 (2005). Where iNat's current name differs, the
 # MSW3 name it maps to. Species split since 2005 take the mass of the species they were split from.
@@ -146,6 +151,9 @@ def _wait_for_api_slot():
         time.sleep(wait)
 
 
+# Seconds between Wikimedia requests. Thumbnails that have to be rendered fresh (rarely viewed files) are
+# limited harder than the API: raise this (e.g. WIKIMEDIA_INTERVAL=1.5) for a pass that retries 429s.
+WIKIMEDIA_INTERVAL = float(os.environ.get("WIKIMEDIA_INTERVAL", 0.35))
 _commons_lock = threading.Lock()
 _commons_next = [0.0]
 
@@ -155,7 +163,7 @@ def _wait_for_commons_slot():
     with _commons_lock:
         now = time.monotonic()
         wait = _commons_next[0] - now
-        _commons_next[0] = max(now, _commons_next[0]) + 0.35
+        _commons_next[0] = max(now, _commons_next[0]) + WIKIMEDIA_INTERVAL
     if wait > 0:
         time.sleep(wait)
 
@@ -168,7 +176,7 @@ def fetch(url, refresh=False, binary=False):
     else:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
         api = "api.inaturalist.org" in url or "query.wikidata.org" in url
-        if "/w/api.php" in url or "upload.wikimedia.org" in url:  # Wikimedia APIs and image files
+        if "/w/api.php" in url or "upload.wikimedia.org" in url or "thumb.wikimedia.org" in url:  # Wikimedia APIs and image files
             _wait_for_commons_slot()
         # One API request in flight at a time (iNat stalls parallel connections from one client), at most
         # about one a second; static photo files are fetched in parallel.
@@ -181,10 +189,13 @@ def fetch(url, refresh=False, binary=False):
                         data = r.read()
                     break
                 except urllib.error.HTTPError as e:
-                    if attempt == 3 or e.code not in (429, 500, 502, 503, 504):
+                    retry_after = int(e.headers.get("Retry-After") or 0)
+                    # A server asking for more than two minutes (the Wikidata Query Service during an
+                    # outage asks for 1,000 s) is better skipped: callers have a fallback.
+                    if attempt == 3 or e.code not in (429, 500, 502, 503, 504) or retry_after > 120:
                         raise
                     # Throttled: wait as long as the server asks (Retry-After), at least 10 s.
-                    time.sleep(max(10, int(e.headers.get("Retry-After") or 0)) * (attempt + 1))
+                    time.sleep(max(10, retry_after) * (attempt + 1))
                 except Exception:  # noqa: BLE001 - retry any network error, then give up
                     if attempt == 3:
                         raise
@@ -263,22 +274,29 @@ def iucn_status(taxon):
 
 
 def wikidata_ids(inat_ids, refresh):
-    values = " ".join(f'"{i}"' for i in inat_ids)
-    query = (
-        "SELECT ?inat ?item ?gbif WHERE { VALUES ?inat {" + values + "} ?item wdt:P3151 ?inat. "
-        "OPTIONAL { ?item wdt:P846 ?gbif } }"
-    )
-    url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": query})
+    def sparql_url(chunk):
+        values = " ".join(f'"{i}"' for i in chunk)
+        query = (
+            "SELECT ?inat ?item ?gbif WHERE { VALUES ?inat {" + values + "} ?item wdt:P3151 ?inat. "
+            "OPTIONAL { ?item wdt:P846 ?gbif } }"
+        )
+        return "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": query})
+
     out = {}
     try:
-        bindings = fetch(url, refresh)["results"]["bindings"]
+        # In chunks: one GET with every ID is longer than the service accepts (HTTP 414) past ~3,000.
+        bindings = []
+        for i in range(0, len(inat_ids), 500):
+            bindings += fetch(sparql_url(inat_ids[i:i + 500]), refresh)["results"]["bindings"]
     except Exception as e:  # noqa: BLE001 - Wikidata Query Service is down or rate-limiting: keep the IDs we had
-        print(f"Wikidata query failed ({e}); keeping the Wikidata/GBIF IDs from the last build", flush=True)
+        print(f"Wikidata query failed ({e}); keeping the Wikidata/GBIF IDs from the last build and looking up "
+              "the rest with the Wikidata API", flush=True)
         old = DATA / "species.json"
         for r in json.loads(old.read_text())["species"] if old.exists() else []:
             ids = {k: v for k, v in r["ids"].items() if k != "inaturalist"}
             if ids:
                 out[r["ids"]["inaturalist"]] = ids
+
         return out
     for b in bindings:
         inat = int(b["inat"]["value"])
@@ -356,9 +374,76 @@ NOT_A_PHOTO = re.compile(
 )
 
 
+# Photos rejected in review (a museum skin, a specimen plate, a photo of the wrong animal) by page URL,
+# with the reason: the picker never uses them again.
+REJECTED_PATH = DATA / "rejected-references.json"
+REJECTED = set(json.loads(REJECTED_PATH.read_text())) if REJECTED_PATH.exists() else set()
+
+
 def commons_api(params, refresh):
     q = urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
     return fetch(f"{COMMONS}?{q}", refresh)
+
+
+WD_BATCH = {}  # iNat taxon ID -> {"wikidata": QID, "gbif": ID or None, "p18": [file names]}, see prefetch_wikidata
+CAT_FILES = {}  # Commons category title -> number of files in it, see prefetch_categories
+
+
+def prefetch_wikidata(inat_ids, refresh):
+    """Wikidata item, GBIF ID and chosen image(s) for many iNat taxa, 50 at a time: one search for 50
+    iNat IDs and one wbgetentities for the items found. Wikimedia rate-limits per IP, so this is far
+    cheaper than a search and two claim lookups per species."""
+    for i in range(0, len(inat_ids), 50):
+        chunk = inat_ids[i:i + 50]
+        q = urllib.parse.urlencode({"action": "query", "list": "search", "srlimit": 50, "srprop": "", "format": "json",
+                                    "srsearch": "haswbstatement:" + "|".join(f"P3151={x}" for x in chunk)})
+        try:
+            qids = [h["title"] for h in fetch(f"{WIKIDATA_API}?{q}", refresh).get("query", {}).get("search", [])]
+            if not qids:
+                continue
+            q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(qids), "props": "claims", "format": "json"})
+            entities = fetch(f"{WIKIDATA_API}?{q}", refresh).get("entities", {})
+        except Exception as e:  # noqa: BLE001 - these species fall back to the per-species lookup
+            print(f"Wikidata batch failed ({e})", flush=True)
+            continue
+
+        def values(claims, prop):
+            return [c["mainsnak"]["datavalue"]["value"] for c in claims.get(prop, []) if c.get("mainsnak", {}).get("datavalue")]
+
+        for qid, ent in entities.items():
+            claims = ent.get("claims", {})
+            for inat in values(claims, "P3151"):
+                if inat.isdigit() and int(inat) in chunk:
+                    WD_BATCH.setdefault(int(inat), {"wikidata": qid, "gbif": (values(claims, "P846") or [None])[0],
+                                                    "p18": values(claims, "P18")})
+        if (i // 50) % 10 == 9:
+            print(f"wikidata: {i + 50}/{len(inat_ids)}", flush=True)
+
+
+def species_categories(name, wants_male):
+    cats = [f"Featured pictures of {name}", f"Quality images of {name}", f"Valued images of {name}"]
+    if wants_male:
+        cats.append(f"{name} (male)")
+    return cats + [name]
+
+
+def prefetch_categories(cats, refresh):
+    """How many files each Commons category has, 50 categories per request, so that empty ones (most
+    Featured/Quality/Valued categories of rarer species, and missing categories) are not listed."""
+    titles = [f"Category:{c}" for c in dict.fromkeys(cats)]
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        try:
+            r = commons_api({"action": "query", "titles": "|".join(chunk), "prop": "categoryinfo"}, refresh)
+        except Exception as e:  # noqa: BLE001 - these categories are simply listed as before
+            print(f"Commons category batch failed ({e})", flush=True)
+            continue
+        norm = {n["to"]: n["from"] for n in r.get("query", {}).get("normalized", [])}
+        for page in r.get("query", {}).get("pages", []):
+            title = norm.get(page["title"], page["title"])
+            CAT_FILES[title] = 0 if page.get("missing") else page.get("categoryinfo", {}).get("files", 0)
+        if (i // 50) % 20 == 19:
+            print(f"categories: {i + 50}/{len(titles)}", flush=True)
 
 
 def wikidata_item(inat_id, refresh):
@@ -375,18 +460,17 @@ def commons_files(name, inat_id, wants_male, refresh):
     Featured, Quality and Valued images of it, then (for a male card) its male category, then the
     species category itself."""
     titles = []
-    qid = wikidata_item(inat_id, refresh)
-    if qid:
+    if inat_id in WD_BATCH:
+        titles += ["File:" + v for v in WD_BATCH[inat_id]["p18"]]
+    elif qid := wikidata_item(inat_id, refresh):
         q = urllib.parse.urlencode({"action": "wbgetclaims", "entity": qid, "property": "P18", "format": "json"})
         for c in fetch(f"{WIKIDATA_API}?{q}", refresh).get("claims", {}).get("P18", []):
             value = c.get("mainsnak", {}).get("datavalue", {}).get("value")
             if value:
                 titles.append("File:" + value)
-    cats = [f"Featured pictures of {name}", f"Quality images of {name}", f"Valued images of {name}"]
-    if wants_male:
-        cats.append(f"{name} (male)")
-    cats.append(name)
-    for cat in cats:
+    for cat in species_categories(name, wants_male):
+        if CAT_FILES.get(f"Category:{cat}") == 0:  # known to be empty or missing
+            continue
         members = commons_api({"action": "query", "list": "categorymembers", "cmtitle": f"Category:{cat}",
                                "cmtype": "file", "cmlimit": 50}, refresh)
         titles += [m["title"] for m in members.get("query", {}).get("categorymembers", [])]
@@ -405,6 +489,23 @@ def commons_license(meta):
     if re.fullmatch(r"cc-by(-sa)?(-\d(\.\d)?)?(-[a-z]+)?", lic):
         return (meta.get("LicenseShortName", {}).get("value") or lic).strip()
     return None  # NC, ND, GFDL-only, fair use, unknown
+
+
+THUMB_SIZES = (1280, 960, 500, 330)  # standard Wikimedia thumbnail widths
+
+
+def standard_thumb(ii):
+    """A thumbnail URL in a standard width. For a photo narrower than the requested 1,200 px the API
+    returns the original file instead, and Wikimedia refuses (HTTP 429) downloads of originals from
+    automated clients; build a standard-width thumbnail URL for those."""
+    url = ii.get("thumburl") or ii["url"]
+    if "/thumb/" in url or "/commons/" not in ii["url"]:
+        return url
+    width = next((w for w in THUMB_SIZES if w < ii.get("width", 0)), None)
+    if not width:
+        return url
+    base, name = ii["url"].split("?")[0].rsplit("/", 1)
+    return f"{base.replace('/commons/', '/commons/thumb/', 1)}/{name}/{width}px-{name}"
 
 
 def commons_items(name, inat_id, wants_male, refresh):
@@ -431,13 +532,16 @@ def commons_items(name, inat_id, wants_male, refresh):
         author = re.sub(r"\s+", " ", author)[:120]
         if not author or author.lower() in ("unknown", "anonymous") or author in authors:
             continue
-        thumb = ii.get("thumburl") or ii["url"]
+        thumb = standard_thumb(ii)
+        page = ii.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{t.replace(' ', '_')}"
+        if page in REJECTED:
+            continue
         if not looks_like_colour_photo({"url": thumb, "commons": True}, refresh):
             continue
         authors.add(author)
         items.append({
             "source": "commons",
-            "page": ii.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{t.replace(' ', '_')}",
+            "page": page,
             "image": thumb,
             "author": author,
             "license": lic,
@@ -448,12 +552,15 @@ def commons_items(name, inat_id, wants_male, refresh):
     return items
 
 
+NO_COMMONS = set()  # scientific names to skip Commons for (--no-commons)
+
+
 def reference_board(taxon, wants_male, refresh):
     """Up to REF_PHOTOS reusable photos by different people: Wikimedia Commons first (the Wikidata
     image, Featured/Quality/Valued images, then the species category), filled up with iNaturalist
     photos only when Commons doesn't have enough."""
     try:
-        commons = commons_items(taxon["name"], taxon["id"], wants_male, refresh)
+        commons = [] if taxon["name"] in NO_COMMONS else commons_items(taxon["name"], taxon["id"], wants_male, refresh)
     except Exception as e:  # noqa: BLE001 - Commons throttled or down: use iNaturalist for this species
         print(f"Commons failed for {taxon['name']} ({e}); using iNaturalist photos", flush=True)
         commons = []
@@ -462,15 +569,24 @@ def reference_board(taxon, wants_male, refresh):
     inat = inat_board(taxon, wants_male, refresh, skip_authors={i["author"] for i in commons})
     inat_items = (inat["items"] if inat["type"] == "board" else [inat]) if inat else []
     items = commons + [{"source": "inaturalist", **i} for i in inat_items][:REF_PHOTOS - len(commons)]
+    if len(items) < MIN_OPEN:
+        # Too few openly licensed photos: fill up with iNaturalist photos under any license.
+        more = inat_board(taxon, wants_male, refresh, skip_authors={i["author"] for i in items}, any_license=True)
+        more_items = (more["items"] if more["type"] == "board" else [more]) if more else []
+        seen = {i["page"] for i in items}
+        items += [{"source": "inaturalist", **i} for i in more_items if i["page"] not in seen][:REF_PHOTOS - len(items)]
     if not items:
         return None
     return {"type": "board", "items": items} if len(items) > 1 else {"type": "photo", **items[0]}
 
 
-def inat_board(taxon, wants_male, refresh, skip_authors=()):
+def inat_board(taxon, wants_male, refresh, skip_authors=(), any_license=False):
     """Up to REF_PHOTOS reusable iNaturalist photos by different people: the curated photos on the
-    taxon's iNat page first, then the most-faved research-grade observations."""
+    taxon's iNat page first, then the most-faved research-grade observations. With any_license, photos
+    under any license (or none) qualify, open ones still first."""
     allowed = set(REF_LICENSES.split(","))
+    if any_license:
+        allowed = None
     candidates = [
         (tp["photo"], f"https://www.inaturalist.org/photos/{tp['photo']['id']}", author_of(tp["photo"], None))
         for tp in taxon.get("taxon_photos") or []
@@ -478,7 +594,7 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
     base = {
         "taxon_id": taxon["id"],
         "quality_grade": "research",
-        "photo_license": REF_LICENSES,
+        **({} if any_license else {"photo_license": REF_LICENSES}),
         "order_by": "votes",
         "per_page": 50,
     }
@@ -500,9 +616,14 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
 
     # Pre-check the first candidates' photos in parallel (static files, no rate limit); the loop below
     # then reads them from the cache.
+    def ok(photo):
+        return allowed is None or photo.get("license_code") in allowed
+
+    if any_license:  # open photos first, then the rest; stable, so each keeps its order
+        candidates.sort(key=lambda c: (c[0].get("license_code") or "") not in REF_LICENSES.split(","))
     first, firsts_authors, firsts_ids = [], set(), set()
     for photo, page, author in candidates:
-        if photo.get("license_code") in allowed and photo["id"] not in firsts_ids and author not in firsts_authors:
+        if ok(photo) and photo["id"] not in firsts_ids and author not in firsts_authors:
             first.append(photo)
             firsts_ids.add(photo["id"])
             firsts_authors.add(author)
@@ -513,7 +634,8 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
 
     items, authors, seen = [], set(skip_authors), set()
     for photo, page, author in candidates:
-        if photo.get("license_code") not in allowed or photo["id"] in seen or author in authors:
+        if (not ok(photo) or photo["id"] in seen or author in authors
+                or page in REJECTED or f"https://www.inaturalist.org/photos/{photo['id']}" in REJECTED):
             continue
         seen.add(photo["id"])
         if not (colour[photo["id"]] if photo["id"] in colour else looks_like_colour_photo(photo, refresh)):
@@ -524,8 +646,10 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
                 "page": page,
                 "image": re.sub(r"/(square|medium|small|original)\.", "/large.", photo["url"]),
                 "author": author,
-                "license": photo["license_code"].upper().replace("CC-", "CC "),
+                "license": (photo.get("license_code") or "all rights reserved").upper().replace("CC-", "CC ")
+                if photo.get("license_code") else "All rights reserved",
                 "attribution": photo.get("attribution"),
+                **({} if photo.get("license_code") in REF_LICENSES.split(",") else {"open": False}),
             }
         )
         if len(items) == REF_PHOTOS:
@@ -545,25 +669,32 @@ def corrections_block(card):
     return ("\n\nCorrections (these win over anything above):\n" + "\n".join(f"- {c}" for c in fixes)) if fixes else ""
 
 
+IMAGE_NOTE = """Image 1: reference photos of this species (several may be combined). Use them only
+to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
+proportions; pose and angle follow the written rules, don't copy the photos; don't
+draw watermarks, text, collars, tags or people from the photos."""
+TEXT_ONLY_NOTE = """No reference photo: draw this species from the description below and what is
+known about it; where the description is silent, keep to the plainest look typical
+of its genus rather than inventing marks."""
+
+
 def render_prompt(rec, card, similar_name):
     pose = POSES[card["pose"]]
+    image_note = IMAGE_NOTE if rec["sticker"]["reference"] else TEXT_ONLY_NOTE
     canvas = "1024x1536 portrait" if rec["scientificName"] in TALL else pose["canvas"]
     sim = f"{similar_name}, {card['similar']}" if similar_name else card["similar"]
     return f"""# {rec['names'].get('en') or rec['scientificName']} · *{rec['scientificName']}*
 
 `{rec['taxonomy']['order']} / {rec['taxonomy']['family']}` · sticker: `{rec['sticker']['file']}`
 
-Attach the reference photos listed below as image 1 (one image, or a board of several).
+{"Attach the reference photos listed below as image 1 (one image, or a board of several)." if rec["sticker"]["reference"] else "No reference photo was found: generate from the text alone."}
 
 ```
 TAIL: draw the whole tail at its true length and shape for this species. The canvas
 has room on purpose: never shorten, curl or crop the tail, ears, horns or antlers to
 make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
-proportions; pose and angle follow the written rules, don't copy the photos; don't
-draw watermarks, text, collars, tags or people from the photos.
+{image_note}
 
 {canvas} canvas. Draw only one animal, complete and centred, with space all around;
 nose, ears, feet and tail tip inside the frame. The whole background flat light grey
@@ -598,6 +729,16 @@ prompt (e.g. "tail about a third of the body length, held low"), add them under
 """
 
 
+def reference_terms(ref):
+    """"open" when every reference photo is CC0 / public domain / CC BY / CC BY-SA, "restricted" when none
+    is, "mixed" otherwise, and "none" for a sticker drawn from the written description alone."""
+    if not ref:
+        return "none"
+    items = ref["items"] if ref["type"] == "board" else [ref]
+    closed = sum(1 for i in items if i.get("open") is False)
+    return "open" if not closed else "restricted" if closed == len(items) else "mixed"
+
+
 def curated_board(stem):
     """A board picked by hand, in references/<Genus_species>/references.json, wins over the automatic one."""
     path = REFERENCES / stem / "references.json"
@@ -616,7 +757,7 @@ def curated_board(stem):
 
 def reference_lines(ref):
     if not ref:
-        return "None found with a reusable license. Generate from the description alone, or pick a photo by hand."
+        return "None found on Wikimedia Commons or iNaturalist. Generate from the description alone, or pick a photo by hand."
     items = ref["items"] if ref["type"] == "board" else [ref]
     lines = []
     if ref.get("curated"):
@@ -630,6 +771,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=3000)
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--no-commons", metavar="FILE",
+                    help="file of scientific names (one per line) to pick iNaturalist-only boards for, e.g. species "
+                    "whose Commons files Wikimedia refuses to serve to this client; their old boards are dropped")
+    ap.add_argument("--research-missing", action="store_true",
+                    help="search again for species the last build found no reference photo for")
     ap.add_argument("--fresh-references-global", type=int, default=0, metavar="N",
                     help="pick new reference photos for the global top N even if their stickers exist "
                     "(they must then be regenerated, so the credits match the images)")
@@ -640,6 +786,8 @@ def main():
     args = ap.parse_args()
 
     cards = json.loads((DATA / "field-marks.json").read_text())
+    if args.no_commons:
+        NO_COMMONS.update(n.strip() for n in pathlib.Path(args.no_commons).read_text().splitlines() if n.strip())
     top = top_species(args.count, args.refresh)
     lists = {tid: {"global": rank} for rank, (tid, _) in enumerate(top, 1)}
     for spec in args.place:
@@ -673,13 +821,15 @@ def main():
         previous = {r["id"]: r["sticker"]["reference"] for r in old_species
                     if r["id"] in made and r["sticker"].get("reference")}
         # Species the last build found no reusable photo for: don't search again unless --refresh.
-        no_photo = set() if args.refresh else {r["id"] for r in old_species if not r["sticker"].get("reference")}
+        no_photo = set() if args.refresh or args.research_missing else {r["id"] for r in old_species if not r["sticker"].get("reference")}
 
     def pick_references(tid):
         t = taxa[tid]
         stem = t["name"].replace(" ", "_")
         rank = lists.get(tid, {}).get("global", 10**9)
         fresh = args.keep_references_top < rank <= args.fresh_references_global
+        if t["name"] in NO_COMMONS and stem not in reviews:
+            fresh = True
         if stem in previous and not fresh:
             return tid, previous[stem]
         if stem in no_photo and not fresh:
@@ -687,6 +837,22 @@ def main():
         card = cards.get(t["name"])
         return tid, curated_board(stem) or reference_board(
             t, bool(re.search(r"\bmale\b", (card or {}).get("draw", ""))), args.refresh)
+
+    # Species that need a reference board picked, or have no Wikidata ID yet: look them up in batches.
+    def needs_board(tid):
+        stem = taxa[tid]["name"].replace(" ", "_")
+        rank = lists.get(tid, {}).get("global", 10**9)
+        fresh = args.keep_references_top < rank <= args.fresh_references_global
+        return fresh or (stem not in previous and stem not in no_photo and not curated_board(stem))
+
+    board_ids = [tid for tid in ids if needs_board(tid)]
+    prefetch_wikidata(list(dict.fromkeys(board_ids + [tid for tid in ids if tid not in wd])), args.refresh)
+    for tid, v in WD_BATCH.items():
+        wd.setdefault(tid, {"wikidata": v["wikidata"], "gbif": v["gbif"]})
+    prefetch_categories([c for tid in board_ids for c in species_categories(
+        taxa[tid]["name"], bool(re.search(r"\bmale\b", (cards.get(taxa[tid]["name"]) or {}).get("draw", ""))))],
+        args.refresh)
+    print(f"{len(board_ids)} species need a reference board", flush=True)
 
     references = {}
     with ThreadPoolExecutor(8) as pool:
@@ -734,6 +900,7 @@ def main():
                     "license": "CC-BY-4.0",
                     **reviews.get(stem, {}),
                     "reference": references[tid],
+                    "referenceTerms": reference_terms(references[tid]),
                 },
             }
         )

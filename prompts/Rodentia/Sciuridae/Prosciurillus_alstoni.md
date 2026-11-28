@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer reddish-orange 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/337634832), All rights reserved · [image](https://static.inaturalist.org/photos/337634832/large.jpg)
+- [Anderson, John](https://www.inaturalist.org/photos/58033288), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58033288/large.jpg)
+- [Königl. Zoologisches und Anthropologisch-Ethnographisches Museum zu Dresden (Germany); Meyer, Adolf Bernhard](https://www.inaturalist.org/photos/58033289), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58033289/large.jpg)
+- [fachrynurmallojr](https://www.inaturalist.org/observations/199419353), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/351677353/large.jpg)
 
 ## Review
 

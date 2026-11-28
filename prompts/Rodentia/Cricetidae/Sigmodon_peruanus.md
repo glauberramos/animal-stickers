@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it greyer and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/65946532), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65946532/large.jpeg)
+- [Alex Marabunta](https://www.inaturalist.org/photos/65208207), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65208207/large.jpeg)
+- [jeje_6y](https://www.inaturalist.org/observations/268423777), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/482489371/large.jpg)
+- [Jeremy Liberman](https://www.inaturalist.org/observations/310364086), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/560143529/large.jpg)
 
 ## Review
 

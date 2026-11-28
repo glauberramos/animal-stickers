@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): colder grey-brown and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [bygoodsoul](https://www.inaturalist.org/photos/569314382), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/569314382/large.jpg)
+- [舒子](https://www.inaturalist.org/photos/196161406), All rights reserved · [image](https://static.inaturalist.org/photos/196161406/large.jpg)
+- [林棋欽](https://www.inaturalist.org/photos/113865865), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/113865865/large.jpeg)
+- [Yin-ju Yang](https://www.inaturalist.org/photos/103740523), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103740523/large.jpg)
 
 ## Review
 

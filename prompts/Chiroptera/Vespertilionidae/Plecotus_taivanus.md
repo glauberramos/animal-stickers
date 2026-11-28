@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Taiwan Big-eared Bat s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/77081431), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77081431/large.jpeg)
+- [maiochiou](https://www.inaturalist.org/photos/21982087), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/21982087/large.jpg)
+- [張恒嘉](https://www.inaturalist.org/photos/19336191), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/19336191/large.jpg)
+- [Rohit Chakravarty](https://www.inaturalist.org/observations/406984415), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/747822722/large.jpg)
 
 ## Review
 

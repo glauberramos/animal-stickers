@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): is a fruit bat with la
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Olivier Testa](https://www.inaturalist.org/photos/2131025), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2131025/large.jpg)
+- [Richard Moore](https://www.inaturalist.org/photos/64207511), All rights reserved · [image](https://static.inaturalist.org/photos/64207511/large.jpeg)
+- [Natalie Weber](https://www.inaturalist.org/photos/347151), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347151/large.jpg)
+- [taiyeadeyanju](https://www.inaturalist.org/observations/7943910), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10490105/large.jpeg)
 
 ## Review
 

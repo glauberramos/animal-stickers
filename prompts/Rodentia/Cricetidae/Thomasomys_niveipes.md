@@ -29,12 +29,15 @@ This animal: Snow-footed Oldfield Mouse, Thomasomys niveipes. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: soft-furred Andean mouse with slender body and pointed muzzle; upperparts dark chocolate-brown to sooty brown; underparts greyish white, duller than the feet; hind feet striking snow-white and fairly long; forefeet white; ears medium-sized, rounded, dark, and partly furred; tail longer than the head-and-body, slim, dark brown above and below, with fine hairs and a slight terminal brush; large dark eyes and long whiskers.
 Difference from the most similar species (must be shown): darker and less golden, with conspicuously snow-white feet; golden oldfield mouse is warmer ochre-golden above and usually shows less contrast between feet and body
-(most similar: Thomasomys aureus).
+(most similar: Golden Oldfield Mouse, Thomasomys aureus).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Katheriene Pérez-Gómez](https://www.inaturalist.org/photos/32066051), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32066051/large.jpg)
+- [HC Alejandro](https://www.inaturalist.org/photos/10062652), All rights reserved · [image](https://static.inaturalist.org/photos/10062652/large.jpg)
+- [Sonia Liliana](https://www.inaturalist.org/observations/20845064), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32156917/large.jpeg)
+- [Grupo Monitoreo Biodiversidad SDA, Bogotá D.C., Colombia](https://www.inaturalist.org/observations/143098029), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/245393189/large.jpeg)
 
 ## Review
 

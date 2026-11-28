@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): wing and tail membrane
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Josè H. Urquizo](https://www.inaturalist.org/photos/32729736), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32729736/large.jpg)
+- [Manuel Ruedi](https://www.inaturalist.org/photos/333114930), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/333114930/large.jpeg)
+- [Melquiades Castillo](https://www.inaturalist.org/observations/203728687), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359995851/large.jpeg)
+- [nathalynicolecamargo](https://www.inaturalist.org/observations/226726495), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/402135056/large.jpg)
 
 ## Review
 

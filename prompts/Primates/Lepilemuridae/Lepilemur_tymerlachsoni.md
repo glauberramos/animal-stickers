@@ -29,7 +29,7 @@ This animal: Nosy Be Sportive Lemur, Lepilemur tymerlachsoni. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: medium nocturnal lemur with a vertical, long-hind-legged build; round head and short muzzle; very large forward-facing orange-brown eyes; large rounded ears standing out from the fur; upperparts grey-brown with a reddish-brown wash on head, shoulders and outer thighs; faint darker stripe along the crown and middle of the back; underside pale grey to cream; arms shorter than the powerful hind legs; long furry tail about the same length as the body, grey-brown with a darker tip, not ringed.
 Difference from the most similar species (must be shown): redder on the head and shoulders with a darker-tipped tail; gray-backed sportive lemur is plainer grey-brown and less warm reddish
-(most similar: Lepilemur dorsalis).
+(most similar: Grey-backed Sportive Lemur, Lepilemur dorsalis).
 ```
 
 ## References

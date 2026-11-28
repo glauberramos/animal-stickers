@@ -29,7 +29,7 @@ This animal: Wagner's Common Mustached Bat, Pteronotus rubiginosus. Draw the adu
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium mustached bat in flight; dense rusty cinnamon-brown body fur; short muzzle with wrinkled skin and obvious moustache-like bristles around the lips; no noseleaf; ears long, narrow and pointed, set apart on the head; wings dark brown and attached high along the back so the furry body looks partly naked-backed; tail long and enclosed in the tail membrane, ending near the membrane edge; narrow angular wings.
 Difference from the most similar species (must be shown): draw it as a rusty-brown Wagner-type mustached bat with the naked-backed wing attachment and bristly muzzle; avoid a larger greyer common mustached bat look, and do not add a leaf nose
-(most similar: Pteronotus parnellii).
+(most similar: Parnell's Common Mustached Bat, Pteronotus parnellii).
 ```
 
 ## References

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): keep the western jumpi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jesse A. Laney](https://www.inaturalist.org/photos/167675940), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/167675940/large.jpg)
+- [mhearell](https://www.inaturalist.org/photos/48693514), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/48693514/large.jpeg)
+- [Josie Newbold](https://www.inaturalist.org/photos/220076590), All rights reserved · [image](https://static.inaturalist.org/photos/220076590/large.jpeg)
+- [Mike](https://www.inaturalist.org/observations/307164131), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/554001542/large.jpg)
 
 ## Review
 

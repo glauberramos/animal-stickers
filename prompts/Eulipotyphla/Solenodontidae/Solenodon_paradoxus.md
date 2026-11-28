@@ -29,7 +29,7 @@ This animal: Hispaniolan Solenodon, Solenodon paradoxus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large primitive shrew-like mammal, much bigger than a mouse; long flexible naked pinkish snout extending far beyond the mouth; tiny eyes; small rounded ears partly hidden in coarse fur; shaggy dark reddish-brown to blackish brown body; paler greyish face and throat; stout body on short legs; large bare-clawed feet; long thick scaly rat-like tail, about half the body length, nearly hairless.
 Difference from the most similar species (must be shown): warmer reddish-brown and usually paler-faced; Cuban solenodon is darker and more blackish overall, often with stronger pale patches on the neck or shoulders
-(most similar: Atopogale cubana).
+(most similar: Cuban Solenodon, Atopogale cubana).
 ```
 
 ## References

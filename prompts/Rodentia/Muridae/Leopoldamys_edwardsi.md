@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, more chestnut 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/322080336), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/322080336/large.jpeg)
+- [桃子](https://www.inaturalist.org/photos/423813089), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/423813089/large.jpeg)
+- [Sid Francis](https://www.inaturalist.org/photos/78245820), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/78245820/large.jpeg)
+- [rodent_enthusiast](https://www.inaturalist.org/photos/257281493), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/257281493/large.jpg)
 
 ## Review
 

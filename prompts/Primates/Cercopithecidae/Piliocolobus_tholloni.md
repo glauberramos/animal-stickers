@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): duller central-African
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Gabriel Jamie](https://www.inaturalist.org/photos/312949184), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/312949184/large.jpeg)
+- [Dérozier Violette](https://www.inaturalist.org/photos/17729620), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/17729620/large.jpeg)
+- [koenbetjes](https://www.inaturalist.org/photos/250241170), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/250241170/large.jpeg)
+- [seanbrogan](https://www.inaturalist.org/observations/317574429), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/573865231/large.jpg)
 
 ## Review
 

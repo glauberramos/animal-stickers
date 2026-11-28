@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): black-and-white banded
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Irfan Nurarifin](https://www.inaturalist.org/photos/78119111), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/78119111/large.jpeg)
+- [Muhammad Iqbal](https://www.inaturalist.org/observations/303109059), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/546301872/large.jpg)
+- [R. BAYU](https://www.inaturalist.org/observations/306618446), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/552965094/large.jpg)
+- [Desita Dyah D A Kusumaningrum](https://www.inaturalist.org/observations/338858348), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/616315866/large.jpg)
 
 ## Review
 

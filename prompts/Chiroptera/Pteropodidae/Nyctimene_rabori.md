@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Philippine Tube-nosed 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/photos/30554921), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30554921/large.jpg)
+- [Abner Bucol](https://www.inaturalist.org/photos/106457779), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106457779/large.jpeg)
+- [Susan Tsang](https://www.inaturalist.org/photos/5974377), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5974377/large.jpeg)
+- [Phil Myers](https://www.inaturalist.org/photos/5974536), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5974536/large.jpg)
 
 ## Review
 

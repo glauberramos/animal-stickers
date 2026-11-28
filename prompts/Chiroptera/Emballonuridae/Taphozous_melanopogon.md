@@ -29,7 +29,7 @@ This animal: Black-bearded Tomb Bat, Taphozous melanopogon. Draw the adult male 
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium-large tomb bat with long narrow pointed wings; grey-brown fur above and paler grey-buff below; short plain muzzle with no nose leaf; large separate triangular ears with rounded tips; conspicuous shaggy black beard covering the chin and throat; tail passes through the tail membrane near its middle, with the tip projecting free above the membrane; tail membrane broad but shallow; wings and ears dark brown.
 Difference from the most similar species (must be shown): adult male has a distinct black throat beard; long-winged tomb bat lacks the black beard and has a pale or only lightly coloured throat
-(most similar: Taphozous longimanus).
+(most similar: Long-winged Tomb Bat, Taphozous longimanus).
 ```
 
 ## References

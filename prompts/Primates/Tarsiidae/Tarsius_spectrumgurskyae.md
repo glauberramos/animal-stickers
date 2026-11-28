@@ -29,7 +29,7 @@ This animal: Gursky's Spectral Tarsier, Tarsius spectrumgurskyae. Draw the adult
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: tiny nocturnal primate with a round head and very short muzzle; enormous forward-facing amber eyes, each nearly as wide as the cheek; large thin bare ears, rounded and held out from the head; soft grey-brown back and paler buff belly; very long hind legs with elongated ankles; long fingers and toes with rounded pads; tail naked-looking and about twice the body length, ending in a dark brushy tuft.
 Difference from the most similar species (must be shown): visually very similar, but draw the Sulawesi spectral-tarsier look: grey-brown body, large bare ears, and a distinct dark terminal tail tuft rather than a fluffy-tailed or monkey-like animal
-(most similar: Tarsius tarsier).
+(most similar: Spectral Tarsier, Tarsius tarsier).
 ```
 
 ## References

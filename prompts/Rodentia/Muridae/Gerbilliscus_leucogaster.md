@@ -29,7 +29,7 @@ This animal: Bushveld Gerbil, Gerbilliscus leucogaster. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large gerbil with sandy grey-brown to rufous-brown upperparts; pure white belly and throat sharply divided from the brown flanks; large black eyes; large oval ears; long white hind feet about a third of the body length; forefeet small and white; tail slightly longer than head-and-body, brown above and pale below, ending in a dark brushy tuft.
 Difference from the most similar species (must be shown): larger and longer-tailed, with cleaner white underparts and a more obvious dark terminal tail brush
-(most similar: Gerbilliscus brantsii).
+(most similar: Highveld Gerbil, Gerbilliscus brantsii).
 ```
 
 ## References

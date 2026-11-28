@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plain dark grey-brown 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Лариса Горячева](https://www.inaturalist.org/photos/150370841), All rights reserved · [image](https://static.inaturalist.org/photos/150370841/large.jpeg)
+- [Manuel Ruedi](https://www.inaturalist.org/photos/112553365), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/112553365/large.jpeg)
+- [Risto S. Pynnönen, user Pyntsi on fi.wikipedia](https://www.inaturalist.org/photos/6282791), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6282791/large.jpg)
+- [Anastasia Koval](https://www.inaturalist.org/photos/105383047), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/105383047/large.jpg)
 
 ## Review
 

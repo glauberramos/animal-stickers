@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much more ornate and r
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [juju98](https://www.inaturalist.org/photos/58917393), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58917393/large.jpg)
+- [Amaury Durbano](https://www.inaturalist.org/photos/301413241), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/301413241/large.jpeg)
+- [hervevan](https://www.inaturalist.org/photos/198330074), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/198330074/large.jpeg)
+- [Alexandre Thouzeau](https://www.inaturalist.org/photos/252931339), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/252931339/large.jpeg)
 
 ## Review
 

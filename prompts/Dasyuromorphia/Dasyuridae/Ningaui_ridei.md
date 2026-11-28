@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is slender and ta
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nathan Johnson](https://www.inaturalist.org/photos/4309969), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4309969/large.jpg)
+- [tonylynam](https://www.inaturalist.org/observations/380610002), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/696338557/large.jpg)
+- [Boris Lomov](https://www.inaturalist.org/observations/253495021), All rights reserved · [image](https://static.inaturalist.org/photos/453906965/large.jpeg)
+- [Morgan Brown](https://www.inaturalist.org/observations/319296047), All rights reserved · [image](https://static.inaturalist.org/photos/577162141/large.jpg)
 
 ## Review
 

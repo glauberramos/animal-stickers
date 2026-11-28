@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker, richer brown h
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul G. Schrijvershof](https://www.inaturalist.org/photos/461181620), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/461181620/large.jpg)
+- [Kyle Finn](https://www.inaturalist.org/photos/765077807), All rights reserved · [image](https://static.inaturalist.org/photos/765077807/large.jpg)
+- [Jane Dixon](https://www.inaturalist.org/photos/62894142), All rights reserved · [image](https://static.inaturalist.org/photos/62894142/large.jpeg)
+- [Yilma Dellelegn Abebe](https://www.inaturalist.org/observations/179669195), All rights reserved · [image](https://static.inaturalist.org/photos/312917153/large.jpeg)
 
 ## Review
 

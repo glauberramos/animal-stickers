@@ -29,7 +29,7 @@ This animal: Daraina Sportive Lemur, Lepilemur milanoii. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: medium nocturnal sportive lemur with a vertical-clinger build; large rounded head and short muzzle; very large round orange-brown eyes; broad rounded ears exposed at the sides of the head; back grey-brown to reddish brown with a slightly darker line along the spine; chest and belly pale grey; arms short, hind legs long and powerful; hands and feet large with gripping fingers and toes; tail thick, unringed and about the same length as the body, grey-brown with a darker end.
 Difference from the most similar species (must be shown): warmer reddish-grey brown and somewhat darker-backed; northern sportive lemur is usually paler grey-brown and less rufous
-(most similar: Lepilemur septentrionalis).
+(most similar: Sahafary Sportive Lemur, Lepilemur septentrionalis).
 ```
 
 ## References

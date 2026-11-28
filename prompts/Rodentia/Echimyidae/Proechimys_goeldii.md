@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and richer redd
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nereston (Nelinho) Camargo](https://www.inaturalist.org/photos/262627532), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/262627532/large.jpg)
+- [steve_pop](https://www.inaturalist.org/photos/558827875), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/558827875/large.jpg)
+- [Bruno R. Möller](https://www.inaturalist.org/photos/445057721), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/445057721/large.jpeg)
+- [Projeto Mantis](https://www.inaturalist.org/photos/175396096), All rights reserved · [image](https://static.inaturalist.org/photos/175396096/large.jpg)
 
 ## Review
 

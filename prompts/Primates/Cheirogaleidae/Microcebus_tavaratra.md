@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): rufous to orange-brown
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Martin Mandák](https://www.inaturalist.org/photos/100521312), All rights reserved · [image](https://static.inaturalist.org/photos/100521312/large.jpeg)
+- [Andrianiaina Angelo](https://www.inaturalist.org/observations/167937825), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/290978102/large.jpeg)
+- [pfaucher](https://www.inaturalist.org/observations/184970096), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/322961869/large.jpeg)
+- [bnchapple](https://www.inaturalist.org/observations/328364583), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/594999839/large.jpg)
 
 ## Review
 

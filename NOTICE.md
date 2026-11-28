@@ -14,7 +14,9 @@ Wikidata and GBIF identifiers come from [Wikidata](https://www.wikidata.org/) (C
 
 ## Reference photos
 
-Each sticker is drawn with a board of up to four photos, each under CC0, public domain, CC BY or CC BY-SA: from Wikimedia Commons first, and from iNaturalist only when Commons doesn't have enough. The page, photographer and license of each are listed per species in `data/species.json` (`sticker.reference`) and in its prompt file. The photos are linked, not included in this repository, and rights in them remain with their photographers.
+Each sticker is drawn with a board of up to four photos. Openly licensed photos (CC0, public domain, CC BY or CC BY-SA) come first, from Wikimedia Commons and then iNaturalist. A species with fewer than two such photos gets iNaturalist photos under any license (CC BY-NC, ND, all rights reserved), as huashu-bird-sticker does. A species with no photo at all is drawn from its written description alone.
+
+The page, photographer and license of each photo are listed per species in `data/species.json` (`sticker.reference`, summarised in `sticker.referenceTerms`) and in its prompt file. The photos are only shown to the image model and linked, not included in this repository, and rights in them remain with their photographers. The stickers are newly generated illustrations, not edits of the photos; whether a drawing made from a photo is bound by that photo's license is not settled law.
 
 If one of your photos was used as a reference for a sticker and you would rather it weren't, open an issue and we will replace the sticker.
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a darker brown c
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [reichiang](https://www.inaturalist.org/photos/712180401), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/712180401/large.jpg)
+- [Jane Kempler &amp; Andrew Goldby Freelance](https://www.inaturalist.org/photos/552631768), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/552631768/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/photos/341275639), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341275639/large.jpg)
+- [Einar Lönnberg (1865–1942)](https://www.inaturalist.org/photos/14922745), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/14922745/large.jpg)
 
 ## Review
 

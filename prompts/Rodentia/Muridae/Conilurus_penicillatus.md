@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has bigger rabbit-like
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Owen Lishmund](https://www.inaturalist.org/photos/565706798), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/565706798/large.jpg)
+- [Dan Ashdown](https://www.inaturalist.org/photos/565359198), All rights reserved · [image](https://static.inaturalist.org/photos/565359198/large.jpg)
+- [Bryn Pickering](https://www.inaturalist.org/photos/317606203), All rights reserved · [image](https://static.inaturalist.org/photos/317606203/large.jpg)
+- [Josh Magro](https://www.inaturalist.org/observations/285456138), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/513091572/large.jpg)
 
 ## Review
 

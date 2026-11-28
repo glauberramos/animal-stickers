@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plainer sandy to grey-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [batworker](https://www.inaturalist.org/photos/52433190), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52433190/large.jpg)
+- [Tselmeg Tumendelger](https://www.inaturalist.org/photos/242955065), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242955065/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/photos/534325901), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/534325901/large.jpg)
+- [Mike Drebet](https://www.inaturalist.org/photos/293620370), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/293620370/large.jpeg)
 
 ## Review
 

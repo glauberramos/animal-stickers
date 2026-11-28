@@ -29,12 +29,15 @@ This animal: Thomas' Small-eared Shrew, Cryptotis thomasi. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: very small dark shrew; velvety sooty-brown to dark chocolate fur; long flexible pointed snout with a pale pinkish tip; tiny black eyes; external ears almost invisible, hidden in the fur; short legs with small five-clawed feet; belly only slightly paler than the back; tail short and thick, about one third of head-and-body length, dusky above and paler below.
 Difference from the most similar species (must be shown): draw as a dark, short-tailed, small-eared Cryptotis; compared with C. nigrescens, make the animal stockier and darker, with the ears completely buried in the fur
-(most similar: Cryptotis nigrescens).
+(most similar: Blackish Small-eared Shrew, Cryptotis nigrescens).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [fvelandia](https://www.inaturalist.org/photos/14570077), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/14570077/large.jpeg)
+- [Jorge Emmanuel Escobar](https://www.inaturalist.org/photos/4921076), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4921076/large.jpg)
+- [dprieto](https://www.inaturalist.org/photos/189914464), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189914464/large.jpeg)
+- [Andrea Riveros Capera](https://www.inaturalist.org/photos/448230107), All rights reserved · [image](https://static.inaturalist.org/photos/448230107/large.jpeg)
 
 ## Review
 

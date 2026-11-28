@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has smaller rounder ea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Averee Luhrs](https://www.inaturalist.org/photos/8853779), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8853779/large.jpeg)
+- [Nick Baker](https://www.inaturalist.org/photos/38539002), All rights reserved · [image](https://static.inaturalist.org/photos/38539002/large.jpg)
+- [Joseph Wolf](https://www.inaturalist.org/photos/640540), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/640540/large.jpg)
+- [Kevin Eyos](https://www.inaturalist.org/observations/194130099), All rights reserved · [image](https://static.inaturalist.org/photos/341153662/large.jpeg)
 
 ## Review
 

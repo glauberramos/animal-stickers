@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much darker black head
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniel Branch](https://www.inaturalist.org/photos/256521342), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/256521342/large.jpg)
+- [markusgmeiner](https://www.inaturalist.org/photos/94794746), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/94794746/large.jpg)
+- [Heinrich Human](https://www.inaturalist.org/observations/324302395), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/586948940/large.jpg)
+- [Romain Bocquier](https://www.inaturalist.org/observations/323462845), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/585287272/large.jpg)
 
 ## Review
 

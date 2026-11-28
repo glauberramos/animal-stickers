@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer buff belly and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Agustina Murgia](https://www.inaturalist.org/photos/270905571), All rights reserved · [image](https://static.inaturalist.org/photos/270905571/large.jpeg)
+- [Mauricio Ocampo Ballivian](https://www.inaturalist.org/photos/347046220), All rights reserved · [image](https://static.inaturalist.org/photos/347046220/large.jpg)
+- [Neu Bot](https://www.inaturalist.org/photos/37338315), All rights reserved · [image](https://static.inaturalist.org/photos/37338315/large.jpeg)
+- [Oliver Kohler](https://www.inaturalist.org/observations/257653625), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/462234949/large.jpeg)
 
 ## Review
 

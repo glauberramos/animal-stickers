@@ -29,12 +29,15 @@ This animal: Common Thick-thumbed Bat, Glischropus tylopus. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small dark vesper bat with a compact body; sooty brown to blackish-brown fur above and slightly paler grey-brown below; short blunt muzzle with no nose leaf; short rounded ears; conspicuous pale fleshy oval pads on the thumbs, each pad wider than the thumb itself; matching thick pads on the soles of the feet; dark narrow wings; tail enclosed in the membrane between the legs.
 Difference from the most similar species (must be shown): larger and darker, with a less flattened head; thumb and foot pads are broad pale pads on an otherwise dark bat
-(most similar: Tylonycteris pachypus).
+(most similar: Lesser Bamboo Bat, Tylonycteris pachypus).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paulo](https://www.inaturalist.org/photos/55406685), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55406685/large.jpg)
+- [Raphael von Büren](https://www.inaturalist.org/photos/54278988), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/54278988/large.jpg)
+- [VicWildProd](https://www.inaturalist.org/photos/54037829), All rights reserved · [image](https://static.inaturalist.org/photos/54037829/large.jpeg)
+- [Bert Harris](https://www.inaturalist.org/observations/66245408), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106746913/large.jpg)
 
 ## Review
 

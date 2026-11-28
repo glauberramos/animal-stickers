@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and heavier-bod
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [davidwmnelson](https://www.inaturalist.org/photos/59888248), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59888248/large.jpg)
+- [Living](https://www.inaturalist.org/photos/563077960), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/563077960/large.jpg)
+- [kingbrown87](https://www.inaturalist.org/photos/709465462), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/709465462/large.jpg)
+- [Russell Palmer](https://www.inaturalist.org/photos/174651054), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/174651054/large.jpeg)
 
 ## Review
 

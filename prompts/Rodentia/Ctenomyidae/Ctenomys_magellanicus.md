@@ -29,7 +29,7 @@ This animal: Magellanic Tuco-tuco, Ctenomys magellanicus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: compact fossorial rodent with cylindrical body and almost no neck; dense grey-brown to tawny-brown fur, paler buff on the belly; head broad with blunt nose; eyes very small; ears tiny rounded nubs hidden in the fur; forefeet large with strong pale digging claws; hind feet short; tail short, thick and sparsely furred, about one third of the head-and-body length, held low.
 Difference from the most similar species (must be shown): Magellanic tuco-tuco is colder grey-brown and heavy-bodied with a very plain short tail; Haig's tuco-tuco is usually warmer brown and more rufous-toned
-(most similar: Ctenomys haigi).
+(most similar: Haig's Tuco-tuco, Ctenomys haigi).
 ```
 
 ## References

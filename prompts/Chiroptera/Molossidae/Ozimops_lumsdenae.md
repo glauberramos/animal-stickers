@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw as the northern f
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Hellsbells](https://www.inaturalist.org/photos/42646512), All rights reserved · [image](https://static.inaturalist.org/photos/42646512/large.jpg)
+- [Jon Luly](https://www.inaturalist.org/observations/154930232), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/267752545/large.jpg)
+- [Joel Irwin](https://www.inaturalist.org/observations/408201584), All rights reserved · [image](https://static.inaturalist.org/photos/750305229/large.jpg)
+- [Angus Dempster](https://www.inaturalist.org/observations/348663977), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/635923648/large.jpg)
 
 ## Review
 

@@ -29,12 +29,15 @@ This animal: Northern Broad-nosed Bat, Scotorepens sanborni. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small vesper bat with a broad flattened face and square blunt muzzle; short rounded ears set wide apart, each ear about one third the head length; fur plain sandy grey-brown above and paler grey-buff below; dark brown naked nose, wing membranes and ears; wings moderately broad; tail completely enclosed in the tail membrane with only a tiny tip showing; no nose leaf, no facial stripes.
 Difference from the most similar species (must be shown): larger and heavier-looking, with a broader muzzle and warmer sandy-brown coat; not the very small Little Broad-nosed Bat with a narrower head
-(most similar: Scotorepens greyii).
+(most similar: Little Broad-nosed Bat, Scotorepens greyii).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/258819), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258819/large.jpg)
+- [Scott Burnett](https://www.inaturalist.org/observations/260875269), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/468567802/large.jpeg)
+- [petermcclive](https://www.inaturalist.org/observations/269061968), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/483722294/large.jpg)
+- [Jon Luly](https://www.inaturalist.org/observations/407705792), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/749284878/large.jpg)
 
 ## Review
 

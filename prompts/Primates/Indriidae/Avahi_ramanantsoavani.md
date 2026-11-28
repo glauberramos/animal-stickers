@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer reddish-brown o
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [nirianjarandria](https://www.inaturalist.org/photos/28105272), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28105272/large.jpeg)
+- [narindra](https://www.inaturalist.org/observations/18388247), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28104301/large.jpeg)
+- [voary](https://www.inaturalist.org/observations/18387995), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28103889/large.jpeg)
+- [Cicie Laroche](https://www.inaturalist.org/observations/18388310), All rights reserved · [image](https://static.inaturalist.org/photos/28104417/large.jpeg)
 
 ## Review
 

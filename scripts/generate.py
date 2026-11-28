@@ -95,11 +95,12 @@ def board(s, name, size):
         # Cached by URL, so a new reference board never reuses an old board's photos.
         f = cache / (hashlib.sha1(item["image"].encode()).hexdigest()[:16] + ".jpg")
         if not f.exists():
-            for attempt in range(4):
+            for attempt in range(6):
                 r = requests.get(item["image"], timeout=60, headers={"User-Agent": UA})
                 if r.status_code not in (429, 503):
                     break
-                time.sleep(10 * (attempt + 1))
+                # Wikimedia limits downloads of original files per IP: wait as long as it asks.
+                time.sleep(max(15 * (attempt + 1), min(int(r.headers.get("Retry-After") or 0), 300)))
             r.raise_for_status()
             Image.open(io.BytesIO(r.content)).convert("RGB").save(f, quality=90)
         photo = ImageOps.fit(Image.open(f), cell, Image.LANCZOS)
@@ -137,14 +138,15 @@ def main():
                 prompt += "\n\nCorrections (these win over anything above):"
             prompt += "\n" + "\n".join(f"- {c}" for c in new)
 
-    board_bytes = board(s, a.species, size)
-    if a.board_px:
+    text_only = not s["sticker"].get("reference") and not (ROOT / "references" / a.species / "board.jpg").exists()
+    board_bytes = None if text_only else board(s, a.species, size)
+    if a.board_px and board_bytes:
         im = Image.open(io.BytesIO(board_bytes)).convert("RGB")
         im.thumbnail((a.board_px, a.board_px), Image.LANCZOS)
         buf = io.BytesIO()
         im.save(buf, "JPEG", quality=88)
         board_bytes = buf.getvalue()
-    files = [("image[]", ("board.jpg", board_bytes, "image/jpeg"))]
+    files = [] if text_only else [("image[]", ("board.jpg", board_bytes, "image/jpeg"))]
     if a.style:
         src = next((f for f in (ROOT / "references" / a.style / "generated.png", OUT / a.style / "approved.png") if f.exists()), None)
         if not src:
@@ -159,13 +161,13 @@ def main():
     (out / f"{name}.prompt.txt").write_text(prompt)
     for attempt in range(5):
         try:
-            r = requests.post(
-                "https://api.openai.com/v1/images/edits",
-                headers={"Authorization": f"Bearer {api_key()}"},
-                data={"model": a.model, "prompt": prompt, "size": f"{size[0]}x{size[1]}", "quality": a.quality, "n": "1"},
-                files=files,
-                timeout=600,
-            )
+            params = {"model": a.model, "prompt": prompt, "size": f"{size[0]}x{size[1]}", "quality": a.quality, "n": 1}
+            if files:
+                r = requests.post("https://api.openai.com/v1/images/edits", headers={"Authorization": f"Bearer {api_key()}"},
+                                  data={**params, "n": "1"}, files=files, timeout=600)
+            else:  # no reference photo: generate from the text alone
+                r = requests.post("https://api.openai.com/v1/images/generations",
+                                  headers={"Authorization": f"Bearer {api_key()}"}, json=params, timeout=600)
             # Retry rate limits and server errors; out-of-credit errors (insufficient_quota, billing) are final.
             retry = r.status_code >= 500 or (r.status_code == 429 and "quota" not in r.text and "billing" not in r.text)
         except (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError,

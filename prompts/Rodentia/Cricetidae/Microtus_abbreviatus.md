@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): chunkier and darker wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [IanLJones](https://www.inaturalist.org/photos/409703141), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/409703141/large.jpg)
+- [mather65](https://www.inaturalist.org/observations/285353113), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/512902791/large.jpg)
+- [Kevin Snair](https://www.inaturalist.org/observations/236828222), All rights reserved · [image](https://static.inaturalist.org/photos/421379935/large.jpg)
+- [sreis500](https://www.inaturalist.org/observations/236835501), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/421404575/large.jpeg)
 
 ## Review
 

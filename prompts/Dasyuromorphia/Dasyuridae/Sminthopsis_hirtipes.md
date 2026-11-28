@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Hairy-footed Dunnart i
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Scott Baker](https://www.inaturalist.org/photos/175234755), All rights reserved · [image](https://static.inaturalist.org/photos/175234755/large.jpg)
+- [lieselmorgan](https://www.inaturalist.org/observations/398873251), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/731757499/large.jpg)
+- [womby](https://www.inaturalist.org/observations/328336543), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/594947748/large.jpg)
+- [eviepaltridge](https://www.inaturalist.org/observations/325667263), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/589682295/large.jpg)
 
 ## Review
 

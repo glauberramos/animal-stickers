@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it darker brown a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul_Webala](https://www.inaturalist.org/photos/242598), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242598/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/307268), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307268/large.JPG)
+- [dina](https://www.inaturalist.org/observations/629077), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/791604/large.JPG)
+- [Natalie Weber](https://www.inaturalist.org/observations/182542), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/237283/large.jpg)
 
 ## Review
 

@@ -29,12 +29,15 @@ This animal: flat-headed vole, Alticola strelzovi. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: stocky vole with a broad visibly flattened head; blunt muzzle; very small rounded ears mostly buried in the fur; small black eyes; dense sandy grey-brown to yellowish-brown back; paler grey-buff belly; short legs and pale feet; tail short and thin, only about one quarter to one third of the head-and-body length, lightly haired and darker above than below.
 Difference from the most similar species (must be shown): head is lower and flatter, ears are less visible, and the tail is shorter; silver mountain vole is greyer-silver with a less flattened head and a longer tail
-(most similar: Alticola argentatus).
+(most similar: silver mountain vole, Alticola argentatus).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Наталия](https://www.inaturalist.org/photos/314588177), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314588177/large.jpeg)
+- [Денис Жбир](https://www.inaturalist.org/photos/130445180), All rights reserved · [image](https://static.inaturalist.org/photos/130445180/large.jpeg)
+- [evysotsky](https://www.inaturalist.org/photos/103319846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103319846/large.jpg)
+- [Elena Shnayder](https://www.inaturalist.org/observations/136472092), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/232818924/large.jpeg)
 
 ## Review
 

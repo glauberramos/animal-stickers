@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller and less 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nicolas Huet (MC Fishman)](https://www.inaturalist.org/photos/459009230), All rights reserved · [image](https://static.inaturalist.org/photos/459009230/large.jpeg)
+- [florun](https://www.inaturalist.org/photos/113002819), All rights reserved · [image](https://static.inaturalist.org/photos/113002819/large.jpg)
+- [José Ignacio Márquez Corro](https://www.inaturalist.org/photos/7774933), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7774933/large.jpeg)
+- [riyosaeba](https://www.inaturalist.org/observations/352087518), All rights reserved · [image](https://static.inaturalist.org/photos/642595465/large.jpg)
 
 ## Review
 

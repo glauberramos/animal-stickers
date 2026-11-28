@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): body markings are sepa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/670048953), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/670048953/large.jpg)
+- [餘余🐰](https://www.inaturalist.org/photos/751700511), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/751700511/large.jpg)
+- [jiangyou](https://www.inaturalist.org/photos/268437414), All rights reserved · [image](https://static.inaturalist.org/photos/268437414/large.jpg)
+- [Elangbam Premjit Singh](https://www.inaturalist.org/photos/100839651), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/100839651/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker chocolate-black
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Cheng-Tao Lin](https://www.inaturalist.org/photos/145393700), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/145393700/large.jpg)
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203544966), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203544966/large.jpeg)
+- [Sheng Wun Jheng](https://www.inaturalist.org/observations/415011227), All rights reserved · [image](https://static.inaturalist.org/photos/764098853/large.jpg)
+- [張恒嘉](https://www.inaturalist.org/observations/158107562), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/273287492/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): fully furred and grey-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mehmet Akif Suna](https://www.inaturalist.org/photos/147194197), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/147194197/large.jpeg)
+- [Hamiye Tefek](https://www.inaturalist.org/photos/20119239), All rights reserved · [image](https://static.inaturalist.org/photos/20119239/large.jpeg)
+- [oldnovaportan](https://www.inaturalist.org/observations/301135959), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/542628215/large.jpg)
+- [Thomas Silberfeld](https://www.inaturalist.org/observations/359530392), All rights reserved · [image](https://static.inaturalist.org/photos/655976416/large.jpg)
 
 ## Review
 

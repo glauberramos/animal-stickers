@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): keep it paler sandy gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/641642), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/641642/large.jpg)
 
 ## Review
 

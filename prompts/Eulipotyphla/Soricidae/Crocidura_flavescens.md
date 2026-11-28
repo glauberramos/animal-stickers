@@ -29,7 +29,7 @@ This animal: Greater Red Musk Shrew, Crocidura flavescens. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: large robust white-toothed shrew with a long pointed muzzle; ears large, rounded and clearly visible above the fur; upperparts bright rusty red-brown to golden chestnut; underparts cream to pale grey, paler than the sides; feet pale pinkish-white; tail thick at the base and tapering, about half to three fifths of the body length, brown above and paler below, with scattered long whitish bristle hairs; teeth white, not red-tipped.
 Difference from the most similar species (must be shown): larger and heavier-bodied, with richer red-brown upperparts and a proportionally longer, thicker tail; lesser red musk shrew is smaller and duller
-(most similar: Crocidura hirta).
+(most similar: Lesser Red White-toothed Shrew, Crocidura hirta).
 ```
 
 ## References

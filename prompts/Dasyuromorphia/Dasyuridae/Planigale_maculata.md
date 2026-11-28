@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): head is much flatter a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dan Ashdown](https://www.inaturalist.org/photos/139689205), All rights reserved · [image](https://static.inaturalist.org/photos/139689205/large.jpg)
+- [Androstachys](https://www.inaturalist.org/photos/3640672), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3640672/large.jpg)
+- [creator:John Gould](https://www.inaturalist.org/photos/4309961), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4309961/large.jpg)
+- [Graham Armstrong](https://www.inaturalist.org/observations/338383984), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/615361641/large.jpg)
 
 ## Review
 

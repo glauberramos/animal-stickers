@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): mainland spotted-winge
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pipat Soisook](https://www.inaturalist.org/photos/252369549), All rights reserved · [image](https://static.inaturalist.org/photos/252369549/large.jpg)
+- [ayuwat](https://www.inaturalist.org/observations/308619730), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/556809520/large.jpg)
+- [nataljavanelst](https://www.inaturalist.org/observations/183834394), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/320783497/large.jpg)
+- [skoomen](https://www.inaturalist.org/observations/415491510), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/765083896/large.jpg)
 
 ## Review
 

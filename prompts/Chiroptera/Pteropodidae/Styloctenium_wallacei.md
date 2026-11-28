@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has long cream stripes
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [khalebyordan](https://www.inaturalist.org/photos/458955889), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/458955889/large.jpg)
+- [Wahyudi Ibn Madia](https://www.inaturalist.org/photos/29819668), All rights reserved · [image](https://static.inaturalist.org/photos/29819668/large.jpeg)
+- [Scott Baker](https://www.inaturalist.org/photos/304000039), All rights reserved · [image](https://static.inaturalist.org/photos/304000039/large.jpeg)
+- [qabil_elhasiq](https://www.inaturalist.org/photos/477354037), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/477354037/large.jpeg)
 
 ## Review
 

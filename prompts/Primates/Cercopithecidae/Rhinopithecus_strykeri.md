@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): mostly black with whit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Eric.L.Chen](https://www.inaturalist.org/photos/249351045), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/249351045/large.jpg)
+- [Phoenix-Valkyrie](https://www.inaturalist.org/photos/345521636), All rights reserved · [image](https://static.inaturalist.org/photos/345521636/large.jpg)
+- [Juan mora](https://www.inaturalist.org/photos/167503827), All rights reserved · [image](https://static.inaturalist.org/photos/167503827/large.jpeg)
 
 ## Review
 

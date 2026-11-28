@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker gray-buff rocky
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Noam](https://www.inaturalist.org/photos/4747224), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4747224/large.jpeg)
+- [Bianca Abma](https://www.inaturalist.org/photos/114406181), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/114406181/large.jpg)
+- [Jonathan Ben Simon](https://www.inaturalist.org/photos/254578215), All rights reserved · [image](https://static.inaturalist.org/photos/254578215/large.jpg)
+- [Drew Gardner](https://www.inaturalist.org/observations/308133482), All rights reserved · [image](https://static.inaturalist.org/photos/555884998/large.jpg)
 
 ## Review
 

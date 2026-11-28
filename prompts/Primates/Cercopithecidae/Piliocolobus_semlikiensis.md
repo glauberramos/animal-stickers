@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw richer chestnut-r
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mark_spence](https://www.inaturalist.org/photos/436114093), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/436114093/large.jpeg)
+- [ugandabirder](https://www.inaturalist.org/photos/109313946), All rights reserved · [image](https://static.inaturalist.org/photos/109313946/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/136739812), All rights reserved · [image](https://static.inaturalist.org/photos/136739812/large.jpeg)
+- [Thijs Valkenburg](https://www.inaturalist.org/photos/254870134), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/254870134/large.jpg)
 
 ## Review
 

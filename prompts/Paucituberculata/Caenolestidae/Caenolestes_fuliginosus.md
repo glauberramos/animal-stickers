@@ -29,7 +29,7 @@ This animal: Silky Shrew Opossum, Caenolestes fuliginosus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: tiny shrew-opossum with a low, elongated body; fur dense, silky and dark sooty brown to blackish grey, only slightly paler below; long narrow pointed snout projecting well beyond the mouth; tiny dark eyes; small rounded ears barely rising above the fur; very long whiskers; legs short; forefeet small with sharp claws; tail slender, dark, sparsely haired and about as long as the head and body, held low and straight; overall shrew-like, not mouse-like with big ears.
 Difference from the most similar species (must be shown): darker and more uniformly sooty below, with no obvious pale grey belly; gray-bellied shrew opossum has a clearer pale underside
-(most similar: Caenolestes caniventer).
+(most similar: Gray-bellied Shrew Opossum, Caenolestes caniventer).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This animal: Sangihe Tarsier, Tarsius sangirensis. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: tiny tarsier with round head and almost no neck; enormous forward-facing amber eyes, each nearly as wide as the muzzle; large thin rounded ears without fur tufts; soft grey-buff to warm brown fur, paler on the belly; very long hind legs with elongated ankles and long toes ending in rounded pads; fingers long and slender; tail about one and a half times the head-and-body length, mostly naked-looking and thin, with a dark brushy tuft near the tip.
 Difference from the most similar species (must be shown): warmer grey-buff Sangihe animal with a slender tail and dark terminal tuft; do not draw the broader, darker spectral tarsier look with a heavier body and less clearly tufted tail
-(most similar: Tarsius tarsier).
+(most similar: Spectral Tarsier, Tarsius tarsier).
 ```
 
 ## References

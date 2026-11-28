@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail has a rounded bla
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Brendan Casey](https://www.inaturalist.org/photos/514341588), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/514341588/large.jpg)
+- [Owen Lishmund](https://www.inaturalist.org/photos/270067174), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/270067174/large.jpeg)
+- [Walter Baldwin Spencer](https://www.inaturalist.org/photos/50688297), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50688297/large.jpg)
+- [Liana](https://www.inaturalist.org/photos/389871068), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/389871068/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shown with a plainer h
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mathilde_lasf](https://www.inaturalist.org/photos/402808019), All rights reserved · [image](https://static.inaturalist.org/photos/402808019/large.jpeg)
+- [Murilo Oliveira](https://www.inaturalist.org/photos/597069504), All rights reserved · [image](https://static.inaturalist.org/photos/597069504/large.jpg)
+- [Natan de Freitas](https://www.inaturalist.org/photos/341989568), All rights reserved · [image](https://static.inaturalist.org/photos/341989568/large.jpeg)
+- [Agnes Pozenato](https://www.inaturalist.org/observations/261621358), All rights reserved · [image](https://static.inaturalist.org/photos/470052346/large.jpg)
 
 ## Review
 

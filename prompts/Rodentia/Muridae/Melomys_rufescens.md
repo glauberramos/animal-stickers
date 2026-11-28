@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer rufous body, cr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/70199676), All rights reserved · [image](https://static.inaturalist.org/photos/70199676/large.jpeg)
+- [Martin Mandák](https://www.inaturalist.org/photos/12457763), All rights reserved · [image](https://static.inaturalist.org/photos/12457763/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/photos/334099612), All rights reserved · [image](https://static.inaturalist.org/photos/334099612/large.jpeg)
+- [Joachim Bertrands](https://www.inaturalist.org/observations/383258547), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/701448884/large.jpg)
 
 ## Review
 

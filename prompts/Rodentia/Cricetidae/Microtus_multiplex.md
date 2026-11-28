@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller-eyed and small
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniele Seglie](https://www.inaturalist.org/photos/2312818), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2312818/large.JPG)
+- [Emiliano Mori](https://www.inaturalist.org/observations/63959801), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/102740515/large.png)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/95831700), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/159139322/large.jpeg)
+- [Emanuele Canale](https://www.inaturalist.org/observations/208447904), All rights reserved · [image](https://static.inaturalist.org/photos/368814526/large.jpeg)
 
 ## Review
 

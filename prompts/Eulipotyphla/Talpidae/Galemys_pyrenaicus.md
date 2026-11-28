@@ -29,7 +29,7 @@ This animal: Pyrenean Desman, Galemys pyrenaicus. Draw the adult swimming at the
 Pose: swimming, seen exactly from the side: body horizontal and straight, mouth closed with no teeth showing, flippers relaxed, tail flukes horizontal and seen edge-on; no water, splash, bubbles or light rays drawn.
 Key points: small aquatic mole-like mammal; very long flexible trunk-like snout, about a third of the head length, with nostrils at the tip; eyes tiny; ears hidden; dense dark brown upper fur and silvery grey-white underside; forefeet small but hind feet large, webbed and fringed with stiff hairs; tail long and scaly, about as long as the body, thick at the base and flattened toward the tip.
 Difference from the most similar species (must be shown): much smaller and slimmer, with a proportionally finer tail that is thick only at the base; Russian desman is larger and muskrat-like with a heavier body and broader tail
-(most similar: Desmana moschata).
+(most similar: Russian Desman, Desmana moschata).
 ```
 
 ## References

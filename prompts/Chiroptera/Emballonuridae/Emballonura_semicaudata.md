@@ -29,7 +29,7 @@ This animal: Pacific Sheath-tailed Bat, Emballonura semicaudata. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small sheath-tailed bat; plain smoky brown to grey-brown fur on head, body and belly; narrow pointed dark-brown wings; no nose leaf, with a short blunt muzzle and large black eyes; ears triangular and rounded at the tips, separated on the head; broad tail membrane between the legs; short tail pierces the upper surface of the tail membrane and the last half lies free on top of it; feet tiny.
 Difference from the most similar species (must be shown): smaller and plainer island sheath-tailed bat; show the half-free tail lying on top of the tail membrane, not a fully enclosed tail or a long free tail
-(most similar: Emballonura raffrayana).
+(most similar: Raffray's sheath-tailed bat, Emballonura raffrayana).
 ```
 
 ## References

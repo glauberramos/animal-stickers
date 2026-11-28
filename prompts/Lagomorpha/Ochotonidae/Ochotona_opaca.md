@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): colder, darker grey-br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Georgiy Shakula](https://www.inaturalist.org/photos/167414184), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/167414184/large.jpeg)
+- [shakulafedor](https://www.inaturalist.org/observations/401858291), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/737635388/large.jpg)
+- [Бобаченко Елена](https://www.inaturalist.org/observations/172803950), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/300029952/large.jpg)
+- [chthonius](https://www.inaturalist.org/observations/318050594), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/574773518/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): bright orange-golden i
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isaac Clarey](https://www.inaturalist.org/photos/223921198), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223921198/large.jpg)
+- [Nathan Litjens](https://www.inaturalist.org/photos/62584305), All rights reserved · [image](https://static.inaturalist.org/photos/62584305/large.jpg)
+- [simono](https://www.inaturalist.org/photos/181657184), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/181657184/large.jpeg)
+- [Bryn Pickering](https://www.inaturalist.org/photos/254378452), All rights reserved · [image](https://static.inaturalist.org/photos/254378452/large.jpg)
 
 ## Review
 

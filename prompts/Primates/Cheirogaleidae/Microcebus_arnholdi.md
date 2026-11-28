@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer reddish-brown w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [tigeorgy](https://www.inaturalist.org/photos/16299964), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/16299964/large.jpeg)
+- [Laurent Barthe](https://www.inaturalist.org/observations/406105483), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/746058972/large.jpg)
+- [pfaucher](https://www.inaturalist.org/observations/184984328), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/322990279/large.jpeg)
+- [Martin Mandák](https://www.inaturalist.org/observations/62710687), All rights reserved · [image](https://static.inaturalist.org/photos/100523642/large.jpeg)
 
 ## Review
 

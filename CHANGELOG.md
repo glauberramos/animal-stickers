@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.10.0-draft (2026-11-28)
+
+- **A sticker for every mammal species with research-grade observations on iNaturalist: 4,532**, up from 2,755 for the top 3,000 (1,777 new).
+- 1,532 more field-mark cards drafted by `gpt-5.5`.
+- **Reference policy follows huashu-bird-sticker.** Openly licensed photos (CC0 / CC BY / CC BY-SA, from Commons first) are still preferred. A species with fewer than two of them gets iNaturalist photos under any license (CC BY-NC, ND, all rights reserved). Those photos are only shown to the image model, never redistributed, and each is marked `"open": false`. A species with no photo at all is drawn from its card alone.
+- `sticker.referenceTerms` gives the case for each species: `open` (3,177), `mixed` (16), `restricted` (1,281) or `none` (58, drawn from the text alone and more likely to contain mistakes). Filter on it if the references' licenses matter for your use.
+- Every new sticker was reviewed by Claude against its reference board (or only its card, for text-only ones). About 40 needed a second or third round:
+  - primates with genitals showing, or a tail drawn on a gibbon
+  - a babirusa's tusks drawn coming out of the mouth instead of through the snout
+  - drafted cards that got a coat colour wrong (a cuscus, an uacari, a titi)
+  - bats with faces hidden, tongues out or the wrong nose leaf
+  - gliding membranes drawn as a cord
+  - moles drawn as shrews
+- About 90 photos were rejected in review as not showing the animal: skulls, spectrograms, range maps, burrows, droppings, statues, paintings and plates.
+- `data/rejected-references.json`: photos rejected in review, by page URL, with the reason. `build.py` never picks them again.
+- `build.py`:
+  - Any-license iNaturalist fallback (see above), text-only prompts, `referenceTerms`, `--research-missing` (search again for species that had no photo) and `--no-commons FILE` (iNaturalist-only boards for species whose Commons files Wikimedia refuses to serve to automated clients).
+  - Wikidata items, GBIF IDs and chosen images are looked up 50 species at a time, and one request checks 50 Commons categories, so empty ones are skipped. Picking boards takes about 12 times fewer Wikimedia API requests.
+  - Commons thumbnails always use a standard width: Wikimedia refuses downloads of original files from automated clients.
+  - Requests to `thumb.wikimedia.org` are paced, and `WIKIMEDIA_INTERVAL` sets the pace.
+  - A `Retry-After` longer than two minutes fails fast.
+  - Wikidata SPARQL queries are chunked (one GET with every ID returned HTTP 414); when the query service is down, IDs come from the Wikidata API.
+- `generate.py` draws species without a reference photo with the generations endpoint, and waits as long as Wikimedia's `Retry-After` asks when downloading reference photos.
+- `draft_cards.py` retries dropped connections and server errors instead of losing the whole run.
+
 ## 0.9.0-draft (2026-11-27)
 
 - Global ranks 2,501–3,000 from Wikimedia Commons-first boards: **2,755 stickers** in total (350 new). Commons was thin for these (15 boards with four Commons photos, 231 mixed, 104 iNaturalist only); 150 of the 500 have no reusable photo, 245 in all. 345 of 350 passed on round 1; 5 needed more (primates with genitals or a coloured rump showing, an animal on a branch, a bat with a doubled head).

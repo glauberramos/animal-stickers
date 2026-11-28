@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Sulawesi Naked-backed 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ꦩꦸꦲꦩ꧀ꦩꦢ꧀ꦕꦺꦴꦅꦫꦸꦢ꧀ꦢꦶꦱ꧀ꦄꦗ꦳ꦶꦱ꧀](https://www.inaturalist.org/photos/141074053), All rights reserved · [image](https://static.inaturalist.org/photos/141074053/large.jpeg)
+- [Vincent Romera](https://www.inaturalist.org/observations/236028808), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/419852324/large.jpg)
+- [antoine-reboul](https://www.inaturalist.org/observations/201598785), All rights reserved · [image](https://static.inaturalist.org/photos/355896738/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/observations/184493473), All rights reserved · [image](https://static.inaturalist.org/photos/322055848/large.jpg)
 
 ## Review
 

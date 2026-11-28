@@ -29,7 +29,7 @@ This animal: Grizzled Tree Kangaroo, Dendrolagus inustus. Draw the adult.
 Pose: resting upright on its long hind feet, side view: hind feet flat on an invisible horizontal ground line, the tail lying along that line behind it so feet and tail form a tripod; forearms held loosely in front of the chest; no ground drawn.
 Key points: large bulky tree-kangaroo with a short neck and bear-like body; forelegs strong and nearly as long as the hindlegs; small rounded ears on a dark head; fur grizzled smoky grey-brown with pale hair tips; muzzle, lower legs, feet and tail tip dark brown to blackish; tail thick and cylindrical, about the same length as the body, held low, not prehensile; broad hind feet with dark pads and curved claws.
 Difference from the most similar species (must be shown): more grey-brown and grizzled overall, with dark limbs and tail tip; not rich chestnut-orange with a pale yellow tail like Matschie's tree-kangaroo
-(most similar: Dendrolagus matschiei).
+(most similar: Huon Tree Kangaroo, Dendrolagus matschiei).
 ```
 
 ## References

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plainer grey-brown wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Amransyah M. Satali](https://www.inaturalist.org/photos/224446818), All rights reserved · [image](https://static.inaturalist.org/photos/224446818/large.jpeg)
+- [Mikael Bauer](https://www.inaturalist.org/photos/29182426), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/29182426/large.jpg)
+- [Christian Artuso](https://www.inaturalist.org/photos/37978362), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/37978362/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/57334395), All rights reserved · [image](https://static.inaturalist.org/photos/57334395/large.jpg)
 
 ## Review
 

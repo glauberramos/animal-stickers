@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): usually darker and sli
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [melissadonnelly](https://www.inaturalist.org/photos/7937761), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7937761/large.jpg)
+- [Karl Questel](https://www.inaturalist.org/photos/172079822), All rights reserved · [image](https://static.inaturalist.org/photos/172079822/large.png)
+- [Maël Dewynter](https://www.inaturalist.org/photos/644607040), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/644607040/large.jpg)
+- [kevinbzh](https://www.inaturalist.org/observations/354590868), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/646832582/large.jpg)
 
 ## Review
 

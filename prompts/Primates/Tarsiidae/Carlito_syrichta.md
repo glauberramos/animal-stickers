@@ -29,7 +29,7 @@ This animal: Philippine Tarsier, Carlito syrichta. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: tiny upright primate with a round head and almost no muzzle; enormous forward-facing amber-brown eyes, each nearly as wide as the muzzle; very large thin rounded ears, bare-looking and set high on the sides of the head; soft grey-brown to buff fur; hind legs and feet extremely long, with elongated ankle bones; fingers and toes very long with rounded gripping pads; tail thin and mostly naked, about as long as the head and body, with a small dark tuft at the tip.
 Difference from the most similar species (must be shown): draw the Philippine animal as greyer and round-headed with a mostly naked tail bearing only a terminal tuft; do not make it rufous with a heavy tail tuft along much of the tail
-(most similar: Tarsius tarsier).
+(most similar: Spectral Tarsier, Tarsius tarsier).
 ```
 
 ## References

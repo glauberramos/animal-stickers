@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): make it a smaller, dar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [TIWA ONGIN](https://www.inaturalist.org/photos/163565479), All rights reserved · [image](https://static.inaturalist.org/photos/163565479/large.jpeg)
+- [lesmor702](https://www.inaturalist.org/observations/269911797), All rights reserved · [image](https://static.inaturalist.org/photos/485358749/large.jpg)
+- [Мария Извольская](https://www.inaturalist.org/observations/289537977), All rights reserved · [image](https://static.inaturalist.org/photos/520776826/large.jpg)
+- [Dmitry Ivanov](https://www.inaturalist.org/observations/39920547), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63384948/large.jpg)
 
 ## Review
 

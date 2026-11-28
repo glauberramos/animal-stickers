@@ -29,7 +29,7 @@ This animal: Queensland Tube-nosed Fruit Bat, Nyctimene robinsoni. Draw the adul
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium fruit bat in flight; two short tubular nostrils project forward from the end of the muzzle; large dark eyes; small rounded ears with yellowish spotting; fur grey-brown to olive-brown with a distinct dark stripe down the middle of the back; wing membranes dark brown and sprinkled with many pale yellow-green spots; short tail with only the tip projecting from the tail membrane; broad fruit-bat wings, not narrow insect-bat wings.
 Difference from the most similar species (must be shown): larger Australian tube-nosed fruit bat with conspicuous yellow-green spotting on the wings and a clear dark dorsal stripe; do not draw it as a small plain-bellied tube-nosed bat with weak spotting
-(most similar: Nyctimene albiventer).
+(most similar: Common Tube-nosed Fruit Bat, Nyctimene albiventer).
 ```
 
 ## References

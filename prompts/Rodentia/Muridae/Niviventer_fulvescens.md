@@ -29,7 +29,7 @@ This animal: Chestnut White-bellied Rat, Niviventer fulvescens. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: slim rat with a pointed muzzle and large rounded ears; upperparts rich chestnut-orange brown with fine black speckling; flanks warm rufous; belly, throat and inner legs sharply pure white; feet white; tail very long, about one and a quarter times the head-and-body length, dark brown above and pale below, often ending in a small pale tip; tail held low behind the body.
 Difference from the most similar species (must be shown): warmer chestnut-orange sides and back; less grey overall, with a sharply white belly and long bicoloured tail
-(most similar: Niviventer niviventer).
+(most similar: Himalayan White-bellied Rat, Niviventer niviventer).
 ```
 
 ## References

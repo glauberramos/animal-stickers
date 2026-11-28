@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and more delic
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Hernani Fernandes](https://www.inaturalist.org/photos/74984923), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/74984923/large.jpg)
+- [Jeniffer Bajaña](https://www.inaturalist.org/photos/59209361), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59209361/large.jpg)
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/91533277), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/91533277/large.jpg)
+- [anonymous](https://www.inaturalist.org/photos/31409756), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31409756/large.jpeg)
 
 ## Review
 

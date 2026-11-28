@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and more heavil
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alec Karcz](https://www.inaturalist.org/photos/235896123), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/235896123/large.jpg)
+- [Jasmine Vink](https://www.inaturalist.org/observations/342661311), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/624047653/large.jpg)
+- [Chillicaver](https://www.inaturalist.org/observations/179658937), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/312818017/large.jpg)
+- [Andy Tuckey](https://www.inaturalist.org/observations/204726762), All rights reserved · [image](https://static.inaturalist.org/photos/361901222/large.jpg)
 
 ## Review
 

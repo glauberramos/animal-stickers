@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): body and limbs are bro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jaime alejandro montañez mendez](https://www.inaturalist.org/photos/13283114), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13283114/large.png)
+- [DAVILA REYES DANIEL](https://www.inaturalist.org/photos/180664361), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/180664361/large.jpeg)
+- [laurarubiorocha](https://www.inaturalist.org/photos/68057501), All rights reserved · [image](https://static.inaturalist.org/photos/68057501/large.jpeg)
+- [Luis Francisco Madriñán](https://www.inaturalist.org/photos/57513460), All rights reserved · [image](https://static.inaturalist.org/photos/57513460/large.jpeg)
 
 ## Review
 

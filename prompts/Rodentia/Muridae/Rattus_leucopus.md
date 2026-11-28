@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): stockier, with smaller
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [duke_n](https://www.inaturalist.org/photos/261186265), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/261186265/large.jpg)
+- [Scott Baker](https://www.inaturalist.org/photos/208177545), All rights reserved · [image](https://static.inaturalist.org/photos/208177545/large.jpg)
+- [rjadams55](https://www.inaturalist.org/photos/2018375), All rights reserved · [image](https://static.inaturalist.org/photos/2018375/large.jpg)
+- [danielcapon](https://www.inaturalist.org/observations/413780692), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/761616607/large.jpg)
 
 ## Review
 

@@ -29,12 +29,15 @@ This animal: Long-eared Kultarr, Antechinomys auritus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: tiny desert marsupial built like a miniature jerboa; sandy grey-brown back and white belly; pointed narrow muzzle; very large thin rounded ears, about half the head length; large black eyes; forelegs short; hind legs long and slender with elongated feet; body held low but ready to hop; tail longer than the head-and-body length, thin at the base and ending in a dark brush-like tuft, often with a pale tip; no rodent incisors visible.
 Difference from the most similar species (must be shown): ears are larger and more conspicuous, giving a long-eared look; draw a slimmer, paler kultarr with a longer-looking ear than the fatter-tailed kultarr
-(most similar: Antechinomys laniger).
+(most similar: Eastern Kultarr, Antechinomys laniger).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Graham Armstrong](https://www.inaturalist.org/photos/334034966), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/334034966/large.jpeg)
+- [tiaberro](https://www.inaturalist.org/photos/339192525), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/339192525/large.jpeg)
+- [nella_ylime](https://www.inaturalist.org/photos/159803249), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/159803249/large.jpeg)
+- [Tim Bawden](https://www.inaturalist.org/observations/60178010), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/96203769/large.jpg)
 
 ## Review
 

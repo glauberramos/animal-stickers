@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more grizzled reddish-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [thierry_aebischer_chinko](https://www.inaturalist.org/photos/576626694), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/576626694/large.jpg)
+- [Daniel Alempijevic](https://www.inaturalist.org/photos/154893257), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/154893257/large.jpeg)
+- [Villaespesa paul](https://www.inaturalist.org/photos/120394821), All rights reserved · [image](https://static.inaturalist.org/photos/120394821/large.jpg)
+- [Anne Laudisoit](https://www.inaturalist.org/observations/109276435), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/184145962/large.jpg)
 
 ## Review
 

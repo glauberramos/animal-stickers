@@ -29,12 +29,15 @@ This animal: Peters's wrinkle-lipped bat, Mormopterus jugularis. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: small free-tailed bat with long narrow wings; short velvety dark brown fur, slightly paler below; blunt muzzle with wrinkled upper lips; no nose leaf; rounded ears separate on the forehead, not joined into a single cap; tail thick at base and projecting beyond the tail membrane by about a third of its length; tail membrane dark and angular.
 Difference from the most similar species (must be shown): ears are separate rather than joined across the forehead; build is smaller and slimmer, with a more mormopterus-like free tail
-(most similar: Mops leucostigma).
+(most similar: Malagasy White-bellied Free-tailed Bat, Mops leucostigma).
 ```
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/466701343), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/466701343/large.jpeg)
+- [chrismeyer](https://www.inaturalist.org/photos/1534872), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1534872/large.jpg)
+- [zbwildlife](https://www.inaturalist.org/observations/412626192), All rights reserved · [image](https://static.inaturalist.org/photos/759290712/large.jpg)
+- [Ken Oeser](https://www.inaturalist.org/observations/412917263), All rights reserved · [image](https://static.inaturalist.org/photos/759878458/large.jpg)
 
 ## Review
 

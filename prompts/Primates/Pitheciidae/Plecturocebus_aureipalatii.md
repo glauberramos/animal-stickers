@@ -29,7 +29,7 @@ This animal: Madidi Titi, Plecturocebus aureipalatii. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small titi monkey with compact body and rounded head; conspicuous golden-yellow to orange crown and forehead; warm orange sideburns, throat and chest; dark reddish-brown to brown back and outer limbs; pale orange belly; very long thick furry tail, about the length of the body, dark brown to blackish and not prehensile; small dark face partly framed by bright cheek fur.
 Difference from the most similar species (must be shown): Madidi titi has the obvious golden-orange crown and brighter orange face-fringe and underside; P. modestus is plainer brownish with a darker crown and less golden head
-(most similar: Plecturocebus modestus).
+(most similar: Río Beni Titi, Plecturocebus modestus).
 ```
 
 ## References

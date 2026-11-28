@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has bold dark bands ac
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Tim Bawden](https://www.inaturalist.org/photos/96201735), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/96201735/large.jpg)
+- [DVanLeeuwen](https://www.inaturalist.org/photos/607189774), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/607189774/large.jpg)
+- [Kelly Rayner](https://www.inaturalist.org/observations/247441389), All rights reserved · [image](https://static.inaturalist.org/photos/441966021/large.jpeg)
 
 ## Review
 

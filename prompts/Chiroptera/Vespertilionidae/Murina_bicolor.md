@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more clearly two-toned
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [張恒嘉](https://www.inaturalist.org/photos/28622267), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28622267/large.jpeg)
+- [LY W](https://www.inaturalist.org/observations/314742500), All rights reserved · [image](https://static.inaturalist.org/photos/568501901/large.jpg)
+- [Rohan Chakravarty](https://www.inaturalist.org/observations/406212459), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/746276980/large.jpg)
+- [Yen Tzu Chang](https://www.inaturalist.org/observations/160252689), All rights reserved · [image](https://static.inaturalist.org/photos/276918770/large.png)
 
 ## Review
 

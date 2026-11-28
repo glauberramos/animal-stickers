@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a distinctly bla
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Steven van Apeldoorn](https://www.inaturalist.org/photos/479970762), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/479970762/large.jpeg)
+- [Wayne Godbehere](https://www.inaturalist.org/photos/9745307), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9745307/large.jpeg)
+- [Francisco Javier Carela Quilez](https://www.inaturalist.org/photos/454220996), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/454220996/large.jpg)
+- [Erik Atwell](https://www.inaturalist.org/photos/312251662), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/312251662/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): forefeet are broader w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jaime Marcelo Aranda Sánchez](https://www.inaturalist.org/photos/13277751), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13277751/large.jpeg)
+- [juanramos12](https://www.inaturalist.org/photos/589958784), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/589958784/large.jpg)
+- [David Valenzuela](https://www.inaturalist.org/photos/81686295), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/81686295/large.jpeg)
+- [nancy_izquierdo](https://www.inaturalist.org/photos/37272013), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/37272013/large.jpg)
 
 ## Review
 

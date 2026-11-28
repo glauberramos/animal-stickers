@@ -29,7 +29,7 @@ This animal: Colombian Black-handed Titi, Cheracebus medemi. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: small stocky titi monkey with woolly fur; rounded head and black bare face; crown, back, arms and legs dark sooty brown to blackish; broad white collar across the throat and up the sides of the neck; chest and belly dull reddish brown; hands and feet jet black; tail thick and bushy, longer than the body, mostly dark and not prehensile.
 Difference from the most similar species (must be shown): hands and feet are black, not rufous or orange; keep the dark Colombian black-handed look with the white throat collar
-(most similar: Cheracebus torquatus).
+(most similar: Yellow-handed Titi, Cheracebus torquatus).
 ```
 
 ## References

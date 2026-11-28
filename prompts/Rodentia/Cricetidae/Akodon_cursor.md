@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): stockier with a shorte
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/photos/30555428), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30555428/large.jpg)
+- [Lucas Almeida](https://www.inaturalist.org/photos/29357315), All rights reserved · [image](https://static.inaturalist.org/photos/29357315/large.jpeg)
+- [David Jeffrey Ringer](https://www.inaturalist.org/observations/197277329), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347417057/large.jpg)
+- [danisoroldani](https://www.inaturalist.org/observations/271304208), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/488002913/large.jpg)
 
 ## Review
 

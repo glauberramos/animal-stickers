@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): head much narrower and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bayarmaa Chuluunbat](https://www.inaturalist.org/photos/234380557), All rights reserved · [image](https://static.inaturalist.org/photos/234380557/large.jpeg)
+- [Igor Moroldoev](https://www.inaturalist.org/observations/203432281), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359427135/large.jpg)
+- [Инна Хохлова](https://www.inaturalist.org/observations/414293997), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/762656702/large.jpg)
 
 ## Review
 

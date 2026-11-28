@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): coat is longer, shaggi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Вадим Ивушкин](https://www.inaturalist.org/photos/423279991), All rights reserved · [image](https://static.inaturalist.org/photos/423279991/large.jpeg)
+- [Александра Ивушкина](https://www.inaturalist.org/photos/426686258), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/426686258/large.jpg)
+- [AKHTER ALI GANI](https://www.inaturalist.org/photos/258495760), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258495760/large.jpg)
+- [Tahir Abbas Awan](https://www.inaturalist.org/observations/240308210), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/428120879/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a cleaner white 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [lionman](https://www.inaturalist.org/photos/77391953), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77391953/large.jpg)
+- [night-heron](https://www.inaturalist.org/observations/346983015), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/632586510/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/observations/307273710), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/554211202/large.jpg)
+- [Haocong_Cat](https://www.inaturalist.org/observations/189813591), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/332616254/large.jpg)
 
 ## Review
 

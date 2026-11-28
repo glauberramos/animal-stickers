@@ -29,7 +29,7 @@ This animal: Black Titi, Cheracebus lugens. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: medium-sized titi monkey; dense shaggy fur almost uniform sooty black to very dark brown; rounded head with short muzzle and dark face partly hidden by long cheek whiskers; small pale whitish chin or throat patch, not a full white collar; arms and legs dark like the body; hands and feet dark; very long thick fluffy tail, longer than the body, carried trailing and not prehensile.
 Difference from the most similar species (must be shown): Black titi is nearly uniform blackish and lacks a broad complete white collar; collared titi has a distinct pale collar or throat band contrasting with the dark body
-(most similar: Cheracebus torquatus).
+(most similar: Yellow-handed Titi, Cheracebus torquatus).
 ```
 
 ## References

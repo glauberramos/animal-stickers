@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show the yellow-ochre 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Weymann](https://www.inaturalist.org/photos/110654823), All rights reserved · [image](https://static.inaturalist.org/photos/110654823/large.jpeg)
+- [F Beltran](https://www.inaturalist.org/photos/37069073), All rights reserved · [image](https://static.inaturalist.org/photos/37069073/large.jpeg)
+- [Vanessa Ramos](https://www.inaturalist.org/photos/37315796), All rights reserved · [image](https://static.inaturalist.org/photos/37315796/large.jpeg)
+- [Liz Romero](https://www.inaturalist.org/photos/36648009), All rights reserved · [image](https://static.inaturalist.org/photos/36648009/large.jpeg)
 
 ## Review
 

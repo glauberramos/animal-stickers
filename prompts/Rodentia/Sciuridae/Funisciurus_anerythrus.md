@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the bright rufou
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Babajide Agboola](https://www.inaturalist.org/photos/463619885), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/463619885/large.jpeg)
+- [ONG ODDB](https://www.inaturalist.org/photos/12637948), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12637948/large.jpeg)
+- [Udi Hills](https://www.inaturalist.org/photos/166683663), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/166683663/large.jpeg)
+- [Daniel Alempijevic](https://www.inaturalist.org/observations/408224045), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/750353958/large.jpg)
 
 ## Review
 

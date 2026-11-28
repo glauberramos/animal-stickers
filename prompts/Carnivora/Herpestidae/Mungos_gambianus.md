@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plain grizzled body wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/259493015), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259493015/large.jpeg)
+- [Callum Carpenter](https://www.inaturalist.org/photos/571350291), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/571350291/large.jpg)
+- [Markus  Lilje](https://www.inaturalist.org/photos/8826947), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8826947/large.jpg)
+- [David Beadle](https://www.inaturalist.org/photos/453512071), All rights reserved · [image](https://static.inaturalist.org/photos/453512071/large.jpg)
 
 ## Review
 

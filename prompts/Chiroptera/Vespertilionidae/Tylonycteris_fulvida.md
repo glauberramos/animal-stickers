@@ -29,7 +29,7 @@ This animal: Indomalayan Lesser Bamboo Bat, Tylonycteris fulvida. Draw the adult
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: tiny flattened bamboo bat; fur warm fulvous golden-brown above and paler buff below; short broad muzzle; small triangular ears about a quarter of head length; dark brown wings and tail membrane; tail enclosed in the membrane with only the tip showing; obvious pale suction pads at the bases of both thumbs and on the soles of the feet.
 Difference from the most similar species (must be shown): warmer fulvous-golden fur and slightly larger Indomalayan bamboo bat; keep the flattened body and thumb-and-foot pads, not a plain small brown pipistrelle
-(most similar: Tylonycteris pachypus).
+(most similar: Lesser Bamboo Bat, Tylonycteris pachypus).
 ```
 
 ## References

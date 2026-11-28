@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows larger, more obv
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [premkchhetri](https://www.inaturalist.org/photos/700796978), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/700796978/large.jpg)
+- [Rajib Rudra Tariang](https://www.inaturalist.org/photos/177909883), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/177909883/large.jpg)
+- [pfaucher](https://www.inaturalist.org/photos/11172460), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/11172460/large.jpeg)
+- [L Awoto Awomi](https://www.inaturalist.org/observations/145820588), All rights reserved · [image](https://static.inaturalist.org/photos/250556913/large.jpeg)
 
 ## Review
 

@@ -14,6 +14,7 @@ import json
 import pathlib
 import re
 import sys
+import time
 import urllib.parse
 
 import requests
@@ -56,16 +57,35 @@ def draft(batch, cards, model):
     user = ("Examples of good cards:\n" + json.dumps(examples, ensure_ascii=False, indent=1)
             + "\n\nWrite cards for these species (scientific name, English name):\n"
             + "\n".join(f"- {name} ({common})" for name, common, _ in batch))
-    r = requests.post(
-        "https://api.openai.com/v1/chat/completions",
-        headers={"Authorization": f"Bearer {api_key()}"},
-        json={"model": model, "response_format": {"type": "json_object"},
-              "messages": [{"role": "system", "content": INSTRUCTIONS.format(poses=", ".join(POSES))},
-                           {"role": "user", "content": user}]},
-        timeout=600,
-    )
-    r.raise_for_status()
-    return json.loads(r.json()["choices"][0]["message"]["content"]).get("cards", {})
+    for attempt in range(5):
+        try:
+            r = requests.post(
+                "https://api.openai.com/v1/chat/completions",
+                headers={"Authorization": f"Bearer {api_key()}"},
+                json={"model": model, "response_format": {"type": "json_object"},
+                      "messages": [{"role": "system", "content": INSTRUCTIONS.format(poses=", ".join(POSES))},
+                                   {"role": "user", "content": user}]},
+                timeout=600,
+            )
+        except requests.exceptions.RequestException as e:  # dropped connection: try again
+            print(f"retrying after {e.__class__.__name__}", flush=True)
+            time.sleep(15 * (attempt + 1))
+            continue
+        # Retry rate limits and server errors; out-of-credit errors (insufficient_quota, billing) are final.
+        if r.status_code >= 500 or (r.status_code == 429 and "quota" not in r.text and "billing" not in r.text):
+            time.sleep(20 * (attempt + 1))
+            continue
+        break
+    else:
+        print(f"giving up on a batch of {len(batch)}", flush=True)
+        return {}
+    if r.status_code != 200:
+        print(f"HTTP {r.status_code}: {r.text[:300]}", flush=True)
+        return {}
+    try:
+        return json.loads(r.json()["choices"][0]["message"]["content"]).get("cards", {})
+    except (ValueError, KeyError, IndexError):
+        return {}
 
 
 def valid(name, card):

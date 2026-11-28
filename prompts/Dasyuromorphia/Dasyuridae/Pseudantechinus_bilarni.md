@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail base is distinctl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Scott Baker](https://www.inaturalist.org/photos/194648381), All rights reserved · [image](https://static.inaturalist.org/photos/194648381/large.jpg)
+- [Isaac Clarey](https://www.inaturalist.org/photos/223454469), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223454469/large.jpg)
+- [HR Nature](https://www.inaturalist.org/observations/379913913), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/694991565/large.jpg)
+- [Daniel Meier](https://www.inaturalist.org/observations/197194773), All rights reserved · [image](https://static.inaturalist.org/photos/347249826/large.jpeg)
 
 ## Review
 

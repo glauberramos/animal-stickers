@@ -29,7 +29,7 @@ This animal: Talamancan rice rat, Transandinomys talamancae. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small rice rat with a slender body and pointed muzzle; upperparts olive-brown to reddish brown, darkest along the back; sides slightly warmer buff-brown; underparts grey-white to dull white, often with grey bases to the hairs; large rounded ears, dark and thinly haired; eyes large black; whiskers long, reaching to or just behind the ears; hind feet long, narrow and pale on top; tail about equal to or a little longer than the head-and-body, slim, dark above and paler below, with only short hairs.
 Difference from the most similar species (must be shown): smaller and less shaggy, with a tail only about body-length and whiskers not extremely long; Transandinomys bolivaris is larger, darker, longer-whiskered and has a proportionally longer tail
-(most similar: Transandinomys bolivaris).
+(most similar: Bolivar rice rat, Transandinomys bolivaris).
 ```
 
 ## References

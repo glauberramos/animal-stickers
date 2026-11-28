@@ -29,7 +29,7 @@ This animal: Ghost-faced Bat, Mormoops megalophylla. Draw the adult.
 Pose: in flight, seen from below and slightly in front, wings fully spread and symmetrical so the wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer with the face, ears and nose leaf (if any) fully visible; no background drawn.
 Key points: medium bat with cinnamon to reddish-brown fur; face mostly naked pale pinkish brown and wrinkled; tiny eyes set in a folded mask; nostrils on a raised snout, but no spear-shaped noseleaf; very large rounded ears joined by a band across the forehead and projecting forward like a hood; lower lip and chin with fleshy folds; dark narrow wings; tail enclosed in the tail membrane.
 Difference from the most similar species (must be shown): ghost-faced bat has huge joined ears and a naked folded ghost-like face; Parnell's mustached bat has smaller separate ears and a simpler hairy mustached muzzle
-(most similar: Pteronotus parnellii).
+(most similar: Parnell's Common Mustached Bat, Pteronotus parnellii).
 ```
 
 ## References

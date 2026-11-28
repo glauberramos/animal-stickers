@@ -29,7 +29,7 @@ This animal: Rufous Sengi, Galegeeska rufescens. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small elephant-shrew with a round body and long thin legs; long flexible trunk-like nose projecting well beyond the mouth; large dark eyes; large rounded ears; upperparts warm rufous to rusty brown with fine grey speckling; underparts clean white to pale cream; hind legs longer than forelegs, giving a high-rumped stance; tail slender and nearly as long as the head-and-body, dark above and pale below, with a small dark tip; no stripes or spots on the back.
 Difference from the most similar species (must be shown): warmer rufous-brown overall; Somali sengi is paler sandy grey and less rusty
-(most similar: Galegeeska revoilii).
+(most similar: Somali Sengi, Galegeeska revoilii).
 ```
 
 ## References

@@ -29,7 +29,7 @@ This animal: Lumholtz's Tree Kangaroo, Dendrolagus lumholtzi. Draw the adult.
 Pose: resting upright on its long hind feet, side view: hind feet flat on an invisible horizontal ground line, the tail lying along that line behind it so feet and tail form a tripod; forearms held loosely in front of the chest; no ground drawn.
 Key points: compact tree-kangaroo with bear-like body; dark charcoal-brown to blackish fur with grizzled grey on face, shoulders and back; short broad muzzle; small rounded ears; forelimbs strong and nearly as long as hind limbs; black hands and broad black feet with curved claws; long thick cylindrical tail about as long as the body, dark and held down as a prop; no bright orange or yellow fur.
 Difference from the most similar species (must be shown): dark charcoal-grey and black, not golden-orange; lacks the pale yellow face, limbs and tail typical of Matschie's tree-kangaroo
-(most similar: Dendrolagus matschiei).
+(most similar: Huon Tree Kangaroo, Dendrolagus matschiei).
 ```
 
 ## References

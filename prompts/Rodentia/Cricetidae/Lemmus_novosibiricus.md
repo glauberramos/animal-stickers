@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): plain brown lemming wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Игорь Поспелов](https://www.inaturalist.org/photos/109399707), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/109399707/large.jpeg)
+- [должанский](https://www.inaturalist.org/observations/208710197), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/369301112/large.jpg)
+- [Jan van Holten](https://www.inaturalist.org/observations/287623743), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/517173785/large.jpg)
 
 ## Review
 

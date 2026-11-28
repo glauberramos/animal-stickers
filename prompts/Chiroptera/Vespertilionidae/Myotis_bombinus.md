@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): very similar, but draw
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/158779156), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158779156/large.jpeg)
+- [Anastasia Stepanishcheva](https://www.inaturalist.org/observations/397008796), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/728107216/large.jpg)
+- [YUKI](https://www.inaturalist.org/observations/395467984), All rights reserved · [image](https://static.inaturalist.org/photos/725106753/large.jpg)
+- [andrey19780619](https://www.inaturalist.org/observations/259296074), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/465428525/large.jpeg)
 
 ## Review
 

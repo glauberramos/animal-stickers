@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker overall with bl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Andrey](https://www.inaturalist.org/photos/141753189), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/141753189/large.jpg)
+- [Win Paing Oo](https://www.inaturalist.org/observations/189318594), All rights reserved · [image](https://static.inaturalist.org/photos/331609472/large.jpg)
+- [nixey](https://www.inaturalist.org/observations/239187670), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/425951064/large.jpeg)
+- [momo shou](https://www.inaturalist.org/observations/289560320), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/520803860/large.jpg)
 
 ## Review
 

@@ -29,7 +29,7 @@ This animal: dormouse tufted-tailed rat, Eliurus myoxinus. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small dormouse-like Malagasy rat with a soft rounded body; large black eyes; large rounded ears, each about a third of head length; short pointed muzzle with long whiskers; upperparts soft grey-brown to warm brown; underparts white to cream with a clear side line; hands and feet pale; tail longer than head-and-body, narrow at the base and ending in a dense dark brown to black bottlebrush tuft over the last third, often with a small pale tip.
 Difference from the most similar species (must be shown): smaller and more dormouse-like, with a proportionally neat terminal tuft; Webb's tuft-tailed rat is larger and heavier with a longer, shaggier tail tuft
-(most similar: Eliurus webbi).
+(most similar: Webb's tufted-tailed rat, Eliurus webbi).
 ```
 
 ## References

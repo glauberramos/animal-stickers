@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw the nose leaf as 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [antoine-reboul](https://www.inaturalist.org/photos/171659563), All rights reserved · [image](https://static.inaturalist.org/photos/171659563/large.jpeg)
+- [Thomas Cuypers](https://www.inaturalist.org/observations/153146877), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/264473691/large.jpeg)
+- [uriotsylvain](https://www.inaturalist.org/observations/241645996), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/430698490/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/206990594), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366080397/large.jpg)
 
 ## Review
 

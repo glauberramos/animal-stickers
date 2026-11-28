@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler yellow-gold and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Renier](https://www.inaturalist.org/photos/607512466), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/607512466/large.jpg)
+- [Johnny Wilson](https://www.inaturalist.org/photos/3082129), All rights reserved · [image](https://static.inaturalist.org/photos/3082129/large.JPG)
+- [Evan Trotzuk](https://www.inaturalist.org/photos/259357016), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259357016/large.jpg)
+- [Dewald du Plessis](https://www.inaturalist.org/observations/176314802), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/306504052/large.jpg)
 
 ## Review
 

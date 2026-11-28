@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a smooth narrow da
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stefanie De Win](https://www.inaturalist.org/photos/56640443), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56640443/large.jpg)
+- [Joachim Bertrands](https://www.inaturalist.org/photos/341692855), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341692855/large.jpeg)
+- [andraescholz](https://www.inaturalist.org/photos/259639770), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259639770/large.jpeg)
+- [Phillip Skipwith](https://www.inaturalist.org/observations/255615136), All rights reserved · [image](https://static.inaturalist.org/photos/458115462/large.jpeg)
 
 ## Review
 

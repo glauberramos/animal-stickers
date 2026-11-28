@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): make the head especial
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Thomas Cuypers](https://www.inaturalist.org/photos/189451185), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189451185/large.jpg)
+- [uriotsylvain](https://www.inaturalist.org/observations/241751848), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/430899382/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/213400300), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/377137273/large.jpeg)
+- [Maël Dewynter](https://www.inaturalist.org/observations/281087559), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/504902032/large.jpg)
 
 ## Review
 

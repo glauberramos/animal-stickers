@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): underparts are clean w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [aambos](https://www.inaturalist.org/photos/8627161), All rights reserved · [image](https://static.inaturalist.org/photos/8627161/large.jpg)
+- [rdelph](https://www.inaturalist.org/observations/127032534), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/215613564/large.jpg)
+- [Kaleb Anderson](https://www.inaturalist.org/observations/379518222), All rights reserved · [image](https://static.inaturalist.org/photos/694222448/large.jpg)
+- [jstalker](https://www.inaturalist.org/observations/84499242), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/138888841/large.jpg)
 
 ## Review
 

@@ -29,7 +29,7 @@ This animal: Bouvier’s Red Colobus, Piliocolobus bouvieri. Draw the adult.
 Pose: walking on all fours, side view: both hands and both feet flat on an invisible horizontal ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals visible; no branch or ground drawn.
 Key points: slender red colobus monkey with a small rounded head and long limbs; face naked black with a flat nose and dark lips; crown and nape dark blackish brown; cheeks and throat pale whitish to cream; back and outer limbs rich chestnut-red to orange-red; belly paler orange-buff; hands and feet dark; tail very long, longer than the body, thin and dark reddish brown, not prehensile; no cheek pouches, no thumb-like grasping hand.
 Difference from the most similar species (must be shown): has a paler cream throat and cheeks and a more uniformly chestnut-red body; Pennant's red colobus is darker, with a blacker body contrast and less pale facial framing
-(most similar: Piliocolobus pennantii).
+(most similar: Pennant's Red Colobus, Piliocolobus pennantii).
 ```
 
 ## References

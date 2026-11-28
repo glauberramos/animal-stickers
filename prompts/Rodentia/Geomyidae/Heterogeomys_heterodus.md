@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): bulkier and darker, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Serge Arias](https://www.inaturalist.org/photos/136496028), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/136496028/large.jpg)
+- [Diego Ramírez](https://www.inaturalist.org/photos/136416280), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/136416280/large.jpeg)
+- [Dinnia Ramirez](https://www.inaturalist.org/photos/255160100), All rights reserved · [image](https://static.inaturalist.org/photos/255160100/large.jpeg)
+- [Hans Holbrook](https://www.inaturalist.org/observations/338197669), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/614974994/large.jpg)
 
 ## Review
 

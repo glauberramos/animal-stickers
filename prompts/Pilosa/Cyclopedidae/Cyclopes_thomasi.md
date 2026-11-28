@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it as a plain pal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marcos Silveira](https://www.inaturalist.org/photos/29108687), All rights reserved · [image](https://static.inaturalist.org/photos/29108687/large.jpg)
+- [Marllus Rafael Almeida](https://www.inaturalist.org/photos/147110041), All rights reserved · [image](https://static.inaturalist.org/photos/147110041/large.jpg)
+- [Jimmy Little](https://www.inaturalist.org/observations/14379830), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/21381111/large.jpg)
+- [edyforest](https://www.inaturalist.org/observations/334145868), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/606742807/large.jpg)
 
 ## Review
 

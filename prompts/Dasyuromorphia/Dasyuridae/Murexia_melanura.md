@@ -29,7 +29,7 @@ This animal: Black-tailed Dasyure, Murexia melanura. Draw the adult.
 Pose: standing, side view: all four legs visible, near and far legs slightly apart; all four feet flat on an invisible horizontal ground line, soles at the same height; head held at its natural height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.
 Key points: small shrew-like dasyurid; pointed narrow snout with long whiskers; small rounded ears; dark eyes; soft reddish-brown to dark brown back; paler grey-buff throat and belly; legs short with pale feet; tail evenly furred, about the same length as the head-and-body, almost entirely black, not bushy; no spots or stripes.
 Difference from the most similar species (must be shown): tail is black and fairly plain, not brownish like the body; overall a darker, shorter-tailed dasyure with no contrasting pale tail base
-(most similar: Murexia longicaudata).
+(most similar: Aru Short-furred Dasyure, Murexia longicaudata).
 ```
 
 ## References

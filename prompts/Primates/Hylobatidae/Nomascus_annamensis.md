@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): male is very similar b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [billyschofield](https://www.inaturalist.org/photos/434252398), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/434252398/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/photos/435786427), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/435786427/large.jpg)
+- [Matthew Cook](https://www.inaturalist.org/observations/284250052), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/510827731/large.jpg)
+- [Thành Phan](https://www.inaturalist.org/observations/400626786), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/735217115/large.jpg)
 
 ## Review
 

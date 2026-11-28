@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, darker highlan
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [yuriaguire88](https://www.inaturalist.org/photos/823882), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/823882/large.JPG)
+- [Oscar Báez](https://www.inaturalist.org/photos/1550628), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1550628/large.JPG)
+- [jorgebrito](https://www.inaturalist.org/photos/65946077), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65946077/large.jpeg)
+- [Gabriel Camilo Jaramillo Giraldo](https://www.inaturalist.org/photos/58735454), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58735454/large.jpeg)
 
 ## Review
 
