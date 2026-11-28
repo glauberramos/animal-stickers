@@ -95,6 +95,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Acomys_selousi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Acomys_subspinosus": {
   "status": "approved",
   "reviewScore": 90,
@@ -1983,6 +1991,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Cabassous_chacoensis": {
+  "status": "approved",
+  "reviewScore": 85,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card; passed on round 2 (ears too tall and shell like Dasypus on round 1)"
+ },
  "Cabassous_squamicaudis": {
   "status": "approved",
   "reviewScore": 90,
@@ -2959,6 +2975,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Cephalophula_zebra": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Cephalophus_dorsalis": {
   "status": "approved",
   "reviewScore": 90,
@@ -3479,6 +3503,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Cheracebus_aquinoi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Cheracebus_lucifer": {
   "status": "approved",
   "reviewScore": 90,
@@ -3582,6 +3614,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Chiropotes_chiropotes": {
+  "status": "approved",
+  "reviewScore": 85,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card; passed on round 2 (beard and crown tufts missing on round 1)"
  },
  "Chiropotes_sagulatus": {
   "status": "approved",
@@ -4239,6 +4279,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Crocidura_fuscomurina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Crocidura_gueldenstaedtii": {
   "status": "approved",
   "reviewScore": 90,
@@ -4246,6 +4294,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Crocidura_lasiura": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Crocidura_leucodon": {
   "status": "approved",
@@ -4895,6 +4951,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Dasyurus_albopunctatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Dasyurus_geoffroii": {
   "status": "approved",
   "reviewScore": 90,
@@ -4975,6 +5039,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Dendrohyrax_interfluvialis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Dendrohyrax_validus": {
   "status": "approved",
   "reviewScore": 90,
@@ -5006,6 +5078,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Dendrolagus_notatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Dendrolagus_ursinus": {
   "status": "approved",
@@ -5414,6 +5494,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Dobsonia_minor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Dolichotis_patagonum": {
   "status": "approved",
@@ -5967,6 +6055,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Erythrocebus_poliophaeus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Eschrichtius_robustus": {
   "status": "approved",
   "reviewScore": 85,
@@ -6135,6 +6231,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Eumops_ferox": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Eumops_floridanus": {
   "status": "approved",
   "reviewScore": 90,
@@ -6150,6 +6254,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Eumops_patagonicus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Eumops_perotis": {
   "status": "approved",
@@ -6959,6 +7071,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Glauconycteris_superba": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Glironia_venusta": {
   "status": "approved",
   "reviewScore": 90,
@@ -7686,6 +7806,22 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Hipposideros_tephrus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
+ "Hipposideros_turpis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Hippotragus_equinus": {
   "status": "approved",
@@ -9903,6 +10039,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Macroscelides_flavicaudatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Macroscelides_proboscideus": {
   "status": "approved",
   "reviewScore": 90,
@@ -10382,6 +10526,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Mazama_zetta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Megaderma_spasma": {
   "status": "approved",
@@ -11343,6 +11495,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Miniopterus_pusillus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Miniopterus_schreibersii": {
   "status": "approved",
   "reviewScore": 90,
@@ -11967,6 +12127,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Myonycteris_torquata": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Myoprocta_acouchy": {
   "status": "approved",
   "reviewScore": 90,
@@ -12214,6 +12382,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Myotis_lavali": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Myotis_leibii": {
   "status": "approved",
@@ -15287,6 +15463,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Peropteryx_trinitatis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Petaurista_albiventer": {
   "status": "approved",
   "reviewScore": 90,
@@ -16175,6 +16359,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Pithecia_rylandsi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Plagiodontia_aedium": {
   "status": "approved",
   "reviewScore": 90,
@@ -16702,6 +16894,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Presbytis_siberu": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Presbytis_sumatrana": {
   "status": "approved",
@@ -17655,6 +17855,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Pudella_carlae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Pudella_mephistophiles": {
   "status": "approved",
   "reviewScore": 90,
@@ -18190,6 +18398,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Rhinolophus_keyensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Rhinolophus_lepidus": {
   "status": "approved",
@@ -19303,6 +19519,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Scotorepens_orion": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Semnopithecus_entellus": {
   "status": "approved",
   "reviewScore": 90,
@@ -19519,6 +19743,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Sminthopsis_youngsoni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Smutsia_gigantea": {
   "status": "approved",
   "reviewScore": 90,
@@ -19542,6 +19774,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Sooretamys_angouya": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Sorex_alpinus": {
   "status": "approved",
@@ -20855,6 +21095,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Tarsius_tarsier": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Tarsius_tumpara": {
   "status": "approved",
   "reviewScore": 90,
@@ -20982,6 +21230,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Thrichomys_fosteri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Thrichomys_laurentius": {
   "status": "approved",
