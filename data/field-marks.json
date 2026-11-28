@@ -29377,7 +29377,11 @@
   "marks": "tailless small ape; arms very long, hanging past the knees, with long curved fingers; legs short; body and limbs glossy black; narrow white eyebrow streak above each eye, not a full face mask; black face with pale brow only; small rounded head; white genital tuft visible below the belly",
   "similar": "Hoolock hoolock",
   "difference": "eastern hoolock male has narrower, more separated white brow streaks and a white genital tuft; western hoolock usually shows broader white brows that meet or nearly meet across the forehead",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "The groin is covered by the hind leg; no white or pale tuft or patch at the groin or between the legs; the only white marks are the brows (and the beard area if any).",
+   "The near hind leg is stepped forward so the thigh hides the whole groin; the fur between the legs is solid black like the rest of the body, with no pale patch anywhere below the waist."
+  ]
  },
  "Cerradomys vivoi": {
   "pose": "standing",
@@ -31217,7 +31221,10 @@
   "marks": "small tailless ape with very long arms, hands reaching below the knees; slim black body and black limbs; glossy black head with a high pointed crown crest; black naked face; short pale grey-buff cheek whiskers at the sides of the face; hands and feet black with no white cuffs; legs much shorter than arms",
   "similar": "Hylobates lar",
   "difference": "all-black crested gibbon with black hands and feet; white-handed gibbon has a pale face ring and obvious white hands and feet, and lacks the tall black crown crest",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Gibbons have no tail at all: draw no tail of any kind; the rump is rounded and tailless; very long arms."
+  ]
  },
  "Oligoryzomys moojeni": {
   "pose": "standing",
