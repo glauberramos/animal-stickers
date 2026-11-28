@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): lacks the white tail t
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Abdel Bizid](https://www.inaturalist.org/photos/727218038), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/727218038/large.jpg)
 
 ## Review
 

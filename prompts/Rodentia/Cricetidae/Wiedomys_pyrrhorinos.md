@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a reddish-orange n
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Frederico Acaz Sonntag](https://www.inaturalist.org/photos/104018389), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/104018389/large.jpeg)
+- [Carolina Esteves](https://www.inaturalist.org/photos/17747353), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/17747353/large.jpeg)
+- [dryas_iulia](https://www.inaturalist.org/observations/160538524), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/277418177/large.jpeg)
+- [jonatas sant anna](https://www.inaturalist.org/observations/134797922), All rights reserved · [image](https://static.inaturalist.org/photos/229826060/large.jpeg)
 
 ## Review
 

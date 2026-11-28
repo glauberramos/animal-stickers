@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Emilie's Opossum shoul
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Maël Dewynter](https://www.inaturalist.org/photos/504383079), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/504383079/large.jpeg)
+- [Eder Costa](https://www.inaturalist.org/photos/176251991), All rights reserved · [image](https://static.inaturalist.org/photos/176251991/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): feet are visibly hairi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dhaivat Hathi](https://www.inaturalist.org/photos/548312981), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/548312981/large.jpg)
 
 ## Review
 

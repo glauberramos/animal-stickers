@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller and shagg
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mathias_s](https://www.inaturalist.org/photos/181517856), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/181517856/large.jpg)
+- [Jessica Sarmiento](https://www.inaturalist.org/photos/348878775), All rights reserved · [image](https://static.inaturalist.org/photos/348878775/large.jpeg)
+- [davduf](https://www.inaturalist.org/photos/597781718), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/597781718/large.jpg)
+- [Mauricio Duran Leon](https://www.inaturalist.org/photos/526374325), All rights reserved · [image](https://static.inaturalist.org/photos/526374325/large.jpg)
 
 ## Review
 

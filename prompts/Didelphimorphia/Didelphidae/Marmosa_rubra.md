@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Red Mouse Opossum is m
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [rocio_vargas](https://www.inaturalist.org/photos/65355180), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65355180/large.jpeg)
+- [Biodiversidad_CAA](https://www.inaturalist.org/observations/386263818), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/707213649/large.jpg)
 
 ## Review
 

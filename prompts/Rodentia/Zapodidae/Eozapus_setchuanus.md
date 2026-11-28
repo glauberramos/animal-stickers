@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Sichuan Jumping Mouse 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [fugee](https://www.inaturalist.org/photos/624457076), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/624457076/large.jpg)
+- [mintren](https://www.inaturalist.org/photos/150686962), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/150686962/large.jpeg)
 
 ## Review
 

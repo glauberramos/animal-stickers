@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and greyer, la
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/30884037), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30884037/large.jpg)
 
 ## Review
 

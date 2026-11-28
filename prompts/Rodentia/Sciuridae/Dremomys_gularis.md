@@ -35,6 +35,8 @@ Difference from the most similar species (must be shown): red colour is concentr
 ## References
 
 - [Thomas Brown](https://commons.wikimedia.org/wiki/File:Bornean_Mountain_Ground_Squirrel_(Dremomys_everetti)_(7113326479).jpg), CC BY 2.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bornean_Mountain_Ground_Squirrel_%28Dremomys_everetti%29_%287113326479%29.jpg/960px-Bornean_Mountain_Ground_Squirrel_%28Dremomys_everetti%29_%287113326479%29.jpg)
+- [Diep Dai Tung](https://www.inaturalist.org/photos/642192374), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/642192374/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/observations/356011577), All rights reserved · [image](https://static.inaturalist.org/photos/649229324/large.jpg)
 
 ## Review
 

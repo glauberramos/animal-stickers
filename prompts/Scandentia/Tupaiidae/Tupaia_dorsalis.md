@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a single dark mid-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Joshua Bergmark | Ornis Birding Expeditions](https://www.inaturalist.org/photos/297624400), All rights reserved · [image](https://static.inaturalist.org/photos/297624400/large.jpg)
+- [Buffon, Georges Louis Leclerc; Imprimerie de Lacrampe; Lesson, R. P.](https://www.inaturalist.org/photos/31733307), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31733307/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/observations/163924211), All rights reserved · [image](https://static.inaturalist.org/photos/283579365/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and paler sand
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bruce  Thomson](https://www.inaturalist.org/photos/185117), All rights reserved · [image](https://static.inaturalist.org/photos/185117/large.jpg)
+- [Manuel Ruedi](https://www.inaturalist.org/photos/93811015), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/93811015/large.jpeg)
+- [antoine-reboul](https://www.inaturalist.org/observations/181736324), All rights reserved · [image](https://static.inaturalist.org/photos/316719985/large.jpg)
+- [itay berger](https://www.inaturalist.org/observations/200921368), All rights reserved · [image](https://static.inaturalist.org/photos/354578948/large.jpg)
 
 ## Review
 

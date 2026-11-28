@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a more projecting 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis F. Aguirre](https://www.inaturalist.org/photos/820421), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/820421/large.jpg)
+- [Frederico Acaz Sonntag](https://www.inaturalist.org/observations/61234914), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/97964490/large.jpeg)
+- [Lorena Sforza](https://www.inaturalist.org/observations/154300349), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/266599437/large.jpeg)
 
 ## Review
 

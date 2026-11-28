@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Hylobates abbotti is g
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chien Lee](https://www.inaturalist.org/photos/107627341), All rights reserved · [image](https://static.inaturalist.org/photos/107627341/large.jpg)
+- [jgrogers](https://www.inaturalist.org/photos/236950280), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/236950280/large.jpg)
 
 ## Review
 

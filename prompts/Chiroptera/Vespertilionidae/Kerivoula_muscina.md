@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): plain grey-brown with 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jon Hall](https://www.inaturalist.org/photos/296393431), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/296393431/large.jpg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190564831), All rights reserved · [image](https://static.inaturalist.org/photos/334099770/large.jpeg)
 
 ## Review
 

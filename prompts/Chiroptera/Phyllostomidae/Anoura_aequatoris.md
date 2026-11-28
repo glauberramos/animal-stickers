@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it uniformly dark
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Raphaël Sané](https://www.inaturalist.org/photos/314892877), All rights reserved · [image](https://static.inaturalist.org/photos/314892877/large.jpg)
+- [Rok Lobnik](https://www.inaturalist.org/observations/185231444), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/323469874/large.jpeg)
+- [Aidan Craner](https://www.inaturalist.org/observations/180221076), All rights reserved · [image](https://static.inaturalist.org/photos/313892470/large.jpeg)
+- [zbwildlife](https://www.inaturalist.org/observations/336574214), All rights reserved · [image](https://static.inaturalist.org/photos/611654426/large.jpg)
 
 ## Review
 

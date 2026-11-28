@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker smoky grey-brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Scott Baker](https://www.inaturalist.org/photos/298658738), All rights reserved · [image](https://static.inaturalist.org/photos/298658738/large.jpeg)
+- [Charley Hesse](https://www.inaturalist.org/photos/93568981), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/93568981/large.jpeg)
+- [robhutchinson](https://www.inaturalist.org/observations/395473720), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725148797/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/296116430), All rights reserved · [image](https://static.inaturalist.org/photos/533156062/large.jpg)
 
 ## Review
 

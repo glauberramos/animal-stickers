@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a pale collar and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Shawn Billerman](https://www.inaturalist.org/photos/9201103), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9201103/large.jpeg)
+- [justinbenjamin](https://www.inaturalist.org/observations/176146726), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/306203151/large.jpg)
+- [John D Reynolds](https://www.inaturalist.org/observations/104428159), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/174974924/large.jpg)
+- [Amanda](https://www.inaturalist.org/observations/197189111), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347237095/large.jpeg)
 
 ## Review
 

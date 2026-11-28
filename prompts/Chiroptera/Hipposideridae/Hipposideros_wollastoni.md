@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Wollaston's roundleaf 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [isawe](https://www.inaturalist.org/photos/274301469), All rights reserved · [image](https://static.inaturalist.org/photos/274301469/large.jpeg)
 
 ## Review
 

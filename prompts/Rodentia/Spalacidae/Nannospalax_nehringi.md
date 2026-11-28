@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): not reliably separable
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ulusbizimleyasar](https://www.inaturalist.org/photos/510598408), All rights reserved · [image](https://static.inaturalist.org/photos/510598408/large.jpg)
 
 ## Review
 

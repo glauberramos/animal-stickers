@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler and yellower, sm
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [delmer jonathan](https://www.inaturalist.org/photos/60815624), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60815624/large.jpeg)
+- [rogerflores](https://www.inaturalist.org/observations/65913039), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106166708/large.jpeg)
+- [yonatanedwin_ph9](https://www.inaturalist.org/observations/119917858), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/202766931/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is brown to black
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/12716050), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12716050/large.jpeg)
+- [woodowlwildlife](https://www.inaturalist.org/photos/221022977), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/221022977/large.jpeg)
+- [Simon Attwood](https://www.inaturalist.org/photos/286870979), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/286870979/large.png)
+- [giant_eland](https://www.inaturalist.org/photos/75114905), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/75114905/large.jpeg)
 
 ## Review
 

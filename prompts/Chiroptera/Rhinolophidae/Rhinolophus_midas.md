@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and warmer gol
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [adnanmadanikl4](https://www.inaturalist.org/photos/468197430), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/468197430/large.jpeg)
 
 ## Review
 

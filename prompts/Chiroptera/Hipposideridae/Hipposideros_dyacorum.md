@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and less orange
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/80882396), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/80882396/large.jpeg)
+- [Yingyod Lapwong](https://www.inaturalist.org/observations/382940389), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/700837995/large.jpg)
+- [Albert Kang](https://www.inaturalist.org/observations/51553976), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/81917870/large.jpg)
 
 ## Review
 

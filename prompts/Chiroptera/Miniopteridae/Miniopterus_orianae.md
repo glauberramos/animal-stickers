@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and longer-wing
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/271548), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/271548/large.jpg)
+- [Sam Gordon](https://www.inaturalist.org/observations/151275986), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/260988158/large.jpg)
+- [natureboyd](https://www.inaturalist.org/observations/312153902), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/563556308/large.jpg)
+- [Haley](https://www.inaturalist.org/observations/201332062), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355386986/large.jpeg)
 
 ## Review
 

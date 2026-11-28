@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): show Holt's as a paler
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Katie Bird](https://www.inaturalist.org/photos/362835000), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/362835000/large.jpeg)
+- [Kevin Bull](https://www.inaturalist.org/observations/357058953), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/651193834/large.jpg)
 
 ## Review
 

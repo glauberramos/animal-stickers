@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger, darker and sto
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Brendan Casey](https://www.inaturalist.org/photos/729939055), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/729939055/large.jpg)
+- [miss varanus](https://www.inaturalist.org/photos/578331292), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/578331292/large.jpg)
+- [Isaac Clarey](https://www.inaturalist.org/photos/232527112), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/232527112/large.jpg)
 
 ## Review
 

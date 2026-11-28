@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and more delica
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/50854603), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50854603/large.jpeg)
+- [Grupo Monitoreo Biodiversidad SDA, Bogotá D.C., Colombia](https://www.inaturalist.org/photos/245354426), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/245354426/large.jpeg)
+- [Paul Molina Abril](https://www.inaturalist.org/observations/238425582), All rights reserved · [image](https://static.inaturalist.org/photos/424475640/large.jpeg)
 
 ## Review
 

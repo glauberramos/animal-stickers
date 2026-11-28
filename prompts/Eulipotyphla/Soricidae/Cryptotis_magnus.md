@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger, stockier, and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kenia Velasco G.](https://www.inaturalist.org/photos/534256384), All rights reserved · [image](https://static.inaturalist.org/photos/534256384/large.jpg)
+- [sabrewing](https://www.inaturalist.org/photos/202998907), All rights reserved · [image](https://static.inaturalist.org/photos/202998907/large.jpg)
+- [Phil Myers](https://www.inaturalist.org/photos/1641167), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1641167/large.jpg)
 
 ## Review
 

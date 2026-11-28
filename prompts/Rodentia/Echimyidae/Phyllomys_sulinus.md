@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): show a warmer brown an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sandro Von Matter](https://www.inaturalist.org/photos/19789029), All rights reserved · [image](https://static.inaturalist.org/photos/19789029/large.jpg)
 
 ## Review
 

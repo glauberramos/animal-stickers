@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker, richer brown a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vejota Marcelino](https://www.inaturalist.org/photos/285371053), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/285371053/large.jpg)
 
 ## Review
 

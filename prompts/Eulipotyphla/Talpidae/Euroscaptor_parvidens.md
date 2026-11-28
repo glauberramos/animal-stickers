@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Martin Walsh](https://www.inaturalist.org/photos/65024594), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65024594/large.jpg)
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/215926122), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/215926122/large.jpeg)
 
 ## Review
 

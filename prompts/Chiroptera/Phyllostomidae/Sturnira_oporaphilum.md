@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it darker, more u
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/329096878), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/329096878/large.jpeg)
+- [Raphaël Sané](https://www.inaturalist.org/photos/314599843), All rights reserved · [image](https://static.inaturalist.org/photos/314599843/large.jpg)
+- [James G. Graham](https://www.inaturalist.org/observations/245558034), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/438214026/large.jpeg)
+- [soledebustos](https://www.inaturalist.org/observations/163890071), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/283515219/large.jpg)
 
 ## Review
 

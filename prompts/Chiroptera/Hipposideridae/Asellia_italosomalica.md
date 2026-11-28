@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it as a very pale
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Sindaco](https://www.inaturalist.org/photos/1545978), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1545978/large.jpg)
+- [johnbutton](https://www.inaturalist.org/observations/344143296), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/627013866/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and browner, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Elson Meneses Pelayo](https://www.inaturalist.org/photos/262213587), All rights reserved · [image](https://static.inaturalist.org/photos/262213587/large.jpg)
+- [Maria Viscarra Siñani](https://www.inaturalist.org/observations/212297570), All rights reserved · [image](https://static.inaturalist.org/photos/375176796/large.jpg)
+- [chrisz52](https://www.inaturalist.org/observations/394020818), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/722292924/large.jpg)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/190228395), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/333412642/large.jpeg)
 
 ## Review
 

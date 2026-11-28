@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): McIlhenny's Four-eyed 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marllus Rafael Almeida](https://www.inaturalist.org/photos/241579564), All rights reserved · [image](https://static.inaturalist.org/photos/241579564/large.jpg)
 
 ## Review
 

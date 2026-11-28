@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): coarser, darker, spiny
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nuwan Chathuranga](https://www.inaturalist.org/photos/668736223), All rights reserved · [image](https://static.inaturalist.org/photos/668736223/large.jpg)
 
 ## Review
 

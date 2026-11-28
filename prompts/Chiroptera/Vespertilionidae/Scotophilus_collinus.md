@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger and darker abov
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Feriyanto](https://www.inaturalist.org/photos/213583203), All rights reserved · [image](https://static.inaturalist.org/photos/213583203/large.jpeg)
+- [Dewa Nugrahasuci](https://www.inaturalist.org/observations/123817147), All rights reserved · [image](https://static.inaturalist.org/photos/209793080/large.jpeg)
+- [Muh Imam Ramdani](https://www.inaturalist.org/observations/108863101), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/183373570/large.jpeg)
 
 ## Review
 

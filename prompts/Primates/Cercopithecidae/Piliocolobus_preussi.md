@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): brighter and more shar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Christian Artuso](https://www.inaturalist.org/photos/57315115), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/57315115/large.jpg)
 
 ## Review
 

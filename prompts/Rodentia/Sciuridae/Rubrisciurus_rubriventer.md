@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a red-chestnut bel
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jan Möhring](https://www.inaturalist.org/photos/338118406), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/338118406/large.png)
+- [blaserk](https://www.inaturalist.org/photos/34284227), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/34284227/large.jpg)
+- [Charley Hesse](https://www.inaturalist.org/observations/314732116), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/568481412/large.jpg)
+- [khalebyordan](https://www.inaturalist.org/observations/270966208), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/487367024/large.jpg)
 
 ## Review
 

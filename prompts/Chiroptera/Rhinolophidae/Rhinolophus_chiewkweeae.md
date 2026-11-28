@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): warmer orange-brown an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/473258729), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/473258729/large.jpeg)
+- [Rohit Chakravarty](https://www.inaturalist.org/observations/265017875), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/475955286/large.jpg)
 
 ## Review
 

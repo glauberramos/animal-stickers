@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plainer brown body and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/274060), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/274060/large.jpg)
+- [Ana Rainho](https://www.inaturalist.org/photos/431210), All rights reserved · [image](https://static.inaturalist.org/photos/431210/large.jpg)
+- [Thibaut POULIQUEN](https://www.inaturalist.org/observations/247762048), All rights reserved · [image](https://static.inaturalist.org/photos/442574844/large.jpeg)
+- [Natalie Weber](https://www.inaturalist.org/observations/5430287), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6679456/large.jpg)
 
 ## Review
 

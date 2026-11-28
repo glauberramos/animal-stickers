@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and more golde
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Averee Luhrs](https://www.inaturalist.org/photos/8853752), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8853752/large.jpeg)
 
 ## Review
 

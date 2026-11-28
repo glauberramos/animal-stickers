@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has a longer, visibly 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/57382452), All rights reserved · [image](https://static.inaturalist.org/photos/57382452/large.jpeg)
+- [Scott Baker](https://www.inaturalist.org/observations/174400581), All rights reserved · [image](https://static.inaturalist.org/photos/302978867/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and smoky grey
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [antonc](https://www.inaturalist.org/photos/475592087), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/475592087/large.jpg)
+- [mehdi-sadak](https://www.inaturalist.org/photos/469403630), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/469403630/large.jpeg)
 
 ## Review
 

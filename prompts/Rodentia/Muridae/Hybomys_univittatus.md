@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has one dark midline s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nik Borrow](https://www.inaturalist.org/photos/47949276), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/47949276/large.jpg)
+- [Stefaneakame](https://www.inaturalist.org/observations/293754920), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/528688659/large.jpg)
+- [markusgmeiner](https://www.inaturalist.org/observations/302925244), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/545955211/large.jpg)
 
 ## Review
 

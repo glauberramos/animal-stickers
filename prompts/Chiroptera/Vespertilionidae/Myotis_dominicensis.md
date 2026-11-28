@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Dominican myotis is sh
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [melissadonnelly](https://www.inaturalist.org/photos/7937847), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7937847/large.jpg)
+- [Julien Barataud](https://www.inaturalist.org/observations/333966893), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/606379406/large.jpg)
 
 ## Review
 

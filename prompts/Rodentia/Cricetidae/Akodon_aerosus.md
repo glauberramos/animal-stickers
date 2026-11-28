@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): shorter tail, smaller 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/50838464), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50838464/large.jpeg)
+- [Leonardo Alava](https://www.inaturalist.org/observations/95803011), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/159087418/large.jpg)
 
 ## Review
 

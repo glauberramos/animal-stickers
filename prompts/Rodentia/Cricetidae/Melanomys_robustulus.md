@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): draw it heavier and mo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [nagygg](https://www.inaturalist.org/photos/263512999), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/263512999/large.jpeg)
+- [j4n_w](https://www.inaturalist.org/observations/155220715), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/268275012/large.jpg)
+- [Alex Bentley](https://www.inaturalist.org/observations/319281584), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/577134107/large.jpg)
 
 ## Review
 

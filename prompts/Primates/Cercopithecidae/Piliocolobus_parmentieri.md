@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker charcoal head a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [henrisilegowa](https://www.inaturalist.org/photos/171460984), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/171460984/large.jpeg)
+- [Paul Falay](https://www.inaturalist.org/photos/178886965), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178886965/large.jpeg)
 
 ## Review
 

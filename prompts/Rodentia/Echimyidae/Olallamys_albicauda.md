@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a woolly chestnut 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sergio Cruz](https://www.inaturalist.org/photos/267884515), All rights reserved · [image](https://static.inaturalist.org/photos/267884515/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/photos/334096584), All rights reserved · [image](https://static.inaturalist.org/photos/334096584/large.jpeg)
+- [rjm284](https://www.inaturalist.org/photos/584295026), All rights reserved · [image](https://static.inaturalist.org/photos/584295026/large.jpg)
+- [Bioexploradores Farallones](https://www.inaturalist.org/observations/136236078), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/232483007/large.jpg)
 
 ## Review
 

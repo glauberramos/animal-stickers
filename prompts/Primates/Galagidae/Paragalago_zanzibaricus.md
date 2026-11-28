@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer coastal brown w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Johan Karlsson](https://www.inaturalist.org/photos/288410), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/288410/large.jpg)
+- [Martin Grimm](https://www.inaturalist.org/photos/5219899), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5219899/large.jpg)
+- [Martin Nielsen](https://www.inaturalist.org/observations/35018841), All rights reserved · [image](https://static.inaturalist.org/photos/55190351/large.jpg)
+- [bretthartl](https://www.inaturalist.org/observations/199552388), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/351932841/large.jpg)
 
 ## Review
 

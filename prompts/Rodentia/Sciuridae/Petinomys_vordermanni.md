@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): lacks the obvious redd
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chien Lee](https://www.inaturalist.org/photos/286323997), All rights reserved · [image](https://static.inaturalist.org/photos/286323997/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw it paler and sand
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Valentín Gonzalez Feltrup](https://www.inaturalist.org/photos/56855608), All rights reserved · [image](https://static.inaturalist.org/photos/56855608/large.jpg)
 
 ## Review
 

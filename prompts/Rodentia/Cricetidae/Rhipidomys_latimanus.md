@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): broader oversized hind
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ronald Bravo](https://www.inaturalist.org/photos/30890340), All rights reserved · [image](https://static.inaturalist.org/photos/30890340/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190562817), All rights reserved · [image](https://static.inaturalist.org/photos/334096725/large.jpeg)
+- [Eddy Arias](https://www.inaturalist.org/observations/317160665), All rights reserved · [image](https://static.inaturalist.org/photos/573081283/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger-looking and sha
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Entol Afnan](https://www.inaturalist.org/photos/61250826), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/61250826/large.jpeg)
+- [Bagus C. Hermawan](https://www.inaturalist.org/observations/39615791), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/62868103/large.jpeg)
 
 ## Review
 

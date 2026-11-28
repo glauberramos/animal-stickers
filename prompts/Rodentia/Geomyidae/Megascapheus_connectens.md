@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): draw it as a stout poc
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Caleb Melton](https://www.inaturalist.org/photos/513468457), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/513468457/large.jpg)
+- [osodad](https://www.inaturalist.org/observations/114246507), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/192943605/large.jpg)
+- [Jennifer Campbell-Smith](https://www.inaturalist.org/observations/410223364), All rights reserved · [image](https://static.inaturalist.org/photos/754421693/large.jpg)
 
 ## Review
 

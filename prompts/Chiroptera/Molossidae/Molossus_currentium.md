@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and heavier, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jose G. Martinez-Fonseca](https://www.inaturalist.org/photos/1338094), All rights reserved · [image](https://static.inaturalist.org/photos/1338094/large.jpg)
+- [dina](https://www.inaturalist.org/photos/3100392), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3100392/large.JPG)
+- [Jerry O](https://www.inaturalist.org/observations/6794491), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8641397/large.jpg)
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/observations/235615958), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/419051518/large.jpg)
 
 ## Review
 

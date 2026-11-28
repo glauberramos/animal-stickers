@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): greyer coastal mouse-o
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [shirleygc](https://www.inaturalist.org/photos/271995480), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/271995480/large.jpeg)
+- [Cristian Barros-Diaz](https://www.inaturalist.org/photos/48970491), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/48970491/large.jpg)
+- [aaac](https://www.inaturalist.org/observations/42279181), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/67122458/large.jpeg)
+- [jordy2012](https://www.inaturalist.org/observations/49469425), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/78528963/large.jpeg)
 
 ## Review
 

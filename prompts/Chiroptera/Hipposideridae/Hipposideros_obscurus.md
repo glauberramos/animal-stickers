@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): roundleaf nose leaf is
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/photos/243819519), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/243819519/large.jpeg)
+- [KJ](https://www.inaturalist.org/observations/203325390), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359223752/large.jpeg)
+- [RF](https://www.inaturalist.org/observations/334933060), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/608353509/large.jpg)
+- [Andrei Von Tirona](https://www.inaturalist.org/observations/332134993), All rights reserved · [image](https://static.inaturalist.org/photos/602688512/large.jpg)
 
 ## Review
 

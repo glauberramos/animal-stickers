@@ -35,6 +35,9 @@ Difference from the most similar species (must be shown): broader, shorter wings
 ## References
 
 - [Mark Bulahao](https://www.inaturalist.org/observations/287079301), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/516159394/large.jpg)
+- [Naturevolution](https://www.inaturalist.org/photos/661390983), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/661390983/large.jpg)
+- [Valentin Delbergue](https://www.inaturalist.org/photos/634499912), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/634499912/large.jpg)
+- [MILTON MEDINA](https://www.inaturalist.org/photos/60069590), All rights reserved · [image](https://static.inaturalist.org/photos/60069590/large.jpeg)
 
 ## Review
 

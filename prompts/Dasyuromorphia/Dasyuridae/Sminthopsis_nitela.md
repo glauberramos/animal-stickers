@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): show a paler western a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bec](https://www.inaturalist.org/photos/555890298), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/555890298/large.jpg)
+- [sam__banks](https://www.inaturalist.org/photos/326533079), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/326533079/large.jpg)
 
 ## Review
 

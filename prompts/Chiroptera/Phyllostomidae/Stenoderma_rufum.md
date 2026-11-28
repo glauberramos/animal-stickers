@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): uniformly reddish and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lynnette Andújar](https://www.inaturalist.org/photos/674270), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/674270/large.jpg)
+- [Jose Sepulveda](https://www.inaturalist.org/observations/287323566), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/516616431/large.jpg)
+- [Mark Hayes](https://www.inaturalist.org/observations/41136714), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65230491/large.jpg)
+- [Finca Gaia](https://www.inaturalist.org/observations/395663612), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725505306/large.jpg)
 
 ## Review
 

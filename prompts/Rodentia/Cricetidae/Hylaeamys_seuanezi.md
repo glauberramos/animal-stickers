@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): heavier forest rice ra
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ricardo Bovendorp](https://www.inaturalist.org/photos/116185638), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/116185638/large.jpg)
+- [marceu](https://www.inaturalist.org/photos/729855158), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/729855158/large.jpg)
+- [Vitor M.](https://www.inaturalist.org/photos/751783523), All rights reserved · [image](https://static.inaturalist.org/photos/751783523/large.jpg)
+- [fabricio_reis_costa](https://www.inaturalist.org/observations/187439057), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/327793499/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): smaller and more slend
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Julián Leiva](https://www.inaturalist.org/photos/649761020), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/649761020/large.jpg)
+- [Steve Shunk](https://www.inaturalist.org/photos/342828715), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/342828715/large.jpeg)
+- [Sasha Robinson](https://www.inaturalist.org/photos/6006981), All rights reserved · [image](https://static.inaturalist.org/photos/6006981/large.jpeg)
 
 ## Review
 

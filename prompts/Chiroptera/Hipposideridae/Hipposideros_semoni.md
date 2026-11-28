@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a low rounded nose
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Scott Baker](https://www.inaturalist.org/photos/111101939), All rights reserved · [image](https://static.inaturalist.org/photos/111101939/large.jpg)
+- [Jasmine Vink](https://www.inaturalist.org/observations/342685515), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/624098397/large.jpg)
+- [Michael Tervo](https://www.inaturalist.org/observations/379316797), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/693835450/large.jpg)
+- [Dan Ashdown](https://www.inaturalist.org/observations/136023550), All rights reserved · [image](https://static.inaturalist.org/photos/232093151/large.jpg)
 
 ## Review
 

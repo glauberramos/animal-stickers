@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and richer rufo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/413305671), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/413305671/large.jpeg)
+- [Olivier Testa](https://www.inaturalist.org/photos/51329430), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/51329430/large.jpg)
+- [Elias Bader](https://www.inaturalist.org/photos/153566), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/153566/large.jpg)
+- [Cleasman Anthoni](https://www.inaturalist.org/observations/251213803), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/449450633/large.jpg)
 
 ## Review
 

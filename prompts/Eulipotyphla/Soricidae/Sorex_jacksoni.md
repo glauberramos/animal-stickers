@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and darker-look
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Cory Gregory](https://www.inaturalist.org/photos/22840329), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/22840329/large.jpg)
 
 ## Review
 

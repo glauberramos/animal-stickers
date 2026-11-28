@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw Highveld Golden M
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [gerhardfff](https://www.inaturalist.org/photos/73055499), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/73055499/large.jpg)
+- [Kyle Campbell](https://www.inaturalist.org/observations/393224511), CC BY-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/720726501/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plain brown with an un
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [afahawkins](https://www.inaturalist.org/photos/202907486), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/202907486/large.jpg)
+- [Senne Van den Bergh](https://www.inaturalist.org/photos/336288850), All rights reserved · [image](https://static.inaturalist.org/photos/336288850/large.jpg)
+- [jacksnipe70](https://www.inaturalist.org/photos/612264756), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/612264756/large.jpg)
+- [frasergear](https://www.inaturalist.org/photos/590725801), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/590725801/large.jpg)
 
 ## Review
 

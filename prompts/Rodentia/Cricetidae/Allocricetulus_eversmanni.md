@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): warmer sandy and more 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Milosz Cousens](https://www.inaturalist.org/photos/399322824), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/399322824/large.jpg)
 
 ## Review
 

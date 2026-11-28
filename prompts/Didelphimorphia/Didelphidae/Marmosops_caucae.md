@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): slimmer, with a longer
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/observations/41564699), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65945064/large.jpeg)
+- [María Girleza Ramírez González, Parques Nacionales Naturales de Colombia-SFF Otún Quimbaya](https://www.inaturalist.org/observations/19579937), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30141154/large.jpeg)
+- [Marco Cardenas](https://www.inaturalist.org/observations/260165532), All rights reserved · [image](https://static.inaturalist.org/photos/467164232/large.jpeg)
+- [Carol Kwok](https://www.inaturalist.org/observations/38119992), All rights reserved · [image](https://static.inaturalist.org/photos/60537400/large.jpg)
 
 ## Review
 

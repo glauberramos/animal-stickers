@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and more shrew
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/50840395), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50840395/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): feet are the key: C. s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [astudilloj](https://www.inaturalist.org/photos/228016622), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/228016622/large.jpg)
+- [Karina Viles](https://www.inaturalist.org/photos/630262582), All rights reserved · [image](https://static.inaturalist.org/photos/630262582/large.jpg)
+- [Jorge L. Peña](https://www.inaturalist.org/photos/223436732), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223436732/large.jpg)
 
 ## Review
 

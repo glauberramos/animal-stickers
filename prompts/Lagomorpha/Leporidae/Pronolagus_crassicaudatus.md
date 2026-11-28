@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): redder on the rump, fl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [KristenM](https://www.inaturalist.org/photos/232727066), All rights reserved · [image](https://static.inaturalist.org/photos/232727066/large.jpg)
+- [Isidore Geoffroy Saint-Hilaire (d. 1861)](https://www.inaturalist.org/photos/12805544), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12805544/large.jpg)
+- [Daniel Correia](https://www.inaturalist.org/observations/395451679), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725100464/large.jpg)
+- [Gawie Malan](https://www.inaturalist.org/observations/143782360), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/246648777/large.jpg)
 
 ## Review
 

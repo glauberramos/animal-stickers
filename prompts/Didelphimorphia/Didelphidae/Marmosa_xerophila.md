@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler and sandier over
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis Francisco Madriñán](https://www.inaturalist.org/photos/60126365), All rights reserved · [image](https://static.inaturalist.org/photos/60126365/large.jpg)
+- [Francisco Inciarte](https://www.inaturalist.org/observations/325858518), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/590064621/large.jpg)
+- [Omar Daniel Leon-Alvarado](https://www.inaturalist.org/observations/282130384), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/506852238/large.jpg)
+- [Libi Rivero](https://www.inaturalist.org/observations/333436559), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/605351360/large.jpg)
 
 ## Review
 

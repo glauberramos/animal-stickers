@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): greyer and less rufous
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alex Bentley](https://www.inaturalist.org/photos/292391532), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292391532/large.jpg)
+- [Milan Pestalozzi](https://www.inaturalist.org/observations/200713871), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/354171645/large.jpg)
 
 ## Review
 

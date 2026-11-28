@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): wing membranes are pal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/264700), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/264700/large.jpg)
+- [Jakob Fahr](https://www.inaturalist.org/photos/665366), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/665366/large.jpg)
+- [A.K.Samake](https://www.inaturalist.org/photos/104590161), All rights reserved · [image](https://static.inaturalist.org/photos/104590161/large.jpeg)
+- [Helen Taylor-Boyd](https://www.inaturalist.org/observations/8088791), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10726210/large.jpg)
 
 ## Review
 

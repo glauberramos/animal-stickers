@@ -35,6 +35,7 @@ Difference from the most similar species (must be shown): larger and heavier-loo
 ## References
 
 - [Mario Barroso](https://www.inaturalist.org/photos/56024410), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56024410/large.jpg)
+- [Luiz Peixoto](https://www.inaturalist.org/photos/585976367), All rights reserved · [image](https://static.inaturalist.org/photos/585976367/large.jpg)
 
 ## Review
 

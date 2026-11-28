@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer sandy-buff and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Juan Andrés Siguero](https://www.inaturalist.org/photos/599545296), All rights reserved · [image](https://static.inaturalist.org/photos/599545296/large.jpg)
+- [Pat P](https://www.inaturalist.org/photos/449922055), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/449922055/large.jpeg)
+- [Andy Lazere](https://www.inaturalist.org/photos/9341688), All rights reserved · [image](https://static.inaturalist.org/photos/9341688/large.jpg)
 
 ## Review
 

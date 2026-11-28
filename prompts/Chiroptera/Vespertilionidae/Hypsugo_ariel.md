@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): uniform pale desert ba
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jonathan Ben Simon](https://www.inaturalist.org/photos/304264608), All rights reserved · [image](https://static.inaturalist.org/photos/304264608/large.jpg)
+- [Thomas ARMAND](https://www.inaturalist.org/photos/323054210), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/323054210/large.jpeg)
+- [משה נאמן](https://www.inaturalist.org/observations/313681290), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/566479707/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and colder gre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Margarita Ruiz De Gamboa Astroza](https://www.inaturalist.org/photos/212139528), All rights reserved · [image](https://static.inaturalist.org/photos/212139528/large.jpeg)
+- [Boris I](https://www.inaturalist.org/photos/41000452), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/41000452/large.jpg)
 
 ## Review
 

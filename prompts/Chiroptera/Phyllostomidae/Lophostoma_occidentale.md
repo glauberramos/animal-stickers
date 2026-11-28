@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and more unifo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Leonardo Alava](https://www.inaturalist.org/photos/2961864), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2961864/large.JPG)
+- [Lissette_sevilla](https://www.inaturalist.org/observations/189029721), All rights reserved · [image](https://static.inaturalist.org/photos/331020111/large.jpeg)
 
 ## Review
 

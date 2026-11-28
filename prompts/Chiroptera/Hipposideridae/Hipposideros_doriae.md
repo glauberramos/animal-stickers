@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker brown and less 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pipat Soisook](https://www.inaturalist.org/photos/256914907), All rights reserved · [image](https://static.inaturalist.org/photos/256914907/large.jpg)
+- [Raphael von Büren](https://www.inaturalist.org/observations/33886450), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/53271766/large.jpg)
 
 ## Review
 

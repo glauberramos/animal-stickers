@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and darker grey
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/280131), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/280131/large.jpg)
+- [Thibaut POULIQUEN](https://www.inaturalist.org/observations/260828735), All rights reserved · [image](https://static.inaturalist.org/photos/468472689/large.jpeg)
 
 ## Review
 

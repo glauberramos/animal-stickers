@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): smaller and duller, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isaac Rush](https://www.inaturalist.org/photos/43752487), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/43752487/large.jpeg)
+- [Nigel Marsh](https://www.inaturalist.org/observations/179913405), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/313302807/large.jpeg)
+- [peter maaskant](https://www.inaturalist.org/observations/223032579), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/394760930/large.jpeg)
 
 ## Review
 

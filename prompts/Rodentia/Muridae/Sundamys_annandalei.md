@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): bulkier and shaggier, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Gideon Lam](https://www.inaturalist.org/photos/90066602), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/90066602/large.jpeg)
+- [rogermcneill](https://www.inaturalist.org/observations/57995590), All rights reserved · [image](https://static.inaturalist.org/photos/92555097/large.jpeg)
+- [birdbrain82](https://www.inaturalist.org/observations/391648607), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/717664299/large.jpg)
 
 ## Review
 

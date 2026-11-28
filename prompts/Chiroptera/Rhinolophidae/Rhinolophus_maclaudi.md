@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker, with proportio
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/230904), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/230904/large.jpg)
+- [Xavier Rufray](https://www.inaturalist.org/photos/471798331), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/471798331/large.jpg)
+- [Thibaut POULIQUEN](https://www.inaturalist.org/photos/468475157), All rights reserved · [image](https://static.inaturalist.org/photos/468475157/large.jpeg)
 
 ## Review
 

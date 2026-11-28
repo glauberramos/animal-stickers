@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): male has narrower whit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [MakoPisces (Adrian Ng)](https://www.inaturalist.org/photos/476448638), All rights reserved · [image](https://static.inaturalist.org/photos/476448638/large.jpg)
+- [huangmingpan](https://www.inaturalist.org/photos/265907245), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/265907245/large.jpg)
+- [User:Anna Frodesiak](https://www.inaturalist.org/photos/59458237), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59458237/large.jpg)
+- [arikkershenbaum](https://www.inaturalist.org/observations/121050128), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/204803738/large.jpeg)
 
 ## Review
 

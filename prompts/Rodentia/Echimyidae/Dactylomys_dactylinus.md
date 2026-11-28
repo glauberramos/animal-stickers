@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is thin and rat-l
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Diego Matheus de Mello Mendes](https://www.inaturalist.org/photos/723400005), All rights reserved · [image](https://static.inaturalist.org/photos/723400005/large.jpg)
+- [Luiz Fernando Matos](https://www.inaturalist.org/photos/176037616), All rights reserved · [image](https://static.inaturalist.org/photos/176037616/large.jpg)
+- [Daniel Branch](https://www.inaturalist.org/photos/549238079), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/549238079/large.jpg)
+- [Iván Lau](https://www.inaturalist.org/photos/612265022), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/612265022/large.jpg)
 
 ## Review
 

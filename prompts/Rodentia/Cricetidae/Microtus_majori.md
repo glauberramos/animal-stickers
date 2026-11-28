@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and warmer ches
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alexander Shienok](https://www.inaturalist.org/photos/680777922), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/680777922/large.jpg)
+- [Nikolay Knorre](https://www.inaturalist.org/observations/400301324), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/734540197/large.jpg)
 
 ## Review
 

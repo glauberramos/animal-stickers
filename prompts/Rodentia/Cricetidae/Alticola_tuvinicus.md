@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): show as a colder, shor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Tatyana Archimaeva](https://www.inaturalist.org/photos/474048980), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/474048980/large.jpeg)
 
 ## Review
 

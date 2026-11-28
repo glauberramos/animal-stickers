@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): plain head and back wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [paulo assunção](https://www.inaturalist.org/photos/34149203), All rights reserved · [image](https://static.inaturalist.org/photos/34149203/large.jpeg)
 
 ## Review
 

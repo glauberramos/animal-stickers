@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a distinct pale br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Martin Mandák](https://www.inaturalist.org/photos/55014500), All rights reserved · [image](https://static.inaturalist.org/photos/55014500/large.jpeg)
+- [James Bailey](https://www.inaturalist.org/observations/350419511), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/639362227/large.jpg)
+- [Nicolas Huet (MC Fishman)](https://www.inaturalist.org/observations/328032572), All rights reserved · [image](https://static.inaturalist.org/photos/594334353/large.jpg)
+- [Tavis Goldwire](https://www.inaturalist.org/observations/414775343), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/763614957/large.jpg)
 
 ## Review
 

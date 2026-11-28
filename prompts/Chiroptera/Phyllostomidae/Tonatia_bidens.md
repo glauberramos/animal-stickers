@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and plainer bro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/102380243), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/102380243/large.jpg)
+- [Natan de Freitas](https://www.inaturalist.org/observations/172523710), All rights reserved · [image](https://static.inaturalist.org/photos/299506028/large.jpg)
+- [Kathrin](https://www.inaturalist.org/observations/22962667), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/35593709/large.jpeg)
+- [Leo Oliveira](https://www.inaturalist.org/observations/110846597), All rights reserved · [image](https://static.inaturalist.org/photos/187056366/large.jpeg)
 
 ## Review
 

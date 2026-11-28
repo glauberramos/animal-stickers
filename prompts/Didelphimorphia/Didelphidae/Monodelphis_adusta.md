@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more uniformly dark se
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis Alejandro Quintero Bernal](https://www.inaturalist.org/photos/46725444), All rights reserved · [image](https://static.inaturalist.org/photos/46725444/large.jpg)
+- [bryan1091](https://www.inaturalist.org/photos/14512800), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/14512800/large.jpg)
+- [Cristian Gonzalez](https://www.inaturalist.org/observations/80900388), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/132636866/large.jpeg)
+- [Daniel Montejo Casas](https://www.inaturalist.org/observations/29962643), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/46790586/large.jpg)
 
 ## Review
 

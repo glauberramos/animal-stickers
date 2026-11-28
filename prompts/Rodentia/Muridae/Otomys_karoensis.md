@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler sandy Karoo-grey
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chris Whitehouse](https://www.inaturalist.org/photos/16080632), All rights reserved · [image](https://static.inaturalist.org/photos/16080632/large.jpg)
+- [Nick Helme](https://www.inaturalist.org/photos/15629062), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/15629062/large.jpg)
+- [Eileen](https://www.inaturalist.org/observations/85755661), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/141151094/large.jpg)
+- [Liz Hutton](https://www.inaturalist.org/observations/71118915), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/115737947/large.jpeg)
 
 ## Review
 

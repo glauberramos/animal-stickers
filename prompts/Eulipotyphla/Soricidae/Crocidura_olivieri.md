@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw a larger, bulkier
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Elena Reljic](https://www.inaturalist.org/photos/302778848), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/302778848/large.jpeg)
+- [Jon](https://www.inaturalist.org/photos/12972276), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12972276/large.jpg)
 
 ## Review
 

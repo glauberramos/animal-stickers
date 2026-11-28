@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): greyer and smoother-co
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jandre Potgieter](https://www.inaturalist.org/photos/246512702), All rights reserved · [image](https://static.inaturalist.org/photos/246512702/large.jpg)
+- [Rohan_the_antman](https://www.inaturalist.org/photos/601410311), All rights reserved · [image](https://static.inaturalist.org/photos/601410311/large.jpg)
+- [Leigh Jacobs](https://www.inaturalist.org/photos/368073302), All rights reserved · [image](https://static.inaturalist.org/photos/368073302/large.jpg)
+- [chris29za](https://www.inaturalist.org/photos/62282127), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/62282127/large.jpeg)
 
 ## Review
 

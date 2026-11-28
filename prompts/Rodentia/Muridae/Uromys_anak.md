@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is wholly black a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dominic Chaplin](https://www.inaturalist.org/photos/109910788), All rights reserved · [image](https://static.inaturalist.org/photos/109910788/large.jpeg)
+- [bretthartl](https://www.inaturalist.org/photos/537465832), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/537465832/large.jpg)
+- [dougnaturalist](https://www.inaturalist.org/photos/604230526), All rights reserved · [image](https://static.inaturalist.org/photos/604230526/large.jpg)
+- [Jackson Frost](https://www.inaturalist.org/observations/317774929), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/574245816/large.jpg)
 
 ## Review
 

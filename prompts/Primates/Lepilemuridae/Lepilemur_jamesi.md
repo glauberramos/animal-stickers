@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker, greyer brown o
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [nirianjarandria](https://www.inaturalist.org/photos/28105066), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28105066/large.jpeg)
+- [HAJANANTENAINA Herindrainy Davidson](https://www.inaturalist.org/observations/368264015), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672602677/large.jpg)
+- [Cicie Laroche](https://www.inaturalist.org/observations/18388306), All rights reserved · [image](https://static.inaturalist.org/photos/28104411/large.jpeg)
 
 ## Review
 

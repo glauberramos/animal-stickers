@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): face is broader and br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/258676), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258676/large.jpg)
+- [emmafitzy](https://www.inaturalist.org/observations/335593515), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/609684716/large.jpg)
 
 ## Review
 

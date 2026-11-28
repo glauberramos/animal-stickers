@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): mostly grey, black, an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [花蚀](https://www.inaturalist.org/photos/247494116), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/247494116/large.jpeg)
+- [中国物种信息系统（CSIS）](https://www.inaturalist.org/photos/16028180), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/16028180/large.jpg)
+- [y4ngwe1](https://www.inaturalist.org/observations/308139361), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/555896209/large.jpg)
 
 ## Review
 

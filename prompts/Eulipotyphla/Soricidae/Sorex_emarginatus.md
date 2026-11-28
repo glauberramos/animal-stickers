@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and darker gre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [patyhmayorga](https://www.inaturalist.org/photos/63572719), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63572719/large.jpeg)
 
 ## Review
 

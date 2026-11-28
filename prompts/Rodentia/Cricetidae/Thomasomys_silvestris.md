@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker forest mouse wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ben Sanders](https://www.inaturalist.org/photos/35388801), All rights reserved · [image](https://static.inaturalist.org/photos/35388801/large.jpg)
 
 ## Review
 

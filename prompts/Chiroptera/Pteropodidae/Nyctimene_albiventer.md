@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler whitish belly an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [cliffdorse](https://www.inaturalist.org/photos/226642808), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/226642808/large.jpg)
+- [elisesvlt](https://www.inaturalist.org/photos/194547622), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/194547622/large.jpeg)
+- [Martin Mandák](https://www.inaturalist.org/photos/12392430), All rights reserved · [image](https://static.inaturalist.org/photos/12392430/large.jpeg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/44893911), All rights reserved · [image](https://static.inaturalist.org/photos/44893911/large.jpg)
 
 ## Review
 

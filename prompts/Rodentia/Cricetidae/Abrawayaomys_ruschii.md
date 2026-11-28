@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has visibly coarse spi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Irineu Cunha](https://www.inaturalist.org/photos/354237328), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/354237328/large.jpeg)
+- [Parque Natural Municipal de Nova Iguaçu](https://www.inaturalist.org/photos/166059113), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/166059113/large.jpg)
+- [Bioedilson](https://www.inaturalist.org/photos/647223940), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/647223940/large.jpg)
+- [jamesluiz](https://www.inaturalist.org/photos/104709908), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/104709908/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): stouter and more tree-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Leonardo Tempesta](https://www.inaturalist.org/photos/114469010), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/114469010/large.jpeg)
+- [Royle Safaris](https://www.inaturalist.org/observations/304209731), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/548376305/large.jpg)
 
 ## Review
 

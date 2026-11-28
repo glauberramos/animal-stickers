@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer orange-brown wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natchanon Kiatkajornphan](https://www.inaturalist.org/photos/273097186), All rights reserved · [image](https://static.inaturalist.org/photos/273097186/large.jpeg)
+- [Pipat Soisook](https://www.inaturalist.org/observations/157630199), All rights reserved · [image](https://static.inaturalist.org/photos/272516305/large.jpg)
+- [Pachara Gu Dark](https://www.inaturalist.org/observations/157947040), All rights reserved · [image](https://static.inaturalist.org/photos/273032031/large.jpeg)
 
 ## Review
 

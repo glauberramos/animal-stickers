@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): eastern Amazon climbin
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [tropicalduck_nora](https://www.inaturalist.org/photos/407233894), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/407233894/large.jpeg)
+- [Medina](https://www.inaturalist.org/observations/411866417), All rights reserved · [image](https://static.inaturalist.org/photos/757752528/large.jpg)
 
 ## Review
 

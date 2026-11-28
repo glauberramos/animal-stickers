@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): head is broader and fl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vanessa Bristow](https://www.inaturalist.org/photos/250667645), All rights reserved · [image](https://static.inaturalist.org/photos/250667645/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and plain dark
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [isawe](https://www.inaturalist.org/photos/275362597), All rights reserved · [image](https://static.inaturalist.org/photos/275362597/large.jpg)
 
 ## Review
 

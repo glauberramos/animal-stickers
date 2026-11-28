@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Clyomys laticeps has a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Linda Nuttall](https://www.inaturalist.org/photos/636065452), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/636065452/large.jpg)
 
 ## Review
 

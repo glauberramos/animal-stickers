@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): flatter-headed with se
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/91533201), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/91533201/large.jpg)
+- [Luis F. Aguirre](https://www.inaturalist.org/photos/463061), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/463061/large.JPG)
+- [anonymous](https://www.inaturalist.org/photos/141156128), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/141156128/large.jpeg)
+- [João Abraão](https://www.inaturalist.org/observations/197025303), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/346908562/large.jpeg)
 
 ## Review
 

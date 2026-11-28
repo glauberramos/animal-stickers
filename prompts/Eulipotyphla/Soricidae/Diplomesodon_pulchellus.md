@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): piebald pattern is ess
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pavel Gorbunov](https://www.inaturalist.org/photos/121765373), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/121765373/large.jpeg)
+- [Alvand Mohammadalizadegan](https://www.inaturalist.org/photos/99345725), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/99345725/large.jpg)
+- [Ivan Khh](https://www.inaturalist.org/photos/32325600), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32325600/large.jpeg)
+- [Evgeniy Simonov](https://www.inaturalist.org/observations/254486147), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455844609/large.jpg)
 
 ## Review
 

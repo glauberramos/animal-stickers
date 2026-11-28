@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show a grey-brown Qinl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/26046944), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/26046944/large.jpeg)
+- [Cathy Pasterczyk](https://www.inaturalist.org/observations/89290640), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/147439262/large.jpg)
+- [莲子](https://www.inaturalist.org/observations/404214588), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/742274462/large.jpg)
+- [Ji-Shen Wang](https://www.inaturalist.org/observations/53221691), All rights reserved · [image](https://static.inaturalist.org/photos/84633293/large.jpeg)
 
 ## Review
 

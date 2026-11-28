@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): more compact and silve
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/102744163), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/102744163/large.jpeg)
+- [cnarraway](https://www.inaturalist.org/photos/14634836), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/14634836/large.jpeg)
+- [amsdoc](https://www.inaturalist.org/observations/379121383), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/693454253/large.jpg)
 
 ## Review
 

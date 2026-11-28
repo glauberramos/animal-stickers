@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has rusty-orange sides
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Iasmin Macêdo](https://www.inaturalist.org/photos/9897518), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9897518/large.jpeg)
+- [Gustavo Zambon Dalbó](https://www.inaturalist.org/observations/192149003), All rights reserved · [image](https://static.inaturalist.org/photos/337252312/large.jpeg)
 
 ## Review
 

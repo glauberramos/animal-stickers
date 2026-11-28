@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): Northern Red-sided Opo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ingrid Macedo](https://www.inaturalist.org/photos/184994470), All rights reserved · [image](https://static.inaturalist.org/photos/184994470/large.jpeg)
+- [Goldfuss, Georg August; Schreber, Johann Christian Daniel; Wagner, Andreas Johann](https://www.inaturalist.org/photos/48632183), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/48632183/large.jpg)
+- [Marion Barlow](https://www.inaturalist.org/observations/386239643), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/707141611/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has oversized webbed h
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rainer Deo](https://www.inaturalist.org/photos/558344516), All rights reserved · [image](https://static.inaturalist.org/photos/558344516/large.jpg)
+- [Saifudeen Muhammad](https://www.inaturalist.org/observations/402622408), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/739135326/large.jpg)
+- [jmoulton44](https://www.inaturalist.org/observations/152580870), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/263417071/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): tail is conspicuously 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stephanie Dolrenry](https://www.inaturalist.org/photos/152876571), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/152876571/large.jpg)
+- [BenJee](https://www.inaturalist.org/observations/21315126), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32962727/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): heavier-bodied and bro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Игорь Поспелов](https://www.inaturalist.org/photos/351251138), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/351251138/large.jpg)
 
 ## Review
 

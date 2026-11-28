@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): plainer, paler, and gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Agustina Murgia](https://www.inaturalist.org/photos/165649657), All rights reserved · [image](https://static.inaturalist.org/photos/165649657/large.jpeg)
+- [jorgebrito](https://www.inaturalist.org/observations/386394811), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/707404199/large.jpg)
+- [Keira Silva](https://www.inaturalist.org/observations/401077232), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/736109044/large.jpg)
 
 ## Review
 

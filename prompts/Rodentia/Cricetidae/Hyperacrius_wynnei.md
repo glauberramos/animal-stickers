@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more mole-like, with e
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Muhammad Ayaz Mahmood](https://www.inaturalist.org/photos/691888012), All rights reserved · [image](https://static.inaturalist.org/photos/691888012/large.jpg)
 
 ## Review
 

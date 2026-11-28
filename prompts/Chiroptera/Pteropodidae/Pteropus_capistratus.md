@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a pale cap and dar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [dougnaturalist](https://www.inaturalist.org/photos/558738592), All rights reserved · [image](https://static.inaturalist.org/photos/558738592/large.jpg)
+- [Johann Daniel Lebrecht (J.D.L.) Franz Wagner (1810-after 1864) / Book author: Paul Matschie (1861-1926).](https://www.inaturalist.org/photos/667212), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/667212/large.jpg)
+- [Bird Explorers](https://www.inaturalist.org/photos/642089421), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/642089421/large.jpg)
+- [jason-gregg](https://www.inaturalist.org/observations/373153530), All rights reserved · [image](https://static.inaturalist.org/photos/681932407/large.jpg)
 
 ## Review
 

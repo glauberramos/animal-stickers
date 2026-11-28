@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): furred, grey-brown, st
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Sindaco](https://www.inaturalist.org/photos/722603), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/722603/large.JPG)
 
 ## Review
 

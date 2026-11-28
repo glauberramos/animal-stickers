@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Incan Shrew Opossum is
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jan Franco Lujan Ormeño](https://www.inaturalist.org/photos/304632751), All rights reserved · [image](https://static.inaturalist.org/photos/304632751/large.jpeg)
+- [waldircr03](https://www.inaturalist.org/photos/304746175), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/304746175/large.jpeg)
+- [Phil Myers](https://www.inaturalist.org/photos/24045725), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/24045725/large.jpg)
+- [Rich Hoyer](https://www.inaturalist.org/photos/357250702), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/357250702/large.jpeg)
 
 ## Review
 

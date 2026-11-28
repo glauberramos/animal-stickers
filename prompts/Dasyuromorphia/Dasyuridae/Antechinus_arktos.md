@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): black tail and rusty r
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jarrod Kath](https://www.inaturalist.org/photos/443870161), All rights reserved · [image](https://static.inaturalist.org/photos/443870161/large.jpg)
+- [Matthijs Hollanders](https://www.inaturalist.org/photos/328342991), All rights reserved · [image](https://static.inaturalist.org/photos/328342991/large.jpg)
+- [rhett_dodd](https://www.inaturalist.org/observations/335575027), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/609647047/large.jpg)
 
 ## Review
 

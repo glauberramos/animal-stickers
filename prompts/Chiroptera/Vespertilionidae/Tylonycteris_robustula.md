@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and more robust
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [The Darwin Initiative Centre for Bat Research](https://www.inaturalist.org/photos/2544955), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2544955/large.jpg)
+- [Phil Myers](https://www.inaturalist.org/photos/20231143), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20231143/large.jpg)
+- [Paulo](https://www.inaturalist.org/observations/35157513), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55406840/large.jpeg)
+- [Entol Afnan](https://www.inaturalist.org/observations/38527398), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/61244679/large.jpeg)
 
 ## Review
 

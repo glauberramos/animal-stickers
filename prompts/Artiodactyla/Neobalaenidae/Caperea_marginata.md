@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a distinct curved 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [WoRMS for SMEBD](https://www.inaturalist.org/photos/129811), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129811/large.jpg)
+- [Jessica Kemper](https://www.inaturalist.org/photos/380942051), All rights reserved · [image](https://static.inaturalist.org/photos/380942051/large.jpeg)
+- [Lloyd Esler](https://www.inaturalist.org/photos/111268214), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/111268214/large.jpeg)
+- [Silvia](https://www.inaturalist.org/observations/66037280), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106373146/large.jpeg)
 
 ## Review
 

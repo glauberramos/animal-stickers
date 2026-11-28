@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): browner on the belly a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [melissadonnelly](https://www.inaturalist.org/photos/7936575), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7936575/large.jpg)
+- [Elliott P](https://www.inaturalist.org/photos/94883425), All rights reserved · [image](https://static.inaturalist.org/photos/94883425/large.jpg)
+- [Daniela Acosta Cabrera](https://www.inaturalist.org/observations/351160104), All rights reserved · [image](https://static.inaturalist.org/photos/640774232/large.jpg)
 
 ## Review
 

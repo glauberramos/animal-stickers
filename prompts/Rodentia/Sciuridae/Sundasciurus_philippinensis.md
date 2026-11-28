@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): plain flanks with no p
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stefanie De Win](https://www.inaturalist.org/photos/184289555), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/184289555/large.jpeg)
+- [Lara Jan](https://www.inaturalist.org/observations/408435120), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/750787489/large.jpg)
+- [Andrei Von Tirona](https://www.inaturalist.org/observations/200983880), All rights reserved · [image](https://static.inaturalist.org/photos/354705744/large.jpeg)
 
 ## Review
 

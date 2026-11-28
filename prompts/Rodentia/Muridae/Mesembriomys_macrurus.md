@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a distinct golden 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [davidwmnelson](https://www.inaturalist.org/photos/59888454), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59888454/large.jpg)
+- [aly](https://www.inaturalist.org/photos/310323964), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/310323964/large.jpeg)
+- [Russell Palmer](https://www.inaturalist.org/photos/201804226), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/201804226/large.jpeg)
+- [Adrian Boyle](https://www.inaturalist.org/photos/355999822), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355999822/large.jpg)
 
 ## Review
 

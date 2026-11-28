@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it darker and ric
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Anthony Ramírez Murillo](https://www.inaturalist.org/photos/255069448), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/255069448/large.jpeg)
+- [Paul Foster](https://www.inaturalist.org/photos/49502252), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/49502252/large.jpeg)
+- [Carlos Venegas-Elizondo](https://www.inaturalist.org/observations/251801981), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/450621704/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/334582847), All rights reserved · [image](https://static.inaturalist.org/photos/607631681/large.jpg)
 
 ## Review
 

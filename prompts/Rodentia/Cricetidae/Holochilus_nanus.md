@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and more compa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul Carter](https://www.inaturalist.org/photos/461663667), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/461663667/large.jpg)
+- [Maël Dewynter](https://www.inaturalist.org/photos/601293738), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/601293738/large.jpg)
 
 ## Review
 

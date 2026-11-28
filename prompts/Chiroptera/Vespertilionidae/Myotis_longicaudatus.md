@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): tail is proportionally
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ирина](https://www.inaturalist.org/photos/48134174), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/48134174/large.jpg)
+- [marina_selezneva](https://www.inaturalist.org/observations/372735419), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/681130696/large.jpg)
+- [Irina Baeva](https://www.inaturalist.org/observations/341083437), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620840719/large.jpg)
 
 ## Review
 

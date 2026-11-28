@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a much longer down
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Andrew Mack](https://www.inaturalist.org/photos/622237830), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/622237830/large.jpg)
+- [isawe](https://www.inaturalist.org/photos/485197626), All rights reserved · [image](https://static.inaturalist.org/photos/485197626/large.jpeg)
+- [aquarist-watch](https://www.inaturalist.org/photos/602657576), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/602657576/large.jpg)
+- [Dega180](https://www.inaturalist.org/photos/63718581), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63718581/large.jpeg)
 
 ## Review
 

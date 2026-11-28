@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): similar generic mole s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [王琰](https://www.inaturalist.org/photos/469288086), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/469288086/large.jpeg)
+- [xqxd](https://www.inaturalist.org/observations/300862581), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/542120177/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a longer all-dark 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [adan hussein](https://www.inaturalist.org/photos/573239447), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/573239447/large.jpg)
+- [giant_eland](https://www.inaturalist.org/photos/467744119), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/467744119/large.jpeg)
+- [borispolo54](https://www.inaturalist.org/photos/158599159), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158599159/large.jpeg)
+- [opacity](https://www.inaturalist.org/photos/7906876), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7906876/large.jpg)
 
 ## Review
 

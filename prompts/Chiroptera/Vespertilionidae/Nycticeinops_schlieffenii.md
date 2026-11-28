@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the distinct pal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/267046), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/267046/large.jpg)
+- [melissadonnelly](https://www.inaturalist.org/photos/7935600), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7935600/large.jpg)
+- [Paul_Webala](https://www.inaturalist.org/photos/735538), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/735538/large.jpg)
+- [Clare Mateke](https://www.inaturalist.org/observations/3316098), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3832028/large.jpg)
 
 ## Review
 

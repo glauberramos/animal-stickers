@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more fossorial-looking
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kim, Hyun-tae](https://www.inaturalist.org/photos/208052), All rights reserved · [image](https://static.inaturalist.org/photos/208052/large.jpg)
+- [jung yong pak](https://www.inaturalist.org/observations/139741668), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/239072141/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): wings are narrower and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Raphael von Büren](https://www.inaturalist.org/photos/54707525), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/54707525/large.jpg)
+- [Green Hill - Bukit Lawang (Andrea Molyneaux)](https://www.inaturalist.org/photos/129249215), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129249215/large.jpeg)
+- [Paulo](https://www.inaturalist.org/photos/55406806), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55406806/large.jpeg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/361601623), All rights reserved · [image](https://static.inaturalist.org/photos/659940407/large.jpg)
 
 ## Review
 

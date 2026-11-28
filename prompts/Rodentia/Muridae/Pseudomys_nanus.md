@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer chestnut coat, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [robertaudcent](https://www.inaturalist.org/photos/447488778), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/447488778/large.jpeg)
+- [Nick Volpe](https://www.inaturalist.org/photos/455793061), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455793061/large.jpg)
+- [Matt Brun](https://www.inaturalist.org/photos/379590252), All rights reserved · [image](https://static.inaturalist.org/photos/379590252/large.jpeg)
+- [Vladimir Dinets](https://www.inaturalist.org/photos/341578244), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341578244/large.jpg)
 
 ## Review
 

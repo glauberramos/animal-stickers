@@ -35,6 +35,9 @@ Difference from the most similar species (must be shown): smaller-looking and da
 ## References
 
 - [Gustav Mützel](https://commons.wikimedia.org/wiki/File:Nauchnyerezulyt1impe_0347.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nauchnyerezulyt1impe_0347.jpg/1280px-Nauchnyerezulyt1impe_0347.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [管牧山](https://www.inaturalist.org/photos/691255840), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/691255840/large.jpg)
+- [David Thomas](https://www.inaturalist.org/photos/90268644), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/90268644/large.jpeg)
+- [Max Baumgarten](https://www.inaturalist.org/observations/298310331), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/537321997/large.jpg)
 
 ## Review
 

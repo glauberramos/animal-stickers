@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): lacks the dense black 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [li-yan-nan](https://www.inaturalist.org/photos/49861236), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/49861236/large.jpeg)
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/85493900), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/85493900/large.jpeg)
+- [melissadonnelly](https://www.inaturalist.org/photos/7940887), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7940887/large.jpeg)
 
 ## Review
 

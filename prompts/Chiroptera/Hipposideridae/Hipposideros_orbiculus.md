@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has a more perfectly r
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [My World of Bird Photography](https://www.inaturalist.org/photos/620699580), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620699580/large.jpg)
+- [Bennett Gardner](https://www.inaturalist.org/photos/625687590), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/625687590/large.jpg)
 
 ## Review
 

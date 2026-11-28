@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): bushier tail with a st
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Joubert Heymans](https://www.inaturalist.org/photos/13800346), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13800346/large.jpeg)
+- [Mattia](https://www.inaturalist.org/observations/341866795), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/622445806/large.jpg)
 
 ## Review
 

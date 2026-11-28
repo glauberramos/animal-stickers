@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show a Lang Bian white
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/294179631), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/294179631/large.jpeg)
+- [the_taxanaut](https://www.inaturalist.org/observations/365548044), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/667411530/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/observations/193393388), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/339694297/large.jpg)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/69154605), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/112148609/large.jpeg)
 
 ## Review
 

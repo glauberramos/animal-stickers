@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, with longer hi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Will Richardson](https://www.inaturalist.org/photos/12190168), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12190168/large.jpg)
+- [sea-kangaroo](https://www.inaturalist.org/photos/1986158), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1986158/large.JPG)
+- [Patrick Anderson](https://www.inaturalist.org/photos/8182514), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8182514/large.jpeg)
+- [Douglas A. Burkett](https://www.inaturalist.org/observations/381717238), All rights reserved · [image](https://static.inaturalist.org/photos/697523737/large.jpg)
 
 ## Review
 

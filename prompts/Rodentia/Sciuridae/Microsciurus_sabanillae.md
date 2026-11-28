@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw a tiny olive-brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Hugo Foxonet](https://www.inaturalist.org/photos/457553547), All rights reserved · [image](https://static.inaturalist.org/photos/457553547/large.jpeg)
+- [Josh van der Meulen](https://www.inaturalist.org/observations/269690621), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/484931612/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): feet are small and the
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Haocong_Cat](https://www.inaturalist.org/photos/475732944), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/475732944/large.jpg)
+- [ecollogik](https://www.inaturalist.org/observations/338732641), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/616063226/large.jpg)
+- [Břeněk Michálek](https://www.inaturalist.org/observations/414148025), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/762360191/large.jpg)
 
 ## Review
 

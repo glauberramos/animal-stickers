@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tropical lesser large-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Khemthong Tonsakulrungruang](https://www.inaturalist.org/photos/109364174), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/109364174/large.jpg)
+- [Kavee Sirichantakul](https://www.inaturalist.org/observations/132773232), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/226054910/large.jpeg)
+- [Inknk](https://www.inaturalist.org/observations/404376656), All rights reserved · [image](https://static.inaturalist.org/photos/742601205/large.jpg)
+- [TIWA ONGIN](https://www.inaturalist.org/observations/93241378), All rights reserved · [image](https://static.inaturalist.org/photos/154510952/large.jpg)
 
 ## Review
 

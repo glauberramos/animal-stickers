@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shorter, paler whitish
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/103162101), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103162101/large.jpeg)
+- [Phil Benstead](https://www.inaturalist.org/photos/162617969), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/162617969/large.jpeg)
+- [Sourashis Mukhopadhyay](https://www.inaturalist.org/observations/254220462), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455308176/large.jpeg)
+- [Cathy Pasterczyk](https://www.inaturalist.org/observations/89291321), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/147440579/large.jpg)
 
 ## Review
 

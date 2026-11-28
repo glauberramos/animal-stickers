@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): dune laucha should be 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniel Martínez-Piña](https://www.inaturalist.org/photos/541326438), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/541326438/large.jpg)
+- [Michael Weymann](https://www.inaturalist.org/photos/57902742), All rights reserved · [image](https://static.inaturalist.org/photos/57902742/large.jpeg)
 
 ## Review
 

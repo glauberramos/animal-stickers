@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): warmer reddish-brown u
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [samhyderoberts](https://www.inaturalist.org/photos/334407182), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/334407182/large.jpeg)
 
 ## Review
 

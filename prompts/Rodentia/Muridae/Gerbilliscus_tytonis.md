@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much paler sand-colour
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [markus lilje](https://www.inaturalist.org/photos/8386512), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8386512/large.jpg)
+- [davidphillips1968](https://www.inaturalist.org/photos/182434435), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/182434435/large.jpg)
+- [Paul B Jones](https://www.inaturalist.org/observations/292462591), All rights reserved · [image](https://static.inaturalist.org/photos/526304313/large.jpg)
+- [Gobabeb - Namib Research Institute](https://www.inaturalist.org/observations/80215818), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/131457698/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, paler, and hea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pete Woodall](https://www.inaturalist.org/photos/198791844), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/198791844/large.jpeg)
+- [Sam Gordon](https://www.inaturalist.org/observations/151270736), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/260974452/large.jpg)
+- [HR Nature](https://www.inaturalist.org/observations/338380335), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/615352610/large.jpg)
+- [axeholmes](https://www.inaturalist.org/observations/358575909), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/654148661/large.jpg)
 
 ## Review
 

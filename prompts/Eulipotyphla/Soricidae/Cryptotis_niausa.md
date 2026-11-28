@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and more blind
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alex Aguirre](https://www.inaturalist.org/photos/349961806), All rights reserved · [image](https://static.inaturalist.org/photos/349961806/large.jpeg)
+- [Luis Yupa](https://www.inaturalist.org/photos/317730202), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/317730202/large.jpeg)
+- [JORGE ALEJANDRO JIMENEZ CASTA�O](https://www.inaturalist.org/photos/593416415), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/593416415/large.jpg)
+- [Elizabeth Imbaquingo](https://www.inaturalist.org/photos/447432578), All rights reserved · [image](https://static.inaturalist.org/photos/447432578/large.jpeg)
 
 ## Review
 

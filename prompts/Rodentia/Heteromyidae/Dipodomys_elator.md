@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and longer-legg
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Curtis Hart](https://www.inaturalist.org/photos/99616777), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/99616777/large.png)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): orange fingers and rus
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michaela S. Webb](https://www.inaturalist.org/photos/9078482), All rights reserved · [image](https://static.inaturalist.org/photos/9078482/large.jpg)
+- [Lorjie Bation](https://www.inaturalist.org/observations/357134913), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/651342920/large.jpg)
 
 ## Review
 

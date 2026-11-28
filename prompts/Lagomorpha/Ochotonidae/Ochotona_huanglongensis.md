@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): brighter yellow to och
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [salamandrelladoug](https://www.inaturalist.org/photos/302413352), All rights reserved · [image](https://static.inaturalist.org/photos/302413352/large.jpg)
+- [Shuangqi Liu](https://www.inaturalist.org/photos/257722177), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/257722177/large.jpeg)
+- [paramesotriton](https://www.inaturalist.org/observations/334049445), All rights reserved · [image](https://static.inaturalist.org/photos/606547927/large.jpg)
+- [Spark](https://www.inaturalist.org/observations/234234324), All rights reserved · [image](https://static.inaturalist.org/photos/416374318/large.jpeg)
 
 ## Review
 

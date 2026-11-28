@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Sclater's Golden Mole 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [David Maphisa](https://www.inaturalist.org/photos/199285541), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/199285541/large.jpeg)
+- [Phil Myers](https://www.inaturalist.org/photos/13707848), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13707848/large.jpg)
 
 ## Review
 

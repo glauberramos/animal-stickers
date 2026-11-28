@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a coarse spiny coa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Saifudeen Muhammad](https://www.inaturalist.org/photos/722766524), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/722766524/large.jpg)
+- [Mike G. Rutherford](https://www.inaturalist.org/photos/16010713), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/16010713/large.jpeg)
+- [sabira ali](https://www.inaturalist.org/photos/650921516), All rights reserved · [image](https://static.inaturalist.org/photos/650921516/large.jpg)
+- [Shaquille George](https://www.inaturalist.org/photos/144858149), All rights reserved · [image](https://static.inaturalist.org/photos/144858149/large.jpeg)
 
 ## Review
 

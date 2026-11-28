@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): fur is distinctly bron
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203539593), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203539593/large.jpeg)
+- [batworker](https://www.inaturalist.org/photos/139188885), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/139188885/large.jpeg)
+- [Naturalis Biodiversity Center](https://www.inaturalist.org/photos/105373617), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/105373617/large.jpg)
 
 ## Review
 

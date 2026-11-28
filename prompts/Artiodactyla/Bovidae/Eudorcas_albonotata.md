@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler and cleaner-face
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ugandabirder](https://www.inaturalist.org/photos/111853442), All rights reserved · [image](https://static.inaturalist.org/photos/111853442/large.jpg)
+- [Mathias D'haen](https://www.inaturalist.org/photos/261425980), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/261425980/large.jpeg)
+- [Megan Claase](https://www.inaturalist.org/observations/238758031), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/425119909/large.jpeg)
+- [Inge van den Meiracker](https://www.inaturalist.org/observations/322928973), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/584268535/large.jpg)
 
 ## Review
 

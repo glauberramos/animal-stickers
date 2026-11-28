@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has much longer diggin
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [N.Moinudheen](https://www.inaturalist.org/photos/323477181), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/323477181/large.jpeg)
+- [Azhar Aerath 2](https://www.inaturalist.org/observations/331088669), All rights reserved · [image](https://static.inaturalist.org/photos/600541609/large.jpg)
 
 ## Review
 

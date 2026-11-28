@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): duller grey-brown back
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sanjay Veiga](https://www.inaturalist.org/photos/357916008), All rights reserved · [image](https://static.inaturalist.org/photos/357916008/large.jpeg)
+- [Clovis Firmino](https://www.inaturalist.org/observations/400598341), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/735160111/large.jpg)
 
 ## Review
 

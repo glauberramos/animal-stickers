@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and greyer, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alvaro Monter Pozos](https://www.inaturalist.org/photos/43152144), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/43152144/large.jpeg)
+- [Ryan O'Donnell](https://www.inaturalist.org/photos/29021097), All rights reserved · [image](https://static.inaturalist.org/photos/29021097/large.jpeg)
+- [aambos](https://www.inaturalist.org/observations/213875276), All rights reserved · [image](https://static.inaturalist.org/photos/377993644/large.jpg)
+- [Sonoran Institute México, A.C.](https://www.inaturalist.org/observations/10009235), All rights reserved · [image](https://static.inaturalist.org/photos/13763813/large.jpeg)
 
 ## Review
 

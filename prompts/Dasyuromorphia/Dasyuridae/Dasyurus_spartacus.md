@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): richer bronze-orange b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Steve Hamilton](https://www.inaturalist.org/photos/444620950), All rights reserved · [image](https://static.inaturalist.org/photos/444620950/large.jpeg)
 
 ## Review
 

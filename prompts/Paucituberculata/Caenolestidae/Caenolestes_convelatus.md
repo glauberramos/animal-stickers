@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Blackish Shrew Opossum
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/30968233), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30968233/large.jpg)
+- [Silas Kaufmann](https://www.inaturalist.org/observations/362184413), All rights reserved · [image](https://static.inaturalist.org/photos/661031034/large.jpg)
 
 ## Review
 

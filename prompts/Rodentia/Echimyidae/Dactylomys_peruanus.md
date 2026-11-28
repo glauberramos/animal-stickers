@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and less golden
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Beto Espinoza](https://www.inaturalist.org/photos/457507962), All rights reserved · [image](https://static.inaturalist.org/photos/457507962/large.jpeg)
+- [edwardhurme](https://www.inaturalist.org/photos/97646), All rights reserved · [image](https://static.inaturalist.org/photos/97646/large.jpg)
+- [Curtis Tripp](https://www.inaturalist.org/observations/396856385), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/727811432/large.jpg)
 
 ## Review
 

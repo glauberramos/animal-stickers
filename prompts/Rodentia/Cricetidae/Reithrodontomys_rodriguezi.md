@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker and more olive-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Anthony Ramírez Murillo](https://www.inaturalist.org/photos/446364322), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/446364322/large.jpeg)
 
 ## Review
 

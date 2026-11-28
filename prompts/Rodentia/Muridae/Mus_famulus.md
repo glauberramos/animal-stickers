@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker, more two-toned
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yadu Prasad](https://www.inaturalist.org/photos/239825251), All rights reserved · [image](https://static.inaturalist.org/photos/239825251/large.jpeg)
+- [nishadeshaal](https://www.inaturalist.org/observations/174266896), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/302731932/large.jpeg)
 
 ## Review
 

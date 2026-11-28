@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): cleaner white belly, b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [李博恒](https://www.inaturalist.org/photos/453974045), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/453974045/large.jpeg)
+- [rodent_enthusiast](https://www.inaturalist.org/photos/257272421), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/257272421/large.jpg)
+- [leekelai](https://www.inaturalist.org/observations/352519507), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/643407113/large.jpg)
 
 ## Review
 

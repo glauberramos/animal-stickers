@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): longer hind feet and a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Anthony Ramírez Murillo](https://www.inaturalist.org/photos/456515121), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/456515121/large.jpeg)
+- [Stephen Menzie](https://www.inaturalist.org/photos/244844850), All rights reserved · [image](https://static.inaturalist.org/photos/244844850/large.jpg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/334582810), All rights reserved · [image](https://static.inaturalist.org/photos/607630754/large.jpg)
+- [loes roos](https://www.inaturalist.org/observations/210749839), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/372724060/large.jpeg)
 
 ## Review
 

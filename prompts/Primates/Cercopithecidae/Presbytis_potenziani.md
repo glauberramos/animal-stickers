@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more cleanly black-and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Fatimah](https://www.inaturalist.org/photos/21994998), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/21994998/large.jpg)
+- [Arif Setiawan](https://www.inaturalist.org/observations/258540324), All rights reserved · [image](https://static.inaturalist.org/photos/463891198/large.jpeg)
+- [andie_ang](https://www.inaturalist.org/observations/201352731), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355427395/large.jpg)
+- [Willow Humphrey](https://www.inaturalist.org/observations/383611361), All rights reserved · [image](https://static.inaturalist.org/photos/702124735/large.jpg)
 
 ## Review
 

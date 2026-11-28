@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler western species 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Audrey W](https://www.inaturalist.org/photos/1284172), All rights reserved · [image](https://static.inaturalist.org/photos/1284172/large.jpg)
+- [John Oates](https://www.inaturalist.org/photos/507812), All rights reserved · [image](https://static.inaturalist.org/photos/507812/large.jpg)
+- [Cédric de Foucault](https://www.inaturalist.org/observations/1907245), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2328107/large.jpg)
+- [benwalton](https://www.inaturalist.org/observations/3978846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4694088/large.png)
 
 ## Review
 

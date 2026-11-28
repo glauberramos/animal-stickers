@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a clear pale strip
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Walk A Long](https://www.inaturalist.org/photos/366019974), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366019974/large.jpg)
+- [ayuwat](https://www.inaturalist.org/photos/242635534), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242635534/large.jpg)
+- [Khant Ye Yint ( Lord Khanevyr ov Mandralyx)](https://www.inaturalist.org/photos/446773568), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/446773568/large.jpeg)
+- [Everett Roth](https://www.inaturalist.org/observations/407164525), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/748185161/large.jpg)
 
 ## Review
 

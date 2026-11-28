@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and more shadow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Raphaël Sané](https://www.inaturalist.org/photos/314595161), All rights reserved · [image](https://static.inaturalist.org/photos/314595161/large.jpg)
+- [Holger Sanchez](https://www.inaturalist.org/observations/386463509), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/707594530/large.jpg)
+- [Schmitt Fabrice](https://www.inaturalist.org/observations/331930654), All rights reserved · [image](https://static.inaturalist.org/photos/602268176/large.jpg)
+- [Benoît Segerer](https://www.inaturalist.org/observations/129302790), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/219718367/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer brown and more 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Moch. Fadrin A. Indo](https://www.inaturalist.org/photos/213287982), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/213287982/large.jpeg)
+- [Ganjar Cahyo Aprianto](https://www.inaturalist.org/photos/591928378), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/591928378/large.jpg)
+- [Willy Tutuarima](https://www.inaturalist.org/photos/526406939), All rights reserved · [image](https://static.inaturalist.org/photos/526406939/large.jpg)
 
 ## Review
 

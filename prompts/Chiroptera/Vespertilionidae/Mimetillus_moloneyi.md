@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much flatter, wider he
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189378), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189378/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/307097), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307097/large.JPG)
+- [Simon Musila](https://www.inaturalist.org/observations/199872173), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/352537671/large.jpg)
+- [Benard Matovu](https://www.inaturalist.org/observations/377092519), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/689541119/large.jpg)
 
 ## Review
 

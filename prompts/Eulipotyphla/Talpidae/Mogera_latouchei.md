@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): draw an East Asian Mog
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [决明](https://www.inaturalist.org/photos/675683163), All rights reserved · [image](https://static.inaturalist.org/photos/675683163/large.jpg)
+- [aazicat](https://www.inaturalist.org/photos/546389836), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/546389836/large.jpg)
+- [Yinglun Li](https://www.inaturalist.org/observations/367640532), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/671414856/large.jpg)
 
 ## Review
 

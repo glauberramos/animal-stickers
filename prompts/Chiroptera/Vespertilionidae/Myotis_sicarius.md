@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and longer-eare
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203537518), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203537518/large.jpeg)
+- [Yuzefovich Alexander](https://www.inaturalist.org/observations/255593986), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/458068982/large.jpeg)
 
 ## Review
 

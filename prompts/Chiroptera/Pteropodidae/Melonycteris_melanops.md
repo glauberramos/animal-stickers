@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): black-bellied fruit ba
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Janos Olah](https://www.inaturalist.org/photos/246114222), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/246114222/large.jpeg)
+- [morganfbs](https://www.inaturalist.org/photos/465783188), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/465783188/large.jpg)
 
 ## Review
 

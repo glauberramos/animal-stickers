@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and darker, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Feng Hu](https://www.inaturalist.org/photos/610630973), All rights reserved · [image](https://static.inaturalist.org/photos/610630973/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and neater-fac
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [John Kinghorn](https://www.inaturalist.org/photos/441672), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/441672/large.jpg)
+- [Carole Baber](https://www.inaturalist.org/observations/302108935), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/544442815/large.jpg)
 
 ## Review
 

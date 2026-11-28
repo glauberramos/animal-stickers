@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler fawn and less ru
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [duke_n](https://www.inaturalist.org/photos/620795696), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620795696/large.jpg)
+- [Tim Bawden](https://www.inaturalist.org/photos/561311280), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/561311280/large.jpg)
+- [creator:John Gould](https://www.inaturalist.org/photos/470308), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/470308/large.jpg)
+- [Joshua Bergmark | Ornis Birding Expeditions](https://www.inaturalist.org/observations/404899146), All rights reserved · [image](https://static.inaturalist.org/photos/743634517/large.jpg)
 
 ## Review
 

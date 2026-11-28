@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): lacks the crisp dark s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [rodent_enthusiast](https://www.inaturalist.org/photos/315182056), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/315182056/large.jpg)
+- [Sue Anne Brenner](https://www.inaturalist.org/photos/224581015), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/224581015/large.jpg)
+- [pgkaestner](https://www.inaturalist.org/observations/305782869), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/551370809/large.jpg)
 
 ## Review
 

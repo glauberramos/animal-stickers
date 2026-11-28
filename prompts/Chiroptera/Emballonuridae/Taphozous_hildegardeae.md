@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Hildegarde's tomb bat 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zarek Cockar](https://www.inaturalist.org/photos/158616542), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158616542/large.jpeg)
+- [Simon Musila](https://www.inaturalist.org/photos/352539360), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/352539360/large.jpg)
+- [Paul_Webala](https://www.inaturalist.org/photos/723890), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723890/large.jpg)
+- [Charles Foley](https://www.inaturalist.org/observations/338909259), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/616411006/large.jpg)
 
 ## Review
 

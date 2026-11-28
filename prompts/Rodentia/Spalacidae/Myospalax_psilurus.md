@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has no obvious round e
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [rodent_enthusiast](https://www.inaturalist.org/photos/257270615), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/257270615/large.jpg)
+- [Wildlife biologist - Dovchoo](https://www.inaturalist.org/observations/411938342), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/757893001/large.jpg)
 
 ## Review
 

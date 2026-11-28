@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler sandy-yellow abo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ryan Tucker](https://www.inaturalist.org/photos/683962469), All rights reserved · [image](https://static.inaturalist.org/photos/683962469/large.jpg)
+- [tomvig2024](https://www.inaturalist.org/photos/581201039), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/581201039/large.jpg)
 
 ## Review
 

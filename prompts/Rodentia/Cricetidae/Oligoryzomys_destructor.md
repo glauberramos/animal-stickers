@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and warmer tawn
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Julio C. Gereda](https://www.inaturalist.org/photos/209180354), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/209180354/large.jpeg)
+- [Christopher Steven Bustamante Noroña](https://www.inaturalist.org/observations/216188922), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/382310711/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more compact and darke
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Andaman Kaosung](https://www.inaturalist.org/photos/175505094), All rights reserved · [image](https://static.inaturalist.org/photos/175505094/large.jpg)
 
 ## Review
 

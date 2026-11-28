@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): show a northern Ankara
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Royle Safaris](https://www.inaturalist.org/photos/311225609), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/311225609/large.jpeg)
+- [zbwildlife](https://www.inaturalist.org/observations/396276591), All rights reserved · [image](https://static.inaturalist.org/photos/726721091/large.jpg)
 
 ## Review
 

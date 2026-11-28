@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a furred rump and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/2825048), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2825048/large.jpg)
 
 ## Review
 

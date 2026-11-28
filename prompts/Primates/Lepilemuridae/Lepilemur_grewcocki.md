@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler and greyer overa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [m107791](https://www.inaturalist.org/photos/574028613), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/574028613/large.jpg)
+- [Cédric de Foucault](https://www.inaturalist.org/photos/5400428), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5400428/large.jpeg)
 
 ## Review
 

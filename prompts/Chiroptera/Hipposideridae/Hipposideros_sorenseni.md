@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it darker and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jason Alexander](https://www.inaturalist.org/photos/13460000), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13460000/large.jpeg)
+- [Vladimir Dinets](https://www.inaturalist.org/observations/122145751), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/206776204/large.jpeg)
 
 ## Review
 

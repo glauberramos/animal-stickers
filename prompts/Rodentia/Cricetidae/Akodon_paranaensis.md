@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller, duller olive-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Emanuele Chaia](https://www.inaturalist.org/photos/534776298), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/534776298/large.jpg)
+- [pilargzlz](https://www.inaturalist.org/photos/735649595), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/735649595/large.jpg)
 
 ## Review
 

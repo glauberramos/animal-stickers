@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): ears are much larger a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Galih Alamsyah](https://www.inaturalist.org/photos/502361811), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/502361811/large.jpeg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/127044629), All rights reserved · [image](https://static.inaturalist.org/photos/215637712/large.jpg)
+- [batresearch](https://www.inaturalist.org/observations/14188219), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/21039529/large.png)
 
 ## Review
 

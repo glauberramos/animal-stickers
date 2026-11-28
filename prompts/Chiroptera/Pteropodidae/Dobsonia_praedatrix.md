@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): New Britain naked-back
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Max Breckenridge](https://www.inaturalist.org/photos/545651667), All rights reserved · [image](https://static.inaturalist.org/photos/545651667/large.jpg)
+- [Ethan Yoder](https://www.inaturalist.org/photos/44702205), All rights reserved · [image](https://static.inaturalist.org/photos/44702205/large.png)
 
 ## Review
 

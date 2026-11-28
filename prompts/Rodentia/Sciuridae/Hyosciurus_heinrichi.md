@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker montane animal 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jefta Natanael](https://www.inaturalist.org/photos/337863645), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337863645/large.jpeg)
 
 ## Review
 

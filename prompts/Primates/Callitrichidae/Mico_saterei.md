@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has no long black penc
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/522177469), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/522177469/large.jpg)
+- [Jane Kempler &amp; Andrew Goldby Freelance](https://www.inaturalist.org/observations/306442223), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/552632246/large.jpg)
+- [Matt Boyle](https://www.inaturalist.org/observations/388636114), All rights reserved · [image](https://static.inaturalist.org/photos/711803704/large.jpg)
+- [Iván Lau](https://www.inaturalist.org/observations/336762585), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/612039317/large.jpg)
 
 ## Review
 

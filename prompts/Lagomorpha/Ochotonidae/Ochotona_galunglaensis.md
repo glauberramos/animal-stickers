@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker and colder brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [渔喵](https://www.inaturalist.org/photos/689426184), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/689426184/large.jpg)
 
 ## Review
 

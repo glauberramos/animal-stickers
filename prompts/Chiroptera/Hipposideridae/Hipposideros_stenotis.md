@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): narrow-eared roundleaf
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dan Ashdown](https://www.inaturalist.org/photos/160985413), All rights reserved · [image](https://static.inaturalist.org/photos/160985413/large.jpg)
+- [Daniel Meier](https://www.inaturalist.org/observations/304895377), All rights reserved · [image](https://static.inaturalist.org/photos/549684232/large.jpg)
 
 ## Review
 

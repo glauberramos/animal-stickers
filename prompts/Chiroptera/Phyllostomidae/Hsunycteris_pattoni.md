@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Hsunycteris pattoni is
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/91557780), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/91557780/large.jpg)
 
 ## Review
 

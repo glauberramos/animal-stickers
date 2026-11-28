@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and warmer buff
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Leonardo Adrián LEIVA](https://www.inaturalist.org/photos/22377366), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/22377366/large.jpeg)
+- [Enzo Edgardo Ferreyra](https://www.inaturalist.org/observations/151766546), All rights reserved · [image](https://static.inaturalist.org/photos/261908941/large.jpeg)
 
 ## Review
 

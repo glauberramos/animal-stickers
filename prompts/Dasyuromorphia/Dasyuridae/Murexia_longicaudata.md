@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): lacks the broad dark s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/258691), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258691/large.jpg)
 
 ## Review
 

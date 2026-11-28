@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and less shaggy
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [santosjcarlo](https://www.inaturalist.org/photos/457156243), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/457156243/large.jpeg)
+- [Matt Ward](https://www.inaturalist.org/observations/304169732), All rights reserved · [image](https://static.inaturalist.org/photos/548310474/large.jpg)
+- [bureaubenjamin](https://www.inaturalist.org/observations/371897587), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/679528188/large.jpg)
 
 ## Review
 

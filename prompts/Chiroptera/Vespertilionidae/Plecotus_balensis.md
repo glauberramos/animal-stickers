@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): greyer and darker-face
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mohammed Kasso](https://www.inaturalist.org/photos/3495221), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3495221/large.JPG)
 
 ## Review
 

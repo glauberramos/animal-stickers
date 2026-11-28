@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): wings are strikingly p
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189398), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189398/large.jpg)
+- [Paul_Webala](https://www.inaturalist.org/photos/789116), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/789116/large.jpg)
+- [gauvain_saucy](https://www.inaturalist.org/observations/54674169), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/87008856/large.jpeg)
+- [Antonio Rodríguez Arduengo](https://www.inaturalist.org/observations/486489), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/614929/large.JPG)
 
 ## Review
 

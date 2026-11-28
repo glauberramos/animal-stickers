@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a darker long tail
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jo Kuyken](https://www.inaturalist.org/photos/684723361), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/684723361/large.jpg)
+- [Phil Kahler](https://www.inaturalist.org/photos/9667618), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9667618/large.jpg)
+- [David Beadle](https://www.inaturalist.org/photos/56326990), All rights reserved · [image](https://static.inaturalist.org/photos/56326990/large.jpg)
+- [Ben Schweinhart](https://www.inaturalist.org/photos/7403966), All rights reserved · [image](https://static.inaturalist.org/photos/7403966/large.jpg)
 
 ## Review
 

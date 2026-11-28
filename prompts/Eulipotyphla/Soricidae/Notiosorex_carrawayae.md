@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): slightly larger and wa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [sorensic_87](https://www.inaturalist.org/photos/613176459), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/613176459/large.jpg)
+- [Hazel Haro](https://www.inaturalist.org/photos/343937334), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/343937334/large.jpeg)
+- [arturovega](https://www.inaturalist.org/observations/13842751), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20429078/large.jpeg)
+- [Brandon Rivera Corona](https://www.inaturalist.org/observations/324085061), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/586518050/large.jpg)
 
 ## Review
 

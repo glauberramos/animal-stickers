@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): broader-headed and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Julien Ueda](https://www.inaturalist.org/photos/717297591), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/717297591/large.jpg)
+- [Jono Dashper](https://www.inaturalist.org/photos/380935968), All rights reserved · [image](https://static.inaturalist.org/photos/380935968/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/photos/401580247), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/401580247/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/photos/334099788), All rights reserved · [image](https://static.inaturalist.org/photos/334099788/large.jpeg)
 
 ## Review
 

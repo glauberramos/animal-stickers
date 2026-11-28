@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more shrew-like, with 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Maria Julia](https://www.inaturalist.org/photos/624403918), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/624403918/large.jpg)
+- [Álex Henrique](https://www.inaturalist.org/observations/342800236), All rights reserved · [image](https://static.inaturalist.org/photos/624311632/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has a clearly visible 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Arvidas M](https://www.inaturalist.org/photos/513672484), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/513672484/large.jpg)
+- [roger_e_n_smith](https://www.inaturalist.org/observations/338417986), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/615433246/large.jpg)
 
 ## Review
 

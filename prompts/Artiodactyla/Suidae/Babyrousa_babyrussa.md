@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): hairier, with a shaggy
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [arga christyan](https://www.inaturalist.org/photos/233040562), All rights reserved · [image](https://static.inaturalist.org/photos/233040562/large.jpeg)
 
 ## Review
 

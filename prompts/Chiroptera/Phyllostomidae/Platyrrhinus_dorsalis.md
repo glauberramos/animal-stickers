@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a pale stripe down
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Milan Pestalozzi](https://www.inaturalist.org/photos/178384761), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178384761/large.jpeg)
+- [Diego Torres Arboleda](https://www.inaturalist.org/photos/52497522), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52497522/large.jpeg)
+- [Tatiana Velasquez](https://www.inaturalist.org/photos/87604356), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/87604356/large.jpeg)
+- [Jaro Schacht](https://www.inaturalist.org/photos/305796664), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/305796664/large.jpg)
 
 ## Review
 

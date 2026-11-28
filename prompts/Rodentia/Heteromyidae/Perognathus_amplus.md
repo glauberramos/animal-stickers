@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and paler buff 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Eric Hough](https://www.inaturalist.org/photos/118894118), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/118894118/large.jpg)
+- [Hunter McCall](https://www.inaturalist.org/photos/458582), All rights reserved · [image](https://static.inaturalist.org/photos/458582/large.jpg)
+- [Ryan O'Donnell](https://www.inaturalist.org/photos/9972176), All rights reserved · [image](https://static.inaturalist.org/photos/9972176/large.jpg)
+- [Madison Lutes](https://www.inaturalist.org/observations/399335305), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/733127711/large.jpg)
 
 ## Review
 

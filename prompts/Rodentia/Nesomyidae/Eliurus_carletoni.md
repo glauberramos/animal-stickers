@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw the Ankarana anim
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Martin Mandák](https://www.inaturalist.org/photos/100527728), All rights reserved · [image](https://static.inaturalist.org/photos/100527728/large.jpeg)
 
 ## Review
 

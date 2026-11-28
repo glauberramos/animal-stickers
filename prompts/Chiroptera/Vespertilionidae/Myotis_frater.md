@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the oversized tr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/77082469), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77082469/large.jpeg)
+- [fuchila](https://www.inaturalist.org/photos/50586901), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50586901/large.jpeg)
+- [Rohan Chakravarty](https://www.inaturalist.org/observations/406308112), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/746469781/large.jpg)
+- [Rohit Chakravarty](https://www.inaturalist.org/observations/120349088), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203539488/large.jpeg)
 
 ## Review
 

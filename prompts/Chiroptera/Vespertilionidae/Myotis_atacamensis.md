@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler sandy desert col
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Annia Rodríguez-San Pedro](https://www.inaturalist.org/photos/1529272), All rights reserved · [image](https://static.inaturalist.org/photos/1529272/large.jpg)
+- [Joaquín Ugarte](https://www.inaturalist.org/photos/5049298), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5049298/large.jpg)
+- [Karol Vilches Piñones](https://www.inaturalist.org/photos/3241117), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3241117/large.JPG)
+- [Gonzalo Ossa Gomez](https://www.inaturalist.org/photos/474816), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/474816/large.JPG)
 
 ## Review
 

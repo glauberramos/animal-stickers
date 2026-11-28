@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): greyer, woollier and s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Priscillia Miard](https://www.inaturalist.org/photos/11363471), All rights reserved · [image](https://static.inaturalist.org/photos/11363471/large.jpg)
+- [Nadine Ruppert](https://www.inaturalist.org/observations/8814692), All rights reserved · [image](https://static.inaturalist.org/photos/11840213/large.jpg)
+- [Farhan Adyn](https://www.inaturalist.org/observations/223043674), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/395161338/large.jpeg)
 
 ## Review
 

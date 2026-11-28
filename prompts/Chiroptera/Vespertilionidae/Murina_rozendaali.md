@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more strongly gilded, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Needhi K. Thangasamy](https://www.inaturalist.org/photos/55524117), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55524117/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): cooler grey-brown abov
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Tshulthrim Wildlifer](https://www.inaturalist.org/photos/155145518), All rights reserved · [image](https://static.inaturalist.org/photos/155145518/large.jpeg)
+- [Daniel Branch](https://www.inaturalist.org/observations/255382693), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/457660900/large.jpg)
 
 ## Review
 

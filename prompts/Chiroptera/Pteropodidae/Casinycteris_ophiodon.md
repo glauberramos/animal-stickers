@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and plainer-fac
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ben Schweinhart](https://www.inaturalist.org/photos/8149700), All rights reserved · [image](https://static.inaturalist.org/photos/8149700/large.jpg)
+- [Jakob Fahr](https://www.inaturalist.org/photos/189422), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189422/large.jpg)
+- [anonymous](https://www.inaturalist.org/photos/2875716), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2875716/large.jpeg)
+- [Adeyanju Temidayo Esther](https://www.inaturalist.org/observations/56402766), All rights reserved · [image](https://static.inaturalist.org/photos/89883082/large.jpeg)
 
 ## Review
 

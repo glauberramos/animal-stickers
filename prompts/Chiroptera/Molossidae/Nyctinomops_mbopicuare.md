@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): show a darker, long-wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jeronimo_torresin](https://www.inaturalist.org/photos/724450364), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/724450364/large.jpg)
 
 ## Review
 

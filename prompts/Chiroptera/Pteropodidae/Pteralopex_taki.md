@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): monkey-faced bat is st
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/4945932), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4945932/large.jpg)
 
 ## Review
 

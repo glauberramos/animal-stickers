@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and dark-bodied
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/112149306), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/112149306/large.jpeg)
+- [The Darwin Initiative Centre for Bat Research](https://www.inaturalist.org/photos/25118138), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/25118138/large.jpg)
+- [Yuzefovich Alexander](https://www.inaturalist.org/observations/137228834), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/234321412/large.jpeg)
+- [MakoPisces (Adrian Ng)](https://www.inaturalist.org/observations/357252420), All rights reserved · [image](https://static.inaturalist.org/photos/651568672/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): smaller and darker ove
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jim McClarin](https://www.inaturalist.org/photos/350678754), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/350678754/large.jpg)
+- [edison mamallacta](https://www.inaturalist.org/photos/405901397), All rights reserved · [image](https://static.inaturalist.org/photos/405901397/large.jpeg)
+- [Alisson Fierro-Minda](https://www.inaturalist.org/photos/345726399), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/345726399/large.jpg)
 
 ## Review
 

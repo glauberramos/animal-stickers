@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much paler and more si
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Anton Reiche](https://www.inaturalist.org/photos/168628202), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/168628202/large.jpeg)
+- [giant_eland](https://www.inaturalist.org/observations/260456475), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/467741705/large.jpeg)
+- [Hamza](https://www.inaturalist.org/observations/327912747), All rights reserved · [image](https://static.inaturalist.org/photos/594123498/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a nearly naked, pl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Len deBeer](https://www.inaturalist.org/photos/374391727), All rights reserved · [image](https://static.inaturalist.org/photos/374391727/large.jpeg)
 
 ## Review
 

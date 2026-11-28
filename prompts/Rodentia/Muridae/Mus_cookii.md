@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): cleaner white undersid
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kittipong Chaisiri](https://www.inaturalist.org/photos/50901484), All rights reserved · [image](https://static.inaturalist.org/photos/50901484/large.jpeg)
+- [julien CLAUDE](https://www.inaturalist.org/observations/231738917), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/411642126/large.jpeg)
+- [Chayanan ARAHMKONG](https://www.inaturalist.org/observations/235045157), All rights reserved · [image](https://static.inaturalist.org/photos/417953435/large.jpeg)
 
 ## Review
 

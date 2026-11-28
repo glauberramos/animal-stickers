@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter tail than body
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Donyo Gabriel](https://www.inaturalist.org/photos/579223744), All rights reserved · [image](https://static.inaturalist.org/photos/579223744/large.jpg)
 
 ## Review
 

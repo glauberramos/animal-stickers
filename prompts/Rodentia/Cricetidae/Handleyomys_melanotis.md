@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): black ears are the key
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Venkat Sankar](https://www.inaturalist.org/photos/486148647), All rights reserved · [image](https://static.inaturalist.org/photos/486148647/large.jpeg)
 
 ## Review
 

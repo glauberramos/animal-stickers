@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a grey belly and t
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marco A Rodríguez Segovia](https://www.inaturalist.org/photos/469910726), All rights reserved · [image](https://static.inaturalist.org/photos/469910726/large.jpg)
+- [Charley Hesse](https://www.inaturalist.org/observations/257569174), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/462082360/large.jpeg)
+- [Bitty A. Roy](https://www.inaturalist.org/observations/12889776), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/18715841/large.jpg)
 
 ## Review
 

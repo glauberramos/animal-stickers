@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has larger white climb
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Damon Tighe](https://www.inaturalist.org/photos/32455618), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32455618/large.jpeg)
+- [edison mamallacta](https://www.inaturalist.org/observations/250852603), All rights reserved · [image](https://static.inaturalist.org/photos/448729126/large.jpeg)
+- [augustinbussac](https://www.inaturalist.org/observations/234791853), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/417456526/large.jpeg)
+- [Alex Bentley](https://www.inaturalist.org/observations/168690583), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292381925/large.jpg)
 
 ## Review
 

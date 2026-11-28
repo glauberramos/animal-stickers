@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler sandy western sp
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ombeline_sculfort](https://www.inaturalist.org/photos/652179936), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/652179936/large.jpg)
 
 ## Review
 

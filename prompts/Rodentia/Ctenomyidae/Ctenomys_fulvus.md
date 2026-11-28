@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more uniformly tawny s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lee E. Harding](https://www.inaturalist.org/photos/10034027), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10034027/large.jpg)
+- [David R. Fernández Carvajal](https://www.inaturalist.org/observations/142615373), All rights reserved · [image](https://static.inaturalist.org/photos/244534952/large.jpeg)
+- [Francisco Dávila](https://www.inaturalist.org/observations/141405533), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242243930/large.jpeg)
+- [E. Andrea Chocobar Guerra](https://www.inaturalist.org/observations/54776118), All rights reserved · [image](https://static.inaturalist.org/photos/87179234/large.jpg)
 
 ## Review
 

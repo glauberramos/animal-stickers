@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much larger and heavie
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Elven Remérand](https://www.inaturalist.org/photos/636085876), All rights reserved · [image](https://static.inaturalist.org/photos/636085876/large.jpg)
+- [Jose G. Martinez-Fonseca](https://www.inaturalist.org/photos/488724), All rights reserved · [image](https://static.inaturalist.org/photos/488724/large.jpg)
+- [murcidrea](https://www.inaturalist.org/photos/425017), All rights reserved · [image](https://static.inaturalist.org/photos/425017/large.JPG)
+- [Henrique Morais](https://www.inaturalist.org/photos/120373313), All rights reserved · [image](https://static.inaturalist.org/photos/120373313/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): draw it darker and pla
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/86615429), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/86615429/large.jpeg)
+- [Bruno Mels](https://www.inaturalist.org/observations/106972617), All rights reserved · [image](https://static.inaturalist.org/photos/179821090/large.jpg)
+- [Norbert VERNEAU](https://www.inaturalist.org/observations/214264354), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/378662521/large.jpeg)
 
 ## Review
 

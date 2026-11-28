@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and paler, with
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Sindaco](https://www.inaturalist.org/photos/1537803), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1537803/large.JPG)
+- [András Zboray](https://www.inaturalist.org/photos/9553553), All rights reserved · [image](https://static.inaturalist.org/photos/9553553/large.jpg)
+- [Yael Orgad](https://www.inaturalist.org/photos/227344441), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/227344441/large.jpg)
+- [Haroun Nemouchi](https://www.inaturalist.org/observations/330387940), All rights reserved · [image](https://static.inaturalist.org/photos/599095421/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Malaita tube-nosed fru
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/4945458), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4945458/large.jpeg)
 
 ## Review
 

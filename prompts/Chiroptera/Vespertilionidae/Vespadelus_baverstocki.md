@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler sandy-brown and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sam Gordon](https://www.inaturalist.org/photos/107653367), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/107653367/large.jpg)
+- [Andrew Humpage](https://www.inaturalist.org/observations/156855567), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/271271373/large.jpeg)
+- [Travis Cooper](https://www.inaturalist.org/observations/386480457), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/707629985/large.jpg)
 
 ## Review
 

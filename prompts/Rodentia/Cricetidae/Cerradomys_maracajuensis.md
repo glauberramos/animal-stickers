@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer ochre-orange on
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bárbara Vitorino](https://www.inaturalist.org/photos/123923305), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/123923305/large.jpeg)
+- [thiagosilva-soares](https://www.inaturalist.org/photos/659069861), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/659069861/large.jpg)
+- [Natália Cará](https://www.inaturalist.org/observations/407307456), All rights reserved · [image](https://static.inaturalist.org/photos/748471093/large.jpg)
 
 ## Review
 

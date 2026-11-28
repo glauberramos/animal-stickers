@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler and sandier, wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Melodie Kejr](https://www.inaturalist.org/photos/269579802), All rights reserved · [image](https://static.inaturalist.org/photos/269579802/large.jpeg)
+- [koenbetjes](https://www.inaturalist.org/observations/280827127), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/504399833/large.jpeg)
+- [Simon Musila](https://www.inaturalist.org/observations/360558202), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/657921371/large.jpg)
 
 ## Review
 

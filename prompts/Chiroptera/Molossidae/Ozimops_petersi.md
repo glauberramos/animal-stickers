@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler sandy inland ani
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [John Sear](https://www.inaturalist.org/photos/6162171), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6162171/large.jpeg)
+- [Pete Woodall](https://www.inaturalist.org/photos/178735195), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178735195/large.jpeg)
+- [Antoni Camozzato](https://www.inaturalist.org/observations/351955179), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/642337810/large.jpg)
+- [Oli Aylen](https://www.inaturalist.org/observations/198561890), All rights reserved · [image](https://static.inaturalist.org/photos/350002318/large.jpg)
 
 ## Review
 

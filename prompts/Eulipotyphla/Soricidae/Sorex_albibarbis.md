@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show the eastern form 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dee Baginski](https://www.inaturalist.org/photos/64423419), All rights reserved · [image](https://static.inaturalist.org/photos/64423419/large.jpg)
+- [Logan Baldwin](https://www.inaturalist.org/photos/32021346), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32021346/large.jpg)
+- [hannahdodington](https://www.inaturalist.org/photos/117130077), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/117130077/large.jpg)
+- [seabroom](https://www.inaturalist.org/photos/155915973), All rights reserved · [image](https://static.inaturalist.org/photos/155915973/large.jpg)
 
 ## Review
 

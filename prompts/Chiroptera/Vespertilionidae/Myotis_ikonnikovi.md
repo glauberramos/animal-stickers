@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Ikonnikov's bat is sma
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/158778404), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158778404/large.jpeg)
+- [Andrey Vlasenko](https://www.inaturalist.org/observations/95986316), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/159405758/large.jpeg)
+- [Надежда Гончарова](https://www.inaturalist.org/observations/135629173), All rights reserved · [image](https://static.inaturalist.org/photos/231358139/large.jpeg)
+- [Irina Baeva](https://www.inaturalist.org/observations/251856363), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/450733790/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Hooded Red-sided Oposs
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis Francisco Madriñán](https://www.inaturalist.org/photos/56971770), All rights reserved · [image](https://static.inaturalist.org/photos/56971770/large.jpg)
 
 ## Review
 

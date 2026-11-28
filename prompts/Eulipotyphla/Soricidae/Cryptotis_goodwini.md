@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): bulkier dark shrew wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Elena Isabel](https://www.inaturalist.org/photos/65328451), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65328451/large.jpeg)
+- [Efraín Quiñónez](https://www.inaturalist.org/photos/47502583), All rights reserved · [image](https://static.inaturalist.org/photos/47502583/large.jpg)
+- [Phil Myers](https://www.inaturalist.org/photos/3002748), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3002748/large.jpg)
 
 ## Review
 

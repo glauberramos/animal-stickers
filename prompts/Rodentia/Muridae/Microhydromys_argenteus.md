@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): colder grey with a cle
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/253302), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/253302/large.jpg)
 
 ## Review
 

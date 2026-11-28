@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): brighter golden-orange
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alfredo Gutiérrez](https://www.inaturalist.org/photos/115374255), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/115374255/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/269538899), All rights reserved · [image](https://static.inaturalist.org/photos/484633688/large.jpeg)
 
 ## Review
 

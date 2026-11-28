@@ -35,6 +35,8 @@ Difference from the most similar species (must be shown): darker charcoal-brown 
 ## References
 
 - [Juan Cruzado Cortés](https://www.inaturalist.org/photos/4691057), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4691057/large.jpeg)
+- [Smithsonian Institution, National Museum of Natural History, Department of Vertebrate Zoology, Division of Mammals](https://www.inaturalist.org/photos/19319843), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/19319843/large.jpeg)
+- [Carlos Galindo-Leal](https://www.inaturalist.org/observations/39621810), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/62877514/large.jpeg)
 
 ## Review
 

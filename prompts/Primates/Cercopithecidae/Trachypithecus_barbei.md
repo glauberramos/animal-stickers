@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): overall blacker and le
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chanon Chirachitmichai](https://www.inaturalist.org/photos/465712339), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/465712339/large.jpg)
 
 ## Review
 

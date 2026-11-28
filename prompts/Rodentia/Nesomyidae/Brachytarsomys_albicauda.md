@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a conspicuously wh
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [dennis-mada](https://www.inaturalist.org/photos/7722089), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7722089/large.jpeg)
+- [tomeslice](https://www.inaturalist.org/observations/193784170), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/340457718/large.jpeg)
+- [Joshua S. Ralph](https://www.inaturalist.org/observations/7359310), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9541592/large.jpeg)
+- [Jacob Zinn](https://www.inaturalist.org/observations/224858249), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/398591965/large.jpg)
 
 ## Review
 

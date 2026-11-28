@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much smaller and more 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189390), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189390/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/307292), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307292/large.JPG)
+- [Mathias D'haen](https://www.inaturalist.org/observations/25608701), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/39686607/large.jpg)
 
 ## Review
 

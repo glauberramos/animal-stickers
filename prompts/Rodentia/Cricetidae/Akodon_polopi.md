@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller, greyer, and l
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nicolás García Del Castello](https://www.inaturalist.org/photos/458290609), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/458290609/large.jpg)
+- [Tomás Aguirre Vallés](https://www.inaturalist.org/observations/372089264), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/679893041/large.jpg)
 
 ## Review
 

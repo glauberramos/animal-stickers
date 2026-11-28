@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): much darker overall, n
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Virginia Sumatra](https://www.inaturalist.org/photos/457897195), All rights reserved · [image](https://static.inaturalist.org/photos/457897195/large.jpeg)
 
 ## Review
 

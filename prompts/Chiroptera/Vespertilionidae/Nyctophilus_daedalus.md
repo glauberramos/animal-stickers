@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): much paler sandy-buff 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ryan Francis](https://www.inaturalist.org/photos/730006388), All rights reserved · [image](https://static.inaturalist.org/photos/730006388/large.jpg)
+- [Kim McLachlan](https://www.inaturalist.org/photos/458827676), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/458827676/large.jpeg)
 
 ## Review
 

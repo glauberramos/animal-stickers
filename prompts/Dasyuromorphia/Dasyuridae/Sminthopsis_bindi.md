@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): lacks the bold black s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dan Ashdown](https://www.inaturalist.org/photos/139683732), All rights reserved · [image](https://static.inaturalist.org/photos/139683732/large.jpg)
 
 ## Review
 

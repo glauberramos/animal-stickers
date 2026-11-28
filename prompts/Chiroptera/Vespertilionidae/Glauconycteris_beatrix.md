@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): smaller and finer, wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/355898), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355898/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/observations/8433548), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/11231899/large.jpg)
+- [Jon Hall](https://www.inaturalist.org/observations/5638467), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6976375/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has the conspicuous up
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Angus Mcnab](https://www.inaturalist.org/photos/104447865), All rights reserved · [image](https://static.inaturalist.org/photos/104447865/large.jpg)
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/observations/414257241), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/762579981/large.jpg)
 
 ## Review
 

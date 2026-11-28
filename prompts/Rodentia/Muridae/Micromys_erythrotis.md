@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): redder ears and face, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Skeujam](https://www.inaturalist.org/photos/485085806), All rights reserved · [image](https://static.inaturalist.org/photos/485085806/large.jpg)
+- [红糖Iris](https://www.inaturalist.org/observations/319576131), All rights reserved · [image](https://static.inaturalist.org/photos/577696257/large.jpg)
+- [云鸮](https://www.inaturalist.org/observations/319987731), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/578481711/large.jpg)
 
 ## Review
 

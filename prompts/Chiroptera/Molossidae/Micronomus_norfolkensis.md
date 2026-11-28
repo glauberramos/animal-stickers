@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger-looking and war
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kylie Alicia](https://www.inaturalist.org/photos/257868533), All rights reserved · [image](https://static.inaturalist.org/photos/257868533/large.jpeg)
+- [phylloscopus](https://www.inaturalist.org/observations/284072474), All rights reserved · [image](https://static.inaturalist.org/photos/510484046/large.jpg)
 
 ## Review
 

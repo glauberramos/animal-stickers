@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Ooldea Dunnart has ord
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nathan Johnson](https://www.inaturalist.org/photos/1580418), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1580418/large.jpg)
+- [Antoni Camozzato](https://www.inaturalist.org/observations/194270817), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341438166/large.jpeg)
+- [womby](https://www.inaturalist.org/observations/328721861), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/595731251/large.jpg)
+- [aidenholmes](https://www.inaturalist.org/observations/359420904), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/655773182/large.jpg)
 
 ## Review
 

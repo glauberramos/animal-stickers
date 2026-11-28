@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more elongated and rat
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Weymann](https://www.inaturalist.org/photos/49855240), All rights reserved · [image](https://static.inaturalist.org/photos/49855240/large.jpg)
 
 ## Review
 

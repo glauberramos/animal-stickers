@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): broader, blunter muzzl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/77081787), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77081787/large.jpeg)
+- [張恒嘉](https://www.inaturalist.org/photos/28621852), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28621852/large.jpeg)
+- [Yin-ju Yang](https://www.inaturalist.org/observations/35557074), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56078718/large.jpeg)
+- [黃正擁](https://www.inaturalist.org/observations/233905398), All rights reserved · [image](https://static.inaturalist.org/photos/415752633/large.jpeg)
 
 ## Review
 

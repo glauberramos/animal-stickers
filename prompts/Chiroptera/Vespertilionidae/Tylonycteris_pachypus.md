@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Darwin Initiative Centre for Bat Research](https://www.inaturalist.org/photos/20231142), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20231142/large.jpg)
+- [中国物种信息系统（CSIS）](https://www.inaturalist.org/photos/20231184), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20231184/large.jpg)
+- [Phil Myers](https://www.inaturalist.org/photos/20231185), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20231185/large.jpg)
+- [Mark Schellekens](https://www.inaturalist.org/observations/20999761), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32432904/large.jpeg)
 
 ## Review
 

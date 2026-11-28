@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): stockier and darker, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Beryl Wilson Hartmann](https://www.inaturalist.org/photos/6595812), All rights reserved · [image](https://static.inaturalist.org/photos/6595812/large.jpg)
+- [Marietjie Oosthuizen](https://www.inaturalist.org/observations/148821185), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/256349595/large.jpg)
+- [Victoria Roetger](https://www.inaturalist.org/observations/200198112), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/353164945/large.jpeg)
 
 ## Review
 

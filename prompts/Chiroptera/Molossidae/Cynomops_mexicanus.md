@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): ears are separate and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/1338126), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1338126/large.JPG)
+- [David Josue Mejia Quintanilla](https://www.inaturalist.org/observations/17842456), All rights reserved · [image](https://static.inaturalist.org/photos/27235313/large.jpeg)
+- [Nancy L-Castellano](https://www.inaturalist.org/observations/180388448), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314212286/large.jpg)
+- [Jose G. Martinez-Fonseca](https://www.inaturalist.org/observations/3178710), All rights reserved · [image](https://static.inaturalist.org/photos/3676564/large.jpg)
 
 ## Review
 

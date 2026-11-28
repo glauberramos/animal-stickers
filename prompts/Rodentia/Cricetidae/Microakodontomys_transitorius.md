@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter, less exaggera
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Emanuelle Marques](https://www.inaturalist.org/photos/504809912), All rights reserved · [image](https://static.inaturalist.org/photos/504809912/large.jpg)
 
 ## Review
 

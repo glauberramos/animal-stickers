@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks tube-shaped nost
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Desita Dyah D A Kusumaningrum](https://www.inaturalist.org/photos/321285271), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/321285271/large.jpg)
+- [Farhan Adyn](https://www.inaturalist.org/photos/321829681), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/321829681/large.jpeg)
+- [Pian](https://www.inaturalist.org/observations/231590261), All rights reserved · [image](https://static.inaturalist.org/photos/411347590/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/observations/383331345), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/701568389/large.jpg)
 
 ## Review
 

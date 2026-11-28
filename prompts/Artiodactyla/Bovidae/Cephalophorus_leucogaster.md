@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a broad white be
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [thierry_aebischer_chinko](https://www.inaturalist.org/photos/115357445), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/115357445/large.jpeg)
+- [Phil Myers](https://www.inaturalist.org/photos/11697799), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/11697799/large.jpg)
+- [Gwili Gibbon](https://www.inaturalist.org/photos/335874065), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/335874065/large.jpg)
+- [Xavier Rufray](https://www.inaturalist.org/photos/241970309), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/241970309/large.jpeg)
 
 ## Review
 

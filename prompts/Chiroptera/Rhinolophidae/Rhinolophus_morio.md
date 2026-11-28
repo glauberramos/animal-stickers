@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and less massi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul Carter](https://www.inaturalist.org/photos/402839291), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/402839291/large.jpg)
 
 ## Review
 

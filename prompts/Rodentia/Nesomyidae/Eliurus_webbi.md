@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and darker, wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [John Sullivan](https://www.inaturalist.org/photos/403492), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/403492/large.jpg)
+- [zbwildlife](https://www.inaturalist.org/observations/396309834), All rights reserved · [image](https://static.inaturalist.org/photos/726785992/large.jpg)
 
 ## Review
 

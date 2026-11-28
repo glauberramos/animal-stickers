@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Cape York melomys is w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isaac Clarey](https://www.inaturalist.org/photos/116937311), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/116937311/large.jpg)
+- [Braden McDonald](https://www.inaturalist.org/photos/409237659), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/409237659/large.jpeg)
+- [Bryn Pickering](https://www.inaturalist.org/photos/243462665), All rights reserved · [image](https://static.inaturalist.org/photos/243462665/large.jpg)
+- [David White](https://www.inaturalist.org/photos/152799755), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/152799755/large.jpeg)
 
 ## Review
 

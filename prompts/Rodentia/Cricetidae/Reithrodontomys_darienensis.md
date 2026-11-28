@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger-looking and dar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [loes roos](https://www.inaturalist.org/photos/253073207), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/253073207/large.jpeg)
 
 ## Review
 

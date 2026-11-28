@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Un Colombiano en Colombia acosando a la fauna Colombiana, llamen a la policía.](https://www.inaturalist.org/photos/717140200), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/717140200/large.jpg)
+- [Fundacion ProAves](https://www.inaturalist.org/photos/405085986), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/405085986/large.jpeg)
+- [Jorge L. Peña](https://www.inaturalist.org/photos/223439932), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223439932/large.jpg)
+- [Daniel Palacios López](https://www.inaturalist.org/photos/345812006), All rights reserved · [image](https://static.inaturalist.org/photos/345812006/large.jpeg)
 
 ## Review
 

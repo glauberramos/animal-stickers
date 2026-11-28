@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has small separate cre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [taiyeadeyanju](https://www.inaturalist.org/photos/10490220), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10490220/large.jpeg)
 
 ## Review
 

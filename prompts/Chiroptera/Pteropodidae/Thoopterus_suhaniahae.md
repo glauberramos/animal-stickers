@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler grey-brown and l
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Royle Safaris](https://www.inaturalist.org/photos/701567800), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/701567800/large.jpg)
 
 ## Review
 

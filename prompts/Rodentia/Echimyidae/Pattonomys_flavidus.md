@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): yellow speckled tree r
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Gianco Angelozzi-Blanco](https://www.inaturalist.org/photos/169101944), All rights reserved · [image](https://static.inaturalist.org/photos/169101944/large.jpeg)
 
 ## Review
 

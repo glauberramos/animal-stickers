@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and more robust
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Debbie Baker](https://www.inaturalist.org/photos/6532480), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6532480/large.jpeg)
+- [Daniel Aurelio Reyes](https://www.inaturalist.org/photos/490856758), All rights reserved · [image](https://static.inaturalist.org/photos/490856758/large.jpeg)
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/749793205), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/749793205/large.jpg)
+- [Richard Hebdon](https://www.inaturalist.org/observations/393623743), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/721505860/large.jpg)
 
 ## Review
 

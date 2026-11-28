@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and yellower, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [eMammal](https://www.inaturalist.org/photos/59586252), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59586252/large.jpg)
+- [Smithsonian Wild](https://www.inaturalist.org/photos/129774), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129774/large.jpg)
+- [Katy Tanis](https://www.inaturalist.org/photos/138898735), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/138898735/large.jpeg)
+- [Pasya Ramadhani](https://www.inaturalist.org/photos/122524997), All rights reserved · [image](https://static.inaturalist.org/photos/122524997/large.jpeg)
 
 ## Review
 

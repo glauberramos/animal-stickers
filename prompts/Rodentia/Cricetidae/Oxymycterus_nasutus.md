@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): snout is much longer a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ramiro Pereira Garbero](https://www.inaturalist.org/photos/75648084), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/75648084/large.jpg)
+- [amandapmarcon](https://www.inaturalist.org/observations/297585013), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/535946639/large.jpg)
+- [Álex Henrique](https://www.inaturalist.org/observations/393029711), All rights reserved · [image](https://static.inaturalist.org/photos/720346503/large.jpg)
+- [Liliani Tiepolo](https://www.inaturalist.org/observations/150703084), All rights reserved · [image](https://static.inaturalist.org/photos/259911863/large.jpg)
 
 ## Review
 

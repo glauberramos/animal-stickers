@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): whiter ground colour w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jqrichmond](https://www.inaturalist.org/photos/84481243), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/84481243/large.jpg)
+- [fanieventer](https://www.inaturalist.org/photos/346633798), All rights reserved · [image](https://static.inaturalist.org/photos/346633798/large.jpg)
+- [Jackson Frost](https://www.inaturalist.org/observations/372382837), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/680455577/large.jpg)
 
 ## Review
 

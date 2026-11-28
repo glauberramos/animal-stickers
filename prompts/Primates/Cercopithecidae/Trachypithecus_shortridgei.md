@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): overall darker and smo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daderot](https://www.inaturalist.org/photos/366435374), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366435374/large.jpeg)
+- [渔喵](https://www.inaturalist.org/observations/368263961), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672604742/large.jpg)
 
 ## Review
 

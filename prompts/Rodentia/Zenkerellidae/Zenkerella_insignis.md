@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): lacks the broad furry 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dolapo Adejumo](https://www.inaturalist.org/photos/56643840), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56643840/large.jpeg)
 
 ## Review
 

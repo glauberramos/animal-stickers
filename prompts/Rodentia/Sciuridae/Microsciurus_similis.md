@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): far smaller, darker ol
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [basidio-subbedhunter](https://www.inaturalist.org/photos/454665422), All rights reserved · [image](https://static.inaturalist.org/photos/454665422/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/photos/334096618), All rights reserved · [image](https://static.inaturalist.org/photos/334096618/large.jpeg)
+- [Nick Moore](https://www.inaturalist.org/observations/91688677), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/151700959/large.jpg)
+- [Jaro Schacht](https://www.inaturalist.org/observations/203720196), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359978493/large.jpg)
 
 ## Review
 

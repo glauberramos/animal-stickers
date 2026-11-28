@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a much longer mous
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rogério Machado](https://www.inaturalist.org/photos/31170068), All rights reserved · [image](https://static.inaturalist.org/photos/31170068/large.jpg)
 
 ## Review
 

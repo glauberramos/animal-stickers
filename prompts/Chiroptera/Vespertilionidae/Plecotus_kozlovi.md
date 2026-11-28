@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): much paler sandy deser
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Balazs Buzas](https://www.inaturalist.org/photos/693318154), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/693318154/large.jpg)
+- [macgarrigle_](https://www.inaturalist.org/observations/388471281), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/711483521/large.jpg)
 
 ## Review
 

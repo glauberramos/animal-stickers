@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw as a dark, short-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [fvelandia](https://www.inaturalist.org/photos/14570077), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/14570077/large.jpeg)
+- [Jorge Emmanuel Escobar](https://www.inaturalist.org/photos/4921076), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4921076/large.jpg)
+- [dprieto](https://www.inaturalist.org/photos/189914464), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189914464/large.jpeg)
+- [Andrea Riveros Capera](https://www.inaturalist.org/photos/448230107), All rights reserved · [image](https://static.inaturalist.org/photos/448230107/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show the yellow-orange
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [管牧山](https://www.inaturalist.org/photos/691253737), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/691253737/large.jpg)
+- [科学出版社](https://www.inaturalist.org/photos/220084), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/220084/large.jpg)
+- [pfaucher](https://www.inaturalist.org/photos/27635742), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/27635742/large.jpeg)
+- [leekelai](https://www.inaturalist.org/observations/292081251), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/525532595/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has conspicuous ear tu
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Melisa Qonita](https://www.inaturalist.org/photos/598167153), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/598167153/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/photos/283579463), All rights reserved · [image](https://static.inaturalist.org/photos/283579463/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/photos/314922364), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314922364/large.jpg)
+- [Alexandra FOSTER](https://www.inaturalist.org/observations/324447903), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/587241035/large.jpg)
 
 ## Review
 

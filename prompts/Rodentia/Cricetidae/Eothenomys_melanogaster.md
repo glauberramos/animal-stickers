@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a much darker soot
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [張恒嘉](https://www.inaturalist.org/photos/28924811), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28924811/large.jpg)
+- [ph_hsu](https://www.inaturalist.org/observations/370689650), All rights reserved · [image](https://static.inaturalist.org/photos/677213540/large.jpg)
+- [Yin-ju Yang](https://www.inaturalist.org/observations/195933911), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/344829000/large.jpg)
 
 ## Review
 

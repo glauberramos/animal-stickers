@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has broad ears connect
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189367), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189367/large.jpg)
+- [Adeyanju Temidayo Esther](https://www.inaturalist.org/observations/65465482), All rights reserved · [image](https://static.inaturalist.org/photos/105376273/large.jpeg)
+- [Natalie Weber](https://www.inaturalist.org/observations/71032223), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/115579442/large.jpeg)
+- [Vincent Romera](https://www.inaturalist.org/observations/80412761), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/131790926/large.jpg)
 
 ## Review
 

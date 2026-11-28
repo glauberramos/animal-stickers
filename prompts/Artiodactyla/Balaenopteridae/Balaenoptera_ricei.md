@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): externally very simila
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [National Oceanic and Atmospheric Association (NOAA)](https://www.inaturalist.org/photos/186711589), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186711589/large.jpg)
+- [NOAA Fish Southeast](https://www.inaturalist.org/photos/186711584), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186711584/large.jpg)
+- [NOAA Fisheries](https://www.inaturalist.org/photos/186711594), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186711594/large.jpg)
+- [National Marine Fisheries Service Southeast Fisheries Science Center](https://www.inaturalist.org/photos/186711598), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186711598/large.png)
 
 ## Review
 

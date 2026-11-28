@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and browner wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alex Rebelo](https://www.inaturalist.org/photos/462854480), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/462854480/large.jpeg)
+- [demos7](https://www.inaturalist.org/photos/427169190), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/427169190/large.jpeg)
 
 ## Review
 

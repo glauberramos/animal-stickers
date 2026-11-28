@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): stockier and warmer or
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/109567314), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/109567314/large.jpeg)
+- [Mateusz Ciechanowski](https://www.inaturalist.org/observations/370196019), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/676279285/large.jpg)
 
 ## Review
 

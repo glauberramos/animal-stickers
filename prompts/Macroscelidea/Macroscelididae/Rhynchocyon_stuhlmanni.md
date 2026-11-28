@@ -34,7 +34,12 @@ Difference from the most similar species (must be shown): tail has a bold white 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [li17kw](https://www.inaturalist.org/photos/560542663), All rights reserved · [image](https://static.inaturalist.org/photos/560542663/large.jpg)
+- [Osborn, Henry Fairfield, 1857-1935;
+
+American Museum of Natural History](https://www.inaturalist.org/photos/450592543), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/450592543/large.jpg)
+- [Azcolvin429](https://www.inaturalist.org/photos/450697674), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/450697674/large.png)
+- [David Roche](https://www.inaturalist.org/observations/303390422), All rights reserved · [image](https://static.inaturalist.org/photos/546813373/large.jpg)
 
 ## Review
 

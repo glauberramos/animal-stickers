@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and neater-bod
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/274105), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/274105/large.jpg)
 
 ## Review
 

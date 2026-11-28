@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and more sooty 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/242684927), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242684927/large.jpg)
+- [Lilia-Meike Richter Guérin](https://www.inaturalist.org/observations/340670313), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620019899/large.jpg)
+- [JDLS](https://www.inaturalist.org/observations/197264654), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347390326/large.jpg)
 
 ## Review
 

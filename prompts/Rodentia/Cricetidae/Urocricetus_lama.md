@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler sandy-grey overa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Royle Safaris](https://www.inaturalist.org/observations/363944360), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/664372625/large.jpg)
 
 ## Review
 

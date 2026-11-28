@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and more unifor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [RATSIMANADINO Jonhson William Clovis](https://www.inaturalist.org/photos/4607178), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4607178/large.jpg)
+- [Andrianiaina Angelo](https://www.inaturalist.org/photos/214510094), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/214510094/large.jpeg)
+- [Royle Safaris](https://www.inaturalist.org/observations/171213482), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/297072491/large.jpeg)
+- [James Lefebvre](https://www.inaturalist.org/observations/325906046), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/590150955/large.jpg)
 
 ## Review
 

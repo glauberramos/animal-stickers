@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Maggie Taylor's Roundl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/258866), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258866/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/observations/226449201), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/401579471/large.jpeg)
+- [Mehd Halaouate](https://www.inaturalist.org/observations/229422034), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/407238108/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/184077674), All rights reserved · [image](https://static.inaturalist.org/photos/321262980/large.jpeg)
 
 ## Review
 

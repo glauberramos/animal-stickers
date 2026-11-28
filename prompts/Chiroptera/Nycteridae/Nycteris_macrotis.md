@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger-looking head an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189389), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189389/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/photos/59531263), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59531263/large.jpeg)
+- [evameurs](https://www.inaturalist.org/observations/715064), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/898606/large.JPG)
+- [jjean_del](https://www.inaturalist.org/observations/2485224), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2787944/large.JPG)
 
 ## Review
 

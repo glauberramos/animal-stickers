@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): slightly stockier Ande
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Diego Torres Arboleda](https://www.inaturalist.org/photos/567736), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/567736/large.jpg)
+- [luis arturo baldez ramirez](https://www.inaturalist.org/observations/199891980), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/352575918/large.jpeg)
 
 ## Review
 

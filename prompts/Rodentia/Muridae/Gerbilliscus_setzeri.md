@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler Namib desert ani
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kyle Finn](https://www.inaturalist.org/photos/152714340), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/152714340/large.jpeg)
+- [ivanparr](https://www.inaturalist.org/observations/323756585), All rights reserved · [image](https://static.inaturalist.org/photos/585868747/large.jpg)
 
 ## Review
 

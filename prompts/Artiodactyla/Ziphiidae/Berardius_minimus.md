@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller-looking a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Katrin Schmidt](https://www.inaturalist.org/photos/533107502), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/533107502/large.jpg)
+- [Dane McDermott](https://www.inaturalist.org/observations/284452936), All rights reserved · [image](https://static.inaturalist.org/photos/511211911/large.jpg)
+- [あるたるふ](https://www.inaturalist.org/observations/395888689), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725946450/large.jpg)
+- [ヒヨのすり](https://www.inaturalist.org/observations/414876532), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/763835974/large.jpg)
 
 ## Review
 

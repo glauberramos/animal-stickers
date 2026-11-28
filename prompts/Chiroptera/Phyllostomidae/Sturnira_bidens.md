@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): show only one central 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Diego Torres Arboleda](https://www.inaturalist.org/photos/416454), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/416454/large.JPG)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/190069245), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/333114961/large.jpeg)
 
 ## Review
 

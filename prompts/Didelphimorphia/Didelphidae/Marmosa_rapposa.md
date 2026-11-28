@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more fox-red and orang
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rich Hoyer](https://www.inaturalist.org/photos/308260321), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/308260321/large.jpeg)
+- [Ben Schweinhart](https://www.inaturalist.org/observations/217803795), All rights reserved · [image](https://static.inaturalist.org/photos/385336079/large.jpg)
 
 ## Review
 

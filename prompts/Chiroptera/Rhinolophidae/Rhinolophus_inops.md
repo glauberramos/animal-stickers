@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger, darker, and br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [chanespinel](https://www.inaturalist.org/photos/170286625), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/170286625/large.jpg)
 
 ## Review
 

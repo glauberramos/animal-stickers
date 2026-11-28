@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): flatter head, ears con
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rich Hoyer](https://www.inaturalist.org/photos/13141467), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13141467/large.jpg)
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/91557827), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/91557827/large.jpg)
+- [Nicolás Pelegrin](https://www.inaturalist.org/observations/100946786), All rights reserved · [image](https://static.inaturalist.org/photos/168532987/large.jpeg)
+- [Alexander Lees](https://www.inaturalist.org/observations/263968719), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/474307670/large.jpg)
 
 ## Review
 

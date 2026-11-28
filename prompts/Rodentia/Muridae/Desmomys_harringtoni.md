@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and shaggier, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [markus lilje](https://www.inaturalist.org/photos/8397008), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8397008/large.jpg)
+- [wouterteunissen](https://www.inaturalist.org/photos/67944735), All rights reserved · [image](https://static.inaturalist.org/photos/67944735/large.jpeg)
 
 ## Review
 

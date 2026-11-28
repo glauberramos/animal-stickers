@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and duller grey
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [adrianomaciel](https://www.inaturalist.org/photos/477976309), All rights reserved · [image](https://static.inaturalist.org/photos/477976309/large.jpeg)
 
 ## Review
 

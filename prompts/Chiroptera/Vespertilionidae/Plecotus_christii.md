@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much paler sandy-grey 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bruce  Thomson](https://www.inaturalist.org/photos/322333), All rights reserved · [image](https://static.inaturalist.org/photos/322333/large.jpg)
+- [itay berger](https://www.inaturalist.org/observations/200892825), All rights reserved · [image](https://static.inaturalist.org/photos/354573594/large.jpeg)
+- [antoine-reboul](https://www.inaturalist.org/observations/181736330), All rights reserved · [image](https://static.inaturalist.org/photos/316720069/large.jpg)
+- [paul_doniol-valcroze](https://www.inaturalist.org/observations/177395865), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/308523551/large.jpg)
 
 ## Review
 

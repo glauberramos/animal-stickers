@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and more powerf
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/183748925), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/183748925/large.jpeg)
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/observations/232624995), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/413306126/large.jpeg)
 
 ## Review
 

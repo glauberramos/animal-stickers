@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Spurrell's woolly bat 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/355913), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355913/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/photos/273547), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/273547/large.jpg)
 
 ## Review
 

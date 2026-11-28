@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler and sandier Nort
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [BEKKOUCHE Abdelkader](https://www.inaturalist.org/photos/449306814), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/449306814/large.jpeg)
 
 ## Review
 

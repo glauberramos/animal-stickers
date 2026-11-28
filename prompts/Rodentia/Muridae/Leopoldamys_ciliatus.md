@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker mountain rat wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Matt Brady](https://www.inaturalist.org/photos/15367320), All rights reserved · [image](https://static.inaturalist.org/photos/15367320/large.jpg)
 
 ## Review
 

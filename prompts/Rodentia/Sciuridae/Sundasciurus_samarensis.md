@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more muted olive-brown
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stefanie De Win](https://www.inaturalist.org/photos/189180910), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189180910/large.jpeg)
+- [Königl. Zoologisches und Anthropologisch-Ethnographisches Museum zu Dresden (Germany); Meyer, Adolf Bernhard](https://www.inaturalist.org/photos/141366629), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/141366629/large.jpg)
 
 ## Review
 

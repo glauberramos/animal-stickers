@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger and more chestn
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mlanguy](https://www.inaturalist.org/photos/108594607), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/108594607/large.jpeg)
+- [Biodiversity Heritage Library](https://www.inaturalist.org/photos/56832726), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56832726/large.jpg)
+- [ChimpAndSee](https://www.inaturalist.org/observations/301368955), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/543038111/large.jpg)
 
 ## Review
 

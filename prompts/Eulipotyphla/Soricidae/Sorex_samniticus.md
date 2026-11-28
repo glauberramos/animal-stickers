@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): less strongly three-to
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chiara Paniccia](https://www.inaturalist.org/photos/9155589), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/9155589/large.jpeg)
+- [Giacomo Bruni](https://www.inaturalist.org/observations/287699254), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/517310649/large.jpg)
 
 ## Review
 

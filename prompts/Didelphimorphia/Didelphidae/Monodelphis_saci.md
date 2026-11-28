@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller, with warmer o
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [adrianomaciel](https://www.inaturalist.org/photos/161343090), All rights reserved · [image](https://static.inaturalist.org/photos/161343090/large.jpeg)
+- [Mateus Gabriel](https://www.inaturalist.org/photos/174745060), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/174745060/large.jpeg)
 
 ## Review
 

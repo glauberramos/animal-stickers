@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): bare reddish face and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marllus Rafael Almeida](https://www.inaturalist.org/photos/133038320), All rights reserved · [image](https://static.inaturalist.org/photos/133038320/large.jpg)
+- [Kenny Uéslei](https://www.inaturalist.org/observations/263053700), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/472501115/large.jpeg)
+- [Maíra Santos](https://www.inaturalist.org/observations/109862080), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/185239972/large.jpg)
+- [Rio Muru Project](https://www.inaturalist.org/observations/329110993), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/596499285/large.jpg)
 
 ## Review
 

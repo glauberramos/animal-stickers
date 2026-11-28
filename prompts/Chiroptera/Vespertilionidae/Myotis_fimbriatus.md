@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller, with a clear 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [fuchila](https://www.inaturalist.org/photos/80051281), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/80051281/large.jpeg)
+- [張恒嘉](https://www.inaturalist.org/observations/93589378), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/155135201/large.jpg)
 
 ## Review
 

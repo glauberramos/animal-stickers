@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and paler, wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Susan Myers](https://www.inaturalist.org/photos/58048267), All rights reserved · [image](https://static.inaturalist.org/photos/58048267/large.jpg)
+- [Liewwk WK](https://www.inaturalist.org/observations/180364468), All rights reserved · [image](https://static.inaturalist.org/photos/314163617/large.jpg)
 
 ## Review
 

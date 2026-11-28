@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): longer narrower muzzle
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marco A Rodríguez Segovia](https://www.inaturalist.org/photos/534720250), All rights reserved · [image](https://static.inaturalist.org/photos/534720250/large.jpg)
 
 ## Review
 

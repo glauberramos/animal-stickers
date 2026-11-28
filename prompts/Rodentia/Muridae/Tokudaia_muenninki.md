@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): bristly spiny coat, ch
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [orthoptera-jp](https://www.inaturalist.org/photos/326890920), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/326890920/large.jpg)
+- [中森大地](https://www.inaturalist.org/observations/331077580), All rights reserved · [image](https://static.inaturalist.org/photos/600518564/large.jpg)
+- [patrickkuhn](https://www.inaturalist.org/observations/333427454), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/605333274/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger bonneted head w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [uriotsylvain](https://www.inaturalist.org/photos/431548830), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/431548830/large.jpg)
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/91534467), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/91534467/large.jpg)
+- [marcheloi](https://www.inaturalist.org/photos/53829538), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/53829538/large.jpg)
+- [Sébastien SANT](https://www.inaturalist.org/observations/66760179), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/107694889/large.jpeg)
 
 ## Review
 

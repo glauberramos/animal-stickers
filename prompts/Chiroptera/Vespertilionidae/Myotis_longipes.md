@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker belly and more 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203539401), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203539401/large.jpeg)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/253987360), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/454850463/large.jpeg)
 
 ## Review
 

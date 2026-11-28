@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much smaller, with ove
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Patty Ruback](https://www.inaturalist.org/photos/663837), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/663837/large.jpg)
+- [leuli](https://www.inaturalist.org/photos/248611375), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/248611375/large.jpeg)
+- [rachaelcooboh](https://www.inaturalist.org/photos/5952359), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5952359/large.jpg)
 
 ## Review
 

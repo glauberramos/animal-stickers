@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler desert-sandy abo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mehdi-sadak](https://www.inaturalist.org/photos/568285099), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/568285099/large.jpg)
+- [Natalia Rojas-Estevez](https://www.inaturalist.org/observations/205489202), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/363348662/large.jpeg)
+- [mfranzen](https://www.inaturalist.org/observations/319029841), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/576653173/large.jpg)
+- [bertogcliment](https://www.inaturalist.org/observations/312426279), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/564081709/large.jpg)
 
 ## Review
 

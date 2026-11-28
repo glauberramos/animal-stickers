@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a broader, flatter
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pete Woodall](https://www.inaturalist.org/photos/178734673), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178734673/large.jpeg)
+- [Trish Sloan](https://www.inaturalist.org/observations/116499792), All rights reserved · [image](https://static.inaturalist.org/photos/196659357/large.jpeg)
+- [Angus Dempster](https://www.inaturalist.org/observations/348663973), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/635923410/large.jpg)
+- [stegaceratops](https://www.inaturalist.org/observations/116392405), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/196471670/large.jpeg)
 
 ## Review
 

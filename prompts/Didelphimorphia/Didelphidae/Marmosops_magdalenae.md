@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Marmosops magdalenae i
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis C. Natural travel](https://www.inaturalist.org/photos/141494276), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/141494276/large.jpg)
 
 ## Review
 

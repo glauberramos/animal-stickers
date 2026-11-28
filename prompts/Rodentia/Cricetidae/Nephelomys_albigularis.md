@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a clearer whitis
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/50840228), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/50840228/large.jpeg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/150380218), All rights reserved · [image](https://static.inaturalist.org/photos/259291586/large.jpg)
+- [zbwildlife](https://www.inaturalist.org/observations/336723020), All rights reserved · [image](https://static.inaturalist.org/photos/611960201/large.jpg)
+- [JUAN CAMILO MONTOYA DIAZ](https://www.inaturalist.org/observations/109865260), All rights reserved · [image](https://static.inaturalist.org/photos/185245347/large.jpeg)
 
 ## Review
 

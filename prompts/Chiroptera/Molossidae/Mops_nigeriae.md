@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and heavier-loo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/355836), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355836/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/306984), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/306984/large.JPG)
+- [Helen Taylor-Boyd](https://www.inaturalist.org/observations/2641412), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2963542/large.JPG)
+- [Clare Mateke](https://www.inaturalist.org/observations/3341743), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3859013/large.JPG)
 
 ## Review
 

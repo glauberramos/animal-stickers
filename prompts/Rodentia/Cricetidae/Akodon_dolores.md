@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler sandy-grey and s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [msantillan](https://www.inaturalist.org/photos/259836169), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259836169/large.jpeg)
 
 ## Review
 

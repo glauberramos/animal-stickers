@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has bright yellow hand
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [juanrivasflorez](https://www.inaturalist.org/photos/198202589), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/198202589/large.jpg)
+- [Jônatas M. Lima](https://www.inaturalist.org/photos/109865464), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/109865464/large.jpeg)
+- [David](https://www.inaturalist.org/photos/46953068), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/46953068/large.jpg)
+- [dtwilliams](https://www.inaturalist.org/observations/391463466), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/717298851/large.jpg)
 
 ## Review
 

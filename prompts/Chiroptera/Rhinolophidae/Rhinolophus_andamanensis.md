@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Homfray's Horseshoe Ba
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/452368750), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/452368750/large.jpeg)
 
 ## Review
 

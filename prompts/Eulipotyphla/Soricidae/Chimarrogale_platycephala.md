@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): flatter broader head, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ymmus](https://www.inaturalist.org/photos/264789082), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/264789082/large.jpeg)
+- [masaki_ishihara](https://www.inaturalist.org/photos/120265003), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/120265003/large.jpg)
 
 ## Review
 

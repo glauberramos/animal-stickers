@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a sharp dasyurid s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [timrudman](https://www.inaturalist.org/photos/233474993), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/233474993/large.jpg)
+- [lucas_burden_](https://www.inaturalist.org/photos/424313172), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/424313172/large.jpeg)
+- [kenty_8881](https://www.inaturalist.org/photos/617381838), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/617381838/large.jpg)
+- [Owen Lishmund](https://www.inaturalist.org/observations/231132556), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/410473399/large.jpg)
 
 ## Review
 

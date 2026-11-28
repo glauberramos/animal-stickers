@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): slimmer and longer-leg
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Enriko Yb](https://www.inaturalist.org/photos/715060052), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/715060052/large.jpg)
+- [Naturevolution](https://www.inaturalist.org/photos/661287767), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/661287767/large.jpg)
+- [A.B. Meyer](https://www.inaturalist.org/photos/4258143), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4258143/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): externally very close,
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [batworker](https://www.inaturalist.org/photos/52434748), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52434748/large.jpeg)
+- [Федор Кондрачук](https://www.inaturalist.org/photos/277405002), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/277405002/large.jpg)
+- [Tigran Hayrapetyan](https://www.inaturalist.org/photos/50616706), All rights reserved · [image](https://static.inaturalist.org/photos/50616706/large.jpeg)
+- [Maxim S](https://www.inaturalist.org/observations/174239175), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/302682297/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker and greyer-brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [littlebrownskink](https://www.inaturalist.org/photos/263477149), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/263477149/large.jpg)
+- [Colour Blind Flora Enthusiast](https://www.inaturalist.org/observations/372156005), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/680026859/large.jpg)
 
 ## Review
 

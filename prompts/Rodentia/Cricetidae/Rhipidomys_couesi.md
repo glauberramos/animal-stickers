@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): less massive feet and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zak](https://www.inaturalist.org/photos/29799143), All rights reserved · [image](https://static.inaturalist.org/photos/29799143/large.jpeg)
+- [Rainer Deo](https://www.inaturalist.org/photos/29271556), All rights reserved · [image](https://static.inaturalist.org/photos/29271556/large.jpeg)
+- [Saifudeen Muhammad](https://www.inaturalist.org/observations/377918060), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/691105311/large.jpg)
 
 ## Review
 

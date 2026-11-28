@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker, sootier and le
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Dragonfyre](https://www.inaturalist.org/photos/259836079), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259836079/large.jpeg)
+- [Simon Musila](https://www.inaturalist.org/observations/199170804), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/351195616/large.jpg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190609958), All rights reserved · [image](https://static.inaturalist.org/photos/334184821/large.jpeg)
+- [Zarek Cockar](https://www.inaturalist.org/observations/95530846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158607225/large.jpeg)
 
 ## Review
 

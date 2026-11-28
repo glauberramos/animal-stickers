@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): pygmy fruit bat lacks 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Oscar Johnson](https://www.inaturalist.org/photos/15517025), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/15517025/large.jpg)
+- [Paul Carter](https://www.inaturalist.org/observations/140221320), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/239994496/large.jpg)
+- [farras](https://www.inaturalist.org/observations/336232709), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/610963220/large.jpg)
 
 ## Review
 

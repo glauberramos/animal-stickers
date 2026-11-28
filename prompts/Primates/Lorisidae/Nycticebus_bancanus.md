@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and warmer red
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [skeep denny](https://www.inaturalist.org/photos/319827422), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/319827422/large.jpg)
+- [Mohit Nanwani](https://www.inaturalist.org/observations/401596392), All rights reserved · [image](https://static.inaturalist.org/photos/737114914/large.jpg)
+- [KELVIN NATHAN NICHOLAS](https://www.inaturalist.org/observations/349918585), All rights reserved · [image](https://static.inaturalist.org/photos/638890070/large.jpg)
+- [fajri 02](https://www.inaturalist.org/observations/346784469), All rights reserved · [image](https://static.inaturalist.org/photos/632191030/large.jpg)
 
 ## Review
 

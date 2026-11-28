@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker olive-brown and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Colin Ralston](https://www.inaturalist.org/photos/18561062), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/18561062/large.jpeg)
+- [johanbaard](https://www.inaturalist.org/photos/15128810), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/15128810/large.jpg)
+- [Fred Berrington](https://www.inaturalist.org/observations/66569333), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/107343214/large.jpeg)
 
 ## Review
 

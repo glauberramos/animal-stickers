@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has noticeably larger,
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bryan D Hughes](https://www.inaturalist.org/photos/255950173), All rights reserved · [image](https://static.inaturalist.org/photos/255950173/large.png)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer yellow-ochre wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Arthur Toledo R. C. França](https://www.inaturalist.org/photos/581434226), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/581434226/large.jpg)
+- [Luiz Alberto Santos](https://www.inaturalist.org/photos/591724435), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/591724435/large.jpg)
+- [nathanfernandes](https://www.inaturalist.org/photos/392452377), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/392452377/large.jpeg)
+- [a_f_r](https://www.inaturalist.org/observations/100008154), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/166849100/large.jpeg)
 
 ## Review
 

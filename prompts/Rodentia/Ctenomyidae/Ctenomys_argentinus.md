@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler sandy-buff overa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [DANIEL OSCAR MOLINA](https://www.inaturalist.org/photos/137733567), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/137733567/large.jpeg)
+- [hungrybat](https://www.inaturalist.org/observations/416478764), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/767019507/large.jpg)
 
 ## Review
 

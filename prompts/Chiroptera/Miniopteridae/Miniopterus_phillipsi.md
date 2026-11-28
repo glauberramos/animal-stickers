@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): very similar in shape,
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Amila P Sumanapala](https://www.inaturalist.org/photos/628350270), All rights reserved · [image](https://static.inaturalist.org/photos/628350270/large.jpg)
+- [Nuwan Chathuranga](https://www.inaturalist.org/observations/348096299), All rights reserved · [image](https://static.inaturalist.org/photos/634792861/large.jpg)
 
 ## Review
 

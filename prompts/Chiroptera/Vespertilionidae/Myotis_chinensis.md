@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show a darker East Asi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [钟彦葵](https://www.inaturalist.org/photos/52572415), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52572415/large.jpg)
+- [blackdogto](https://www.inaturalist.org/photos/186184289), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186184289/large.jpeg)
+- [Carol Kwok](https://www.inaturalist.org/observations/165672044), All rights reserved · [image](https://static.inaturalist.org/photos/76530289/large.jpg)
+- [Yu Ching Tam](https://www.inaturalist.org/observations/17273186), All rights reserved · [image](https://static.inaturalist.org/photos/26204662/large.jpg)
 
 ## Review
 

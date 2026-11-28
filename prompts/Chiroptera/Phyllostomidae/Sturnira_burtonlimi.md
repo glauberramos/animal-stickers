@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): warmer cinnamon body w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Melquiades Castillo](https://www.inaturalist.org/photos/218721668), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/218721668/large.jpeg)
+- [Pablo Hernandez](https://www.inaturalist.org/observations/413877866), All rights reserved · [image](https://static.inaturalist.org/photos/761809521/large.jpg)
 
 ## Review
 

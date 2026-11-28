@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more strongly pale-spe
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Juan Barrios](https://www.inaturalist.org/photos/659837860), All rights reserved · [image](https://static.inaturalist.org/photos/659837860/large.jpg)
+- [julio loyo](https://www.inaturalist.org/photos/194046409), All rights reserved · [image](https://static.inaturalist.org/photos/194046409/large.jpeg)
 
 ## Review
 

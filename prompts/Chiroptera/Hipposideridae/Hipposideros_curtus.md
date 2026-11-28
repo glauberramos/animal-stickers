@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): tail is visibly shorte
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Johnny Wilson](https://www.inaturalist.org/photos/8434363), All rights reserved · [image](https://static.inaturalist.org/photos/8434363/large.jpg)
 
 ## Review
 

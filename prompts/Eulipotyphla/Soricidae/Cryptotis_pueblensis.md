@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a much shorter tai
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José Luis Mendoza Betanzos](https://www.inaturalist.org/photos/722560754), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/722560754/large.jpg)
 
 ## Review
 

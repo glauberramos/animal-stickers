@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a mostly bare pale
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/12571711), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12571711/large.jpeg)
+- [philip_stettler](https://www.inaturalist.org/photos/58149347), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58149347/large.jpeg)
+- [Leonardo Merçon](https://www.inaturalist.org/observations/101137863), All rights reserved · [image](https://static.inaturalist.org/photos/168808716/large.jpg)
+- [Frederik De Wint](https://www.inaturalist.org/observations/205632684), All rights reserved · [image](https://static.inaturalist.org/photos/363623008/large.jpeg)
 
 ## Review
 

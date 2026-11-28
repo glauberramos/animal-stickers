@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): slightly darker and gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jonathan Ben Simon](https://www.inaturalist.org/photos/248709397), All rights reserved · [image](https://static.inaturalist.org/photos/248709397/large.jpeg)
+- [itay berger](https://www.inaturalist.org/observations/200893423), All rights reserved · [image](https://static.inaturalist.org/photos/354525272/large.jpeg)
+- [Uri Wolkowski](https://www.inaturalist.org/observations/206101706), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/364496007/large.jpeg)
+- [Noam morad](https://www.inaturalist.org/observations/372717304), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/681097417/large.jpg)
 
 ## Review
 

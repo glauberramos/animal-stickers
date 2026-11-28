@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plainer orange-brown b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Arnaud Aury](https://www.inaturalist.org/photos/478319078), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/478319078/large.jpg)
+- [Mathieu Sannier](https://www.inaturalist.org/photos/608384609), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/608384609/large.jpg)
+- [augustinbussac](https://www.inaturalist.org/photos/656802517), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/656802517/large.jpg)
+- [nicolas burnel](https://www.inaturalist.org/photos/640289037), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/640289037/large.jpg)
 
 ## Review
 

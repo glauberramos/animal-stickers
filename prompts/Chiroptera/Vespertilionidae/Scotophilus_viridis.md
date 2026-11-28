@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and greener ol
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul_Webala](https://www.inaturalist.org/photos/723742), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723742/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/photos/628258), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/628258/large.jpg)
+- [Piotr Naskrecki](https://www.inaturalist.org/observations/49004747), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77782791/large.jpg)
+- [melissadonnelly](https://www.inaturalist.org/observations/6304211), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7935333/large.jpg)
 
 ## Review
 

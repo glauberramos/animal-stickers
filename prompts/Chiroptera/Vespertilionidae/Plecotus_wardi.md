@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): make it greyer and pal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203545770), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203545770/large.jpeg)
+- [lappuggla](https://www.inaturalist.org/observations/336390199), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/611277868/large.jpg)
+- [Brijesh Dharmshaktu](https://www.inaturalist.org/observations/250788864), All rights reserved · [image](https://static.inaturalist.org/photos/448608186/large.jpeg)
+- [kesangchunit](https://www.inaturalist.org/observations/238351920), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/424335082/large.jpeg)
 
 ## Review
 

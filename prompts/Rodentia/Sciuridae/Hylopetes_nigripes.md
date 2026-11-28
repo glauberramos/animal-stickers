@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): blackish hands and fee
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/photos/30631559), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30631559/large.jpg)
+- [Magalhães](https://www.inaturalist.org/photos/220078), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/220078/large.jpg)
+- [robhutchinson](https://www.inaturalist.org/observations/212165840), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/374947359/large.jpg)
+- [My World of Bird Photography](https://www.inaturalist.org/observations/280562820), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/503909225/large.jpg)
 
 ## Review
 

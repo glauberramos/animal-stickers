@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and paler tawn
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [JosefersonGO](https://www.inaturalist.org/photos/437113194), All rights reserved · [image](https://static.inaturalist.org/photos/437113194/large.jpeg)
+- [Daniel Lessa](https://www.inaturalist.org/observations/390685251), All rights reserved · [image](https://static.inaturalist.org/photos/715781855/large.jpg)
 
 ## Review
 

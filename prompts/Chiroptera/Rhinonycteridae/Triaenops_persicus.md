@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): noseleaf has three ver
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mateusz Ciechanowski](https://www.inaturalist.org/photos/478386981), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/478386981/large.jpeg)
+- [bnchapple](https://www.inaturalist.org/photos/213311570), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/213311570/large.jpeg)
+- [Sieben Gutker de Geus](https://www.inaturalist.org/observations/412604764), All rights reserved · [image](https://static.inaturalist.org/photos/759239113/large.jpg)
 
 ## Review
 

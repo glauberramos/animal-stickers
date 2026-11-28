@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shorter-tailed and sma
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ralph Martin](https://www.inaturalist.org/photos/77163825), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77163825/large.jpg)
+- [Zhanbasbay Symbat](https://www.inaturalist.org/observations/409293859), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/752506616/large.jpg)
+- [一只普通的川](https://www.inaturalist.org/observations/379985022), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/695129373/large.jpg)
+- [Vincent Zhu](https://www.inaturalist.org/observations/221764641), All rights reserved · [image](https://static.inaturalist.org/photos/392757787/large.jpg)
 
 ## Review
 

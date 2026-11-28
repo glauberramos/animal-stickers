@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): fur is longer and wool
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mike_hoit](https://www.inaturalist.org/photos/24399440), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/24399440/large.jpg)
+- [Paulo](https://www.inaturalist.org/observations/35157499), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55406753/large.jpeg)
 
 ## Review
 

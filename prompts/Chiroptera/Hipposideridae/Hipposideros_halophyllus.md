@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler sandy-grey and m
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pipat Soisook](https://www.inaturalist.org/photos/173175247), All rights reserved · [image](https://static.inaturalist.org/photos/173175247/large.jpg)
+- [Pachara Gu Dark](https://www.inaturalist.org/observations/254876103), All rights reserved · [image](https://static.inaturalist.org/photos/456631125/large.jpeg)
+- [Daniel Wong](https://www.inaturalist.org/observations/336212147), All rights reserved · [image](https://static.inaturalist.org/photos/610921031/large.jpg)
 
 ## Review
 

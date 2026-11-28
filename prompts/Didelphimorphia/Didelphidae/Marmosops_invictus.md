@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Panama Slender Opossum
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José Luis Guerra Méndez](https://www.inaturalist.org/photos/345543774), All rights reserved · [image](https://static.inaturalist.org/photos/345543774/large.jpeg)
+- [Edgar Abel Toribio Pèrez](https://www.inaturalist.org/observations/196673708), All rights reserved · [image](https://static.inaturalist.org/photos/346198292/large.jpeg)
 
 ## Review
 

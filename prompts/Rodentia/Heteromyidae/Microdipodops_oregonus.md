@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker grey-brown abov
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jesse A. Laney](https://www.inaturalist.org/observations/64305517), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103362848/large.jpg)
+- [Alyssa Semerdjian](https://www.inaturalist.org/observations/231962435), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/412051272/large.jpeg)
 
 ## Review
 

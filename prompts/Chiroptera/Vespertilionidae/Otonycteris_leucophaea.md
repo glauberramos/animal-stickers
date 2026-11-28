@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): much paler ashy-grey d
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pavel Gorbunov](https://www.inaturalist.org/photos/121765513), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/121765513/large.jpg)
+- [Milan Pestalozzi](https://www.inaturalist.org/photos/734920246), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/734920246/large.jpg)
 
 ## Review
 

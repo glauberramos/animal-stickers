@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): pale brown long-tongue
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/419047485), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/419047485/large.jpg)
+- [uriotsylvain](https://www.inaturalist.org/observations/245729080), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/438550254/large.jpeg)
 
 ## Review
 

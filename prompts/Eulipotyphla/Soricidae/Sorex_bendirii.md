@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): bulkier and more unifo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [spinescence](https://www.inaturalist.org/photos/116663520), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/116663520/large.jpeg)
+- [Sara Brooke Benjamin](https://www.inaturalist.org/observations/1100501), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1383198/large.JPG)
+- [Julien Ueda](https://www.inaturalist.org/observations/196051265), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/344906933/large.png)
 
 ## Review
 

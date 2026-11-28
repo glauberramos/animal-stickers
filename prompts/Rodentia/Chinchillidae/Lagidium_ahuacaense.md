@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and darker gre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniel Hualpa](https://www.inaturalist.org/photos/168820085), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/168820085/large.jpeg)
+- [Angel Mario Hualpa Erazo](https://www.inaturalist.org/photos/140940150), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/140940150/large.jpeg)
+- [Josh van der Meulen](https://www.inaturalist.org/observations/261679858), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/470168068/large.jpg)
+- [Árbol Conrazón](https://www.inaturalist.org/observations/210914811), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/372974186/large.jpg)
 
 ## Review
 

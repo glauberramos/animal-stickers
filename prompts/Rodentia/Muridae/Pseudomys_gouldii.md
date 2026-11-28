@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and stockier, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [chazpaz](https://www.inaturalist.org/photos/760356212), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/760356212/large.jpg)
+- [Wing Threads](https://www.inaturalist.org/photos/566651849), All rights reserved · [image](https://static.inaturalist.org/photos/566651849/large.jpg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): slightly brighter redd
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Fortune Pierre](https://www.inaturalist.org/photos/376802271), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/376802271/large.jpeg)
+- [Mark](https://www.inaturalist.org/observations/412348100), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/758728706/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has bristly spiny fur,
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bruno F. Parada](https://www.inaturalist.org/photos/501186960), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/501186960/large.jpeg)
+- [Zane Libke](https://www.inaturalist.org/photos/316260084), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/316260084/large.jpg)
+- [James G. Graham](https://www.inaturalist.org/photos/440938397), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/440938397/large.jpeg)
 
 ## Review
 

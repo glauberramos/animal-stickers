@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): adult male has a bold 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sue Pemberton](https://www.inaturalist.org/photos/154980889), All rights reserved · [image](https://static.inaturalist.org/photos/154980889/large.jpg)
+- [Smithsonian Institution, National Museum of Natural History, Department of Vertebrate Zoology, Division of Mammals](https://www.inaturalist.org/photos/303338), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/303338/large.jpeg)
 
 ## Review
 

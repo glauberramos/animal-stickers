@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a much longer, fur
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lina Gegoska](https://www.inaturalist.org/photos/668478821), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/668478821/large.jpg)
 
 ## Review
 

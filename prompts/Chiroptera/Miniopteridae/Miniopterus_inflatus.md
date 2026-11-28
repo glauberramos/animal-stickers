@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much larger and heavie
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/258339), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258339/large.JPG)
+- [Olivier Testa](https://www.inaturalist.org/observations/3704374), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4300910/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/399666655), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/733283294/large.jpg)
 
 ## Review
 

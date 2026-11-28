@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tailless, with a very 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Tamara Muna Anisa](https://www.inaturalist.org/photos/390667273), All rights reserved · [image](https://static.inaturalist.org/photos/390667273/large.jpg)
+- [Matschie, Paul.](https://www.inaturalist.org/photos/34635106), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/34635106/large.jpg)
+- [Mateusz Ciechanowski](https://www.inaturalist.org/observations/361789319), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/660288711/large.jpg)
+- [Bagus C. Hermawan](https://www.inaturalist.org/observations/39703168), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63016022/large.jpg)
 
 ## Review
 

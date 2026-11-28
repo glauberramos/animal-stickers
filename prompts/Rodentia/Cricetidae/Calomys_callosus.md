@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger and stockier, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [João Vitor Andriola](https://www.inaturalist.org/photos/76789284), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/76789284/large.jpg)
+- [montanhaburigo](https://www.inaturalist.org/observations/193591681), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/340095352/large.jpg)
+- [gabrielrocha17](https://www.inaturalist.org/observations/395187052), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/724587777/large.jpg)
 
 ## Review
 

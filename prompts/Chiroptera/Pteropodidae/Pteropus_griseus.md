@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shorter normal-sized e
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rémi Bigonneau](https://www.inaturalist.org/photos/568550848), All rights reserved · [image](https://static.inaturalist.org/photos/568550848/large.jpg)
+- [Silviu Petrovan](https://www.inaturalist.org/photos/479656312), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/479656312/large.jpg)
+- [Ganjar Cahyo Aprianto](https://www.inaturalist.org/photos/514497204), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/514497204/large.jpg)
+- [Matschie, Paul.](https://www.inaturalist.org/photos/31689449), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31689449/large.jpg)
 
 ## Review
 

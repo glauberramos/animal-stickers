@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker highland animal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [kliffen](https://www.inaturalist.org/photos/347205748), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347205748/large.jpg)
 
 ## Review
 

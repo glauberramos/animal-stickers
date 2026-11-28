@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the pale dorsal 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [elisesvlt](https://www.inaturalist.org/photos/194544868), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/194544868/large.jpeg)
+- [Michael Pennay](https://www.inaturalist.org/photos/258752), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258752/large.jpg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190564813), All rights reserved · [image](https://static.inaturalist.org/photos/334099526/large.jpeg)
+- [pfaucher](https://www.inaturalist.org/observations/299990395), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/540486788/large.jpg)
 
 ## Review
 

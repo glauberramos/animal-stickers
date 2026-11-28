@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): darker and more unifor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Esteban Villanueva Ortiz / @aveslibreschile](https://www.inaturalist.org/photos/585390265), All rights reserved · [image](https://static.inaturalist.org/photos/585390265/large.jpg)
+- [Michael Weymann](https://www.inaturalist.org/photos/68125973), All rights reserved · [image](https://static.inaturalist.org/photos/68125973/large.jpeg)
+- [Benito Rosende](https://www.inaturalist.org/observations/177078226), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307927241/large.jpeg)
 
 ## Review
 

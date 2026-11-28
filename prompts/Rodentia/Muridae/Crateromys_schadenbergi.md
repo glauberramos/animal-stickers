@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): much darker overall an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Tristan Torres](https://www.inaturalist.org/photos/312778613), All rights reserved · [image](https://static.inaturalist.org/photos/312778613/large.jpg)
+- [Bodo Nuñez Oberg](https://www.inaturalist.org/photos/391797168), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/391797168/large.jpg)
 
 ## Review
 

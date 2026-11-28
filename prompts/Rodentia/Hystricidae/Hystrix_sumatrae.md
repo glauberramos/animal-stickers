@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): smaller and darker, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [lukeyb](https://www.inaturalist.org/photos/453426174), All rights reserved · [image](https://static.inaturalist.org/photos/453426174/large.jpeg)
+- [ccgfh](https://www.inaturalist.org/photos/265582398), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/265582398/large.jpg)
+- [Wild Sumatra](https://www.inaturalist.org/observations/70706951), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/114994182/large.jpg)
 
 ## Review
 

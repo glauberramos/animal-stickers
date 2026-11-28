@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): overall coat is much b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Elias](https://www.inaturalist.org/photos/460449504), All rights reserved · [image](https://static.inaturalist.org/photos/460449504/large.jpg)
 
 ## Review
 

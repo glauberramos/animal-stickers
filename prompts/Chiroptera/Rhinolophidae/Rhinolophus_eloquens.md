@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer rufous African-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/258340), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/258340/large.JPG)
+- [Paul_Webala](https://www.inaturalist.org/observations/3370866), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3891890/large.JPG)
+- [Mateusz Ciechanowski](https://www.inaturalist.org/observations/370472210), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/676786539/large.jpg)
 
 ## Review
 

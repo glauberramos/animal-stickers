@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter, darker highla
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Steve Hamilton](https://www.inaturalist.org/photos/444755908), All rights reserved · [image](https://static.inaturalist.org/photos/444755908/large.jpeg)
 
 ## Review
 

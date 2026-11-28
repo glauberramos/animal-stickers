@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and neater, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [gilbertopasquali](https://www.inaturalist.org/photos/672121904), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672121904/large.jpg)
+- [Gabriel Leite](https://www.inaturalist.org/photos/213730442), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/213730442/large.jpg)
+- [Rui Randi](https://www.inaturalist.org/photos/331635968), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/331635968/large.jpg)
+- [Leonardo Merçon](https://www.inaturalist.org/photos/173744003), All rights reserved · [image](https://static.inaturalist.org/photos/173744003/large.jpg)
 
 ## Review
 

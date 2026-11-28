@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): Microtus mystacinus is
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Анна Голубева](https://www.inaturalist.org/photos/180249926), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/180249926/large.jpg)
+- [Danial Nayeri](https://www.inaturalist.org/observations/178299447), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/309726785/large.jpeg)
 
 ## Review
 

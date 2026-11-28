@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and plainer gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mauricio Ocampo Ballivian](https://www.inaturalist.org/photos/347042201), All rights reserved · [image](https://static.inaturalist.org/photos/347042201/large.jpg)
+- [marisolhidalgo](https://www.inaturalist.org/observations/273644495), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/492311768/large.jpeg)
 
 ## Review
 

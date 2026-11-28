@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and warmer oran
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniel Meier](https://www.inaturalist.org/photos/596342015), All rights reserved · [image](https://static.inaturalist.org/photos/596342015/large.jpg)
+- [George Madani](https://www.inaturalist.org/photos/563832014), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/563832014/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/515927851), All rights reserved · [image](https://static.inaturalist.org/photos/515927851/large.jpg)
+- [Steve Hamilton](https://www.inaturalist.org/observations/248797431), All rights reserved · [image](https://static.inaturalist.org/photos/444626515/large.jpeg)
 
 ## Review
 

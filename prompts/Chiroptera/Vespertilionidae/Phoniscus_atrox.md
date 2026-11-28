@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and more unifor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [AZAMUDDEEN NASIR](https://www.inaturalist.org/photos/38212279), All rights reserved · [image](https://static.inaturalist.org/photos/38212279/large.jpeg)
+- [BioM_Akekachoke.B](https://www.inaturalist.org/observations/169967855), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/294721835/large.jpeg)
+- [Pachara Gu Dark](https://www.inaturalist.org/observations/169400960), All rights reserved · [image](https://static.inaturalist.org/photos/293684115/large.jpeg)
+- [Siriwat Dangsri](https://www.inaturalist.org/observations/168999026), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292953785/large.jpeg)
 
 ## Review
 

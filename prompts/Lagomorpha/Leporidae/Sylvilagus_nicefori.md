@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker mountain rabbit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Montoya C Julio](https://www.inaturalist.org/photos/399870124), All rights reserved · [image](https://static.inaturalist.org/photos/399870124/large.jpg)
 
 ## Review
 

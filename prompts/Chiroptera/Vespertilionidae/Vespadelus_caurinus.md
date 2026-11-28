@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and warmer san
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isaac Clarey](https://www.inaturalist.org/photos/223920844), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223920844/large.jpg)
+- [awkastrait](https://www.inaturalist.org/observations/178174086), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/309990600/large.jpeg)
+- [scott_phares](https://www.inaturalist.org/observations/214768212), All rights reserved · [image](https://static.inaturalist.org/photos/379649218/large.jpg)
+- [Lachlan Hall](https://www.inaturalist.org/observations/380190099), All rights reserved · [image](https://static.inaturalist.org/photos/695533086/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is much shorter a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chien Lee](https://www.inaturalist.org/photos/336258280), All rights reserved · [image](https://static.inaturalist.org/photos/336258280/large.jpg)
+- [photokeen](https://www.inaturalist.org/photos/204611456), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/204611456/large.jpg)
+- [eMammal](https://www.inaturalist.org/photos/60408552), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60408552/large.jpg)
+- [Waterhouse Hawkins](https://www.inaturalist.org/photos/63173775), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63173775/large.jpg)
 
 ## Review
 

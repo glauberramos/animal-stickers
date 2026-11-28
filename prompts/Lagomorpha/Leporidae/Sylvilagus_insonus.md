@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and more rufous
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stephen John Davies](https://www.inaturalist.org/photos/42098234), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/42098234/large.jpg)
+- [Sergio Martínez](https://www.inaturalist.org/photos/86471965), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/86471965/large.jpeg)
+- [LuzMa Olivares](https://www.inaturalist.org/photos/129772879), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129772879/large.jpeg)
+- [joanmosso](https://www.inaturalist.org/photos/123482681), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/123482681/large.jpeg)
 
 ## Review
 

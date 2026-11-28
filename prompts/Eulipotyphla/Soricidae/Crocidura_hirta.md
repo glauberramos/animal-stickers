@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller, warmer red-ba
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Joubert Heymans](https://www.inaturalist.org/photos/31154001), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31154001/large.jpeg)
+- [Nico Vromant](https://www.inaturalist.org/photos/58931220), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58931220/large.jpeg)
+- [theoutdoorman102](https://www.inaturalist.org/observations/320993087), All rights reserved · [image](https://static.inaturalist.org/photos/580457675/large.jpg)
+- [Arantxa](https://www.inaturalist.org/observations/115703662), All rights reserved · [image](https://static.inaturalist.org/photos/195281464/large.jpeg)
 
 ## Review
 

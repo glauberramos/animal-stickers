@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): slimmer and more arbor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zarek Cockar](https://www.inaturalist.org/photos/158585141), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158585141/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190611670), All rights reserved · [image](https://static.inaturalist.org/photos/334186979/large.jpeg)
+- [Luke Berg](https://www.inaturalist.org/observations/269275842), All rights reserved · [image](https://static.inaturalist.org/photos/484132274/large.jpeg)
+- [koenbetjes](https://www.inaturalist.org/observations/387455297), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/709493312/large.jpg)
 
 ## Review
 

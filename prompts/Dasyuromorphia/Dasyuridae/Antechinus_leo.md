@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): warmer cinnamon and ru
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isaac Clarey](https://www.inaturalist.org/photos/121513902), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/121513902/large.jpg)
 
 ## Review
 

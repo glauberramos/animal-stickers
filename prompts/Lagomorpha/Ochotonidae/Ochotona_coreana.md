@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): drawn warmer ochre-bro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Amaël Borzée](https://www.inaturalist.org/photos/327888883), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/327888883/large.jpeg)
+- [Hang JIANG](https://www.inaturalist.org/observations/323667001), All rights reserved · [image](https://static.inaturalist.org/photos/585692963/large.jpg)
+- [Ming_Ni](https://www.inaturalist.org/observations/300627665), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/541684489/large.jpg)
+- [dongzhujun](https://www.inaturalist.org/observations/187585189), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/328132026/large.jpg)
 
 ## Review
 

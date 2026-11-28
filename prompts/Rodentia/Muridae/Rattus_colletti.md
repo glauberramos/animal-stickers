@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and heavier wit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [kingbrown87](https://www.inaturalist.org/photos/182309662), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/182309662/large.jpg)
+- [Bryn Pickering](https://www.inaturalist.org/observations/172677952), All rights reserved · [image](https://static.inaturalist.org/photos/299796601/large.jpeg)
 
 ## Review
 

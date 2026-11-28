@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Gilbert's Potoroo is s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Snow Dennis](https://www.inaturalist.org/photos/475720467), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/475720467/large.jpg)
+- [creator:John Gould](https://www.inaturalist.org/photos/470382), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/470382/large.jpg)
+- [dwetty](https://www.inaturalist.org/photos/521105499), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/521105499/large.jpg)
+- [philbe](https://www.inaturalist.org/observations/151914853), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/262193298/large.jpeg)
 
 ## Review
 

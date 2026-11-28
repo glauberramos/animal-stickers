@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): southeastern shrew has
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Grace Hartley](https://www.inaturalist.org/photos/347224746), All rights reserved · [image](https://static.inaturalist.org/photos/347224746/large.jpeg)
+- [Paul R. Moosman, Jr.](https://www.inaturalist.org/photos/71210471), All rights reserved · [image](https://static.inaturalist.org/photos/71210471/large.jpg)
+- [loganl10](https://www.inaturalist.org/photos/212273681), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/212273681/large.jpg)
+- [Lee Elliott](https://www.inaturalist.org/photos/135627358), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/135627358/large.jpg)
 
 ## Review
 

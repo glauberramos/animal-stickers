@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and paler fawn-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jonathan Newman](https://www.inaturalist.org/photos/435996448), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/435996448/large.jpeg)
 
 ## Review
 

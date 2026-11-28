@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and shorter-tai
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [surinkumar](https://www.inaturalist.org/photos/534253768), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/534253768/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/photos/732923655), All rights reserved · [image](https://static.inaturalist.org/photos/732923655/large.jpg)
+- [Bert Harris](https://www.inaturalist.org/photos/106646353), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106646353/large.jpg)
+- [luluzookeeper](https://www.inaturalist.org/photos/270389448), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/270389448/large.jpg)
 
 ## Review
 

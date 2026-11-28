@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Pendlebury's roundleaf
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/241766156), All rights reserved · [image](https://static.inaturalist.org/photos/241766156/large.jpg)
+- [Pipat Soisook](https://www.inaturalist.org/photos/170549279), All rights reserved · [image](https://static.inaturalist.org/photos/170549279/large.jpg)
+- [benjamynweil](https://www.inaturalist.org/observations/231612927), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/411389479/large.jpeg)
+- [Mickystt](https://www.inaturalist.org/observations/378017890), All rights reserved · [image](https://static.inaturalist.org/photos/691330506/large.jpg)
 
 ## Review
 

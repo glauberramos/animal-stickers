@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and brighter g
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203545107), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203545107/large.jpeg)
 
 ## Review
 

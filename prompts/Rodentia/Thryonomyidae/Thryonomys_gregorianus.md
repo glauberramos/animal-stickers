@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and less massi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Brad-Ashton Siyawareva](https://www.inaturalist.org/photos/275693561), All rights reserved · [image](https://static.inaturalist.org/photos/275693561/large.jpg)
 
 ## Review
 

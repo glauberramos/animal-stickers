@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): orange agouti has exte
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jessica dos Anjos](https://www.inaturalist.org/photos/350169105), All rights reserved · [image](https://static.inaturalist.org/photos/350169105/large.jpg)
 
 ## Review
 

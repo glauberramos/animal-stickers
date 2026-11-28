@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and warmer-ton
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Johan Karlsson](https://www.inaturalist.org/photos/287364), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/287364/large.JPG)
 
 ## Review
 

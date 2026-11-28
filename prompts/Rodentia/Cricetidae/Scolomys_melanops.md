@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter-tailed and chu
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/330059392), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/330059392/large.jpeg)
 
 ## Review
 

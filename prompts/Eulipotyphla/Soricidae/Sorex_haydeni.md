@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler and more buff-gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Phil Myers](https://www.inaturalist.org/photos/1695971), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1695971/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): New Guinea form with s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jgrogers](https://www.inaturalist.org/photos/236947220), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/236947220/large.jpg)
+- [elisesvlt](https://www.inaturalist.org/observations/214314459), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/378801434/large.jpg)
+- [Carlos N. G. Bocos](https://www.inaturalist.org/observations/130930142), All rights reserved · [image](https://static.inaturalist.org/photos/222735085/large.jpg)
 
 ## Review
 

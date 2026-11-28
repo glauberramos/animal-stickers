@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much paler and only we
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vitor_Torga](https://www.inaturalist.org/photos/210169768), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/210169768/large.jpeg)
+- [Dan M Haddad](https://www.inaturalist.org/photos/260399428), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/260399428/large.jpeg)
+- [JT](https://www.inaturalist.org/photos/341487787), All rights reserved · [image](https://static.inaturalist.org/photos/341487787/large.jpeg)
+- [Fernando](https://www.inaturalist.org/photos/349207888), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/349207888/large.jpg)
 
 ## Review
 

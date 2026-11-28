@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, warmer copper-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vladimir Dinets](https://www.inaturalist.org/photos/6350567), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6350567/large.jpeg)
+- [Ana Rainho](https://www.inaturalist.org/photos/431203), All rights reserved · [image](https://static.inaturalist.org/photos/431203/large.jpg)
+- [danil](https://www.inaturalist.org/photos/312682), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/312682/large.JPG)
+- [Adeyanju Temidayo Esther](https://www.inaturalist.org/observations/37423264), All rights reserved · [image](https://static.inaturalist.org/photos/59324847/large.jpeg)
 
 ## Review
 

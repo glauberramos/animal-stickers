@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it rusty orange-b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/observations/414255662), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/762576304/large.jpg)
+- [William Lewis](https://www.inaturalist.org/observations/414238250), All rights reserved · [image](https://static.inaturalist.org/photos/762533069/large.jpg)
 
 ## Review
 

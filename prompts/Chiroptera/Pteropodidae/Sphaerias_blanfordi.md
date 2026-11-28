@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shorter blunter face a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rohit Chakravarty](https://www.inaturalist.org/photos/203549938), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/203549938/large.jpeg)
+- [Naturalis Biodiversity Center](https://www.inaturalist.org/photos/46481559), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/46481559/large.jpg)
+- [Yuzefovich Alexander](https://www.inaturalist.org/observations/254425422), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455715760/large.jpeg)
+- [云鸮](https://www.inaturalist.org/observations/338171057), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/614921239/large.jpg)
 
 ## Review
 

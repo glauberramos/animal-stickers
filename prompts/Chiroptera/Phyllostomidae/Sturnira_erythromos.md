@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shaggier and richer ru
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jriveraa](https://www.inaturalist.org/photos/64432442), All rights reserved · [image](https://static.inaturalist.org/photos/64432442/large.jpg)
+- [jorgebrito](https://www.inaturalist.org/observations/217923406), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/385572835/large.jpeg)
+- [JORGE ALEJANDRO JIMENEZ CASTA�O](https://www.inaturalist.org/observations/326623188), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/591587876/large.jpg)
+- [Agustina Murgia](https://www.inaturalist.org/observations/73483694), All rights reserved · [image](https://static.inaturalist.org/photos/119975385/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker and browner ove
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Daniel Austin](https://www.inaturalist.org/photos/311308796), All rights reserved · [image](https://static.inaturalist.org/photos/311308796/large.jpg)
+- [anneepierce](https://www.inaturalist.org/observations/413490180), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/761033642/large.jpg)
 
 ## Review
 

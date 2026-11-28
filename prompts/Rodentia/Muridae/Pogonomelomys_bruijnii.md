@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): bulkier and greyer, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jgrogers](https://www.inaturalist.org/photos/236933520), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/236933520/large.jpg)
+- [Royle Safaris](https://www.inaturalist.org/observations/226449278), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/401580015/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190564841), All rights reserved · [image](https://static.inaturalist.org/photos/334099860/large.jpeg)
+- [Aponk Al'z Rusdy](https://www.inaturalist.org/observations/191354325), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/335672338/large.jpeg)
 
 ## Review
 

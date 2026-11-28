@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a conspicuous whit
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/86722333), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/86722333/large.jpeg)
+- [chrismeyer](https://www.inaturalist.org/photos/1534869), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1534869/large.jpg)
+- [Andrianiaina Angelo](https://www.inaturalist.org/observations/110414146), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/186256717/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): overall greyer and pal
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zenas M](https://www.inaturalist.org/photos/73601), All rights reserved · [image](https://static.inaturalist.org/photos/73601/large.jpg)
+- [Martin Mandák](https://www.inaturalist.org/observations/62720371), All rights reserved · [image](https://static.inaturalist.org/photos/100540087/large.jpeg)
+- [Cecil McKie](https://www.inaturalist.org/observations/310214581), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/559855685/large.jpg)
+- [Phil Boyle](https://www.inaturalist.org/observations/16590843), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/24991286/large.jpeg)
 
 ## Review
 

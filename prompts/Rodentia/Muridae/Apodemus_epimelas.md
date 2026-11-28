@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): lacks the yellow neck 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mateusz Ciechanowski](https://www.inaturalist.org/observations/238483403), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/424583523/large.jpeg)
+- [ODD](https://www.inaturalist.org/observations/225113762), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/399079307/large.jpeg)
 
 ## Review
 

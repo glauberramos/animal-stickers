@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): Andean long-clawed mou
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Simón Pla García](https://www.inaturalist.org/photos/295409626), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/295409626/large.jpeg)
+- [Cristopher Acuña](https://www.inaturalist.org/observations/125878826), All rights reserved · [image](https://static.inaturalist.org/photos/213521048/large.jpeg)
+- [Cristián Estades](https://www.inaturalist.org/observations/360063295), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/656993522/large.jpg)
 
 ## Review
 

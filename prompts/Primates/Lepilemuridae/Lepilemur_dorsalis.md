@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): greyer-backed with a c
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [bnchapple](https://www.inaturalist.org/photos/595003762), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/595003762/large.jpg)
 
 ## Review
 

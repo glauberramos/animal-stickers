@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): nose leaf is elaborate
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/455714021), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455714021/large.jpeg)
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/observations/415304765), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/764702498/large.jpg)
+- [Djilali Tahri](https://www.inaturalist.org/observations/332393634), All rights reserved · [image](https://static.inaturalist.org/photos/603221837/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw a giant plain Afr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Olivier Testa](https://www.inaturalist.org/photos/607503), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/607503/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/307179), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307179/large.JPG)
+- [photosafari](https://www.inaturalist.org/photos/2411293), All rights reserved · [image](https://static.inaturalist.org/photos/2411293/large.jpg)
+- [Nicolas Nesi](https://www.inaturalist.org/photos/242767), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/242767/large.jpg)
 
 ## Review
 

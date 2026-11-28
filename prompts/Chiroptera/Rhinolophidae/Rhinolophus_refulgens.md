@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): glossier and warmer ch
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pachara Gu Dark](https://www.inaturalist.org/photos/496563252), All rights reserved · [image](https://static.inaturalist.org/photos/496563252/large.jpg)
+- [Rueangrit Promdam](https://www.inaturalist.org/photos/494906166), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/494906166/large.jpeg)
+- [phutita](https://www.inaturalist.org/photos/493442145), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/493442145/large.jpg)
+- [zicky](https://www.inaturalist.org/observations/385948519), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/706611712/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): Himalayan whiskered ba
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/87983270), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/87983270/large.jpeg)
+- [The Darwin Initiative Centre for Bat Research](https://www.inaturalist.org/photos/25059420), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/25059420/large.jpg)
+- [Smithsonian Institution, National Museum of Natural History, Department of Vertebrate Zoology, Division of Mammals](https://www.inaturalist.org/photos/25059422), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/25059422/large.jpeg)
 
 ## Review
 

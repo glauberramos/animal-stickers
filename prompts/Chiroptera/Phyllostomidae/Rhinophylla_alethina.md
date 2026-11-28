@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it darker and sha
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jossy Calero](https://www.inaturalist.org/photos/56958572), All rights reserved · [image](https://static.inaturalist.org/photos/56958572/large.jpeg)
+- [vyanez_f](https://www.inaturalist.org/observations/18907739), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28978360/large.jpg)
+- [Marco A Rodríguez Segovia](https://www.inaturalist.org/observations/237157652), All rights reserved · [image](https://static.inaturalist.org/photos/422021208/large.jpg)
+- [jorgebrito](https://www.inaturalist.org/observations/218020373), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/385755898/large.jpeg)
 
 ## Review
 

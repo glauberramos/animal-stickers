@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): heavier-bodied and dar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Agnes Pozenato](https://www.inaturalist.org/photos/333823655), All rights reserved · [image](https://static.inaturalist.org/photos/333823655/large.jpeg)
+- [Dionei Ramos](https://www.inaturalist.org/observations/253511179), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/453938116/large.jpeg)
+- [Jonas Franke Raupp](https://www.inaturalist.org/observations/342562838), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/623853249/large.jpg)
 
 ## Review
 

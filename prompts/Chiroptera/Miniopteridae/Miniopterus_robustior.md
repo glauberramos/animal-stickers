@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and less bulky
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Damien Brouste](https://www.inaturalist.org/photos/339000307), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/339000307/large.png)
 
 ## Review
 

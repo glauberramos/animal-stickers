@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker forest shrew wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Elena Reljic](https://www.inaturalist.org/photos/341495801), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341495801/large.jpg)
 
 ## Review
 

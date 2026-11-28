@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): face is much shorter a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nan Yang](https://www.inaturalist.org/photos/154117837), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/154117837/large.jpg)
+- [管牧山](https://www.inaturalist.org/observations/416288771), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/766639278/large.jpg)
+- [momiaomi](https://www.inaturalist.org/observations/42799683), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/67968461/large.jpg)
+- [Charles](https://www.inaturalist.org/observations/331866477), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/602133008/large.jpg)
 
 ## Review
 

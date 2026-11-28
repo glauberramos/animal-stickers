@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): the nearly circular ea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Venkat Sankar](https://www.inaturalist.org/photos/334099493), All rights reserved · [image](https://static.inaturalist.org/photos/334099493/large.jpeg)
 
 ## Review
 

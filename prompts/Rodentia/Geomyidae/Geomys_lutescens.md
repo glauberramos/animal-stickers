@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler sandy-yellow and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Joe Paysen](https://www.inaturalist.org/photos/554567491), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/554567491/large.jpg)
+- [Kyleigh Godsey](https://www.inaturalist.org/photos/321121085), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/321121085/large.jpeg)
+- [Christine Ambrose](https://www.inaturalist.org/photos/94408312), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/94408312/large.jpg)
+- [Ryan Andrews](https://www.inaturalist.org/observations/163723929), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/283205437/large.jpg)
 
 ## Review
 

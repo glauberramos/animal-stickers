@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler, sandier and sli
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Honza Pyrih](https://www.inaturalist.org/photos/441040191), All rights reserved · [image](https://static.inaturalist.org/photos/441040191/large.jpeg)
 
 ## Review
 

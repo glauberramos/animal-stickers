@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much longer tail than 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ronald Bravo](https://www.inaturalist.org/photos/45889454), All rights reserved · [image](https://static.inaturalist.org/photos/45889454/large.jpeg)
+- [alanvannorman](https://www.inaturalist.org/observations/368168048), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672406788/large.jpg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190562816), All rights reserved · [image](https://static.inaturalist.org/photos/334096701/large.jpeg)
+- [Fundacion ProAves](https://www.inaturalist.org/observations/297389565), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/535577220/large.jpg)
 
 ## Review
 

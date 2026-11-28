@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler and sandier than
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/61896439), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/61896439/large.jpeg)
+- [Mohamed Salah](https://www.inaturalist.org/photos/463965039), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/463965039/large.jpeg)
+- [bauer_lion](https://www.inaturalist.org/photos/69938103), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/69938103/large.jpg)
+- [Philip Sclater](https://www.inaturalist.org/photos/10464862), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10464862/large.png)
 
 ## Review
 

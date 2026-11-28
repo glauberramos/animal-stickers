@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a distinct black
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mathias D'haen](https://www.inaturalist.org/photos/52750447), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52750447/large.jpg)
+- [Stratton Hatfield](https://www.inaturalist.org/photos/541269225), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/541269225/large.jpg)
+- [Dérozier Violette](https://www.inaturalist.org/photos/59301127), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59301127/large.jpg)
+- [Xavier Rufray](https://www.inaturalist.org/photos/395418991), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/395418991/large.png)
 
 ## Review
 

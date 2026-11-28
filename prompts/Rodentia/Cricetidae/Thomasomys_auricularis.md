@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Thomasomys auricularis
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/29255263), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/29255263/large.jpeg)
 
 ## Review
 

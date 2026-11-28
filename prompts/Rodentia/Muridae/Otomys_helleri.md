@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much blunter and stock
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [robert_thibault](https://www.inaturalist.org/photos/341043895), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/341043895/large.jpg)
+- [Jon Hall](https://www.inaturalist.org/observations/259820477), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/466482852/large.jpg)
+- [Doug Macdonald](https://www.inaturalist.org/observations/106105625), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178180691/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): face is fur-covered an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chan Shigematsu](https://www.inaturalist.org/photos/1534340), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1534340/large.jpg)
+- [Daniel Branch](https://www.inaturalist.org/observations/304250158), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/548457564/large.jpg)
+- [max_hof_mann](https://www.inaturalist.org/observations/336079994), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/610657402/large.jpg)
+- [rhegmatorhina](https://www.inaturalist.org/observations/176611444), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307069819/large.jpeg)
 
 ## Review
 

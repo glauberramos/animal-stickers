@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and paler grey
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Parinya Pawangkhanant](https://www.inaturalist.org/photos/118413576), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/118413576/large.jpeg)
 
 ## Review
 

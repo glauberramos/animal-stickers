@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler sandy Arabian an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [nicolasmartinez](https://www.inaturalist.org/photos/464290795), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/464290795/large.jpeg)
 
 ## Review
 

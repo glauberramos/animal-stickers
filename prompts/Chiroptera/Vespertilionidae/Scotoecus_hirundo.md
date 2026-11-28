@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): dark-winged lesser hou
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/189408), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189408/large.jpg)
+- [Macy Krishnamoorthy](https://www.inaturalist.org/observations/69655482), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/113069789/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/203419440), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359399982/large.jpeg)
+- [Clare Mateke](https://www.inaturalist.org/observations/303684365), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/547383294/large.jpg)
 
 ## Review
 

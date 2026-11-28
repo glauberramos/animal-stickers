@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): show no clear visible 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Carlos N. G. Bocos](https://www.inaturalist.org/photos/163058007), All rights reserved · [image](https://static.inaturalist.org/photos/163058007/large.jpeg)
 
 ## Review
 

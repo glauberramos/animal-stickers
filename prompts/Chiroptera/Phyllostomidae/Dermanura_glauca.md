@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler and more silvery
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Reinaldo Aguilar](https://www.inaturalist.org/photos/5215949), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5215949/large.jpg)
+- [yuriaguire88](https://www.inaturalist.org/photos/823830), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/823830/large.JPG)
+- [Katheriene Pérez-Gómez](https://www.inaturalist.org/observations/12063799), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/17298436/large.jpg)
+- [María Victoria Estévez](https://www.inaturalist.org/observations/383085286), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/701110949/large.jpg)
 
 ## Review
 

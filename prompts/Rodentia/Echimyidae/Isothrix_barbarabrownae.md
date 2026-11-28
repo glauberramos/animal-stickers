@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): plainer warm brown, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ben Schweinhart](https://www.inaturalist.org/photos/390173450), All rights reserved · [image](https://static.inaturalist.org/photos/390173450/large.jpg)
+- [Rich Hoyer](https://www.inaturalist.org/photos/160213348), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/160213348/large.jpeg)
+- [li17kw](https://www.inaturalist.org/photos/160135287), All rights reserved · [image](https://static.inaturalist.org/photos/160135287/large.jpg)
 
 ## Review
 

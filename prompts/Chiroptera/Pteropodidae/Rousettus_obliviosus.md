@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): more uniformly dark an
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Karel De la Cruz Victoria](https://www.inaturalist.org/photos/85211413), All rights reserved · [image](https://static.inaturalist.org/photos/85211413/large.jpeg)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/54437366), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/86615494/large.jpg)
 
 ## Review
 

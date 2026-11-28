@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): upland horseshoe bat s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/286012), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/286012/large.jpg)
 
 ## Review
 

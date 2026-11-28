@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): larger, darker and coa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Aidan Place](https://www.inaturalist.org/photos/311302775), All rights reserved · [image](https://static.inaturalist.org/photos/311302775/large.jpg)
+- [sailebumbum](https://www.inaturalist.org/observations/388750439), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/712029233/large.jpg)
+- [philippeloyoddin](https://www.inaturalist.org/observations/388750772), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/712029936/large.jpg)
 
 ## Review
 

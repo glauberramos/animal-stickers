@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): shorter-legged and sof
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Internet Archive Book Images](https://www.inaturalist.org/photos/34448743), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/34448743/large.jpg)
+- [Kürschner](https://www.inaturalist.org/photos/150357601), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/150357601/large.jpg)
 
 ## Review
 

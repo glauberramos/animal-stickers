@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shaggier and woollier,
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [hinowashi](https://www.inaturalist.org/observations/192268846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337487941/large.jpg)
 
 ## Review
 

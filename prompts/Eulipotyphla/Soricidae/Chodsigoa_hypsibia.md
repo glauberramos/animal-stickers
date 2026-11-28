@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): longer, slimmer tail a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [云中鸟](https://www.inaturalist.org/photos/402048869), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/402048869/large.jpg)
+- [zdk0812](https://www.inaturalist.org/observations/330114159), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/598533647/large.jpg)
+- [Nan Yang](https://www.inaturalist.org/observations/219114866), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/387803968/large.jpg)
 
 ## Review
 

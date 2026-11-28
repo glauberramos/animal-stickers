@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): wild Sacha guinea pig 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Luis Cajilema](https://www.inaturalist.org/photos/663429965), All rights reserved · [image](https://static.inaturalist.org/photos/663429965/large.jpg)
+- [jorgebrito](https://www.inaturalist.org/photos/30598884), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30598884/large.jpg)
+- [Kabir Montesinos](https://www.inaturalist.org/observations/362957253), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/662503825/large.jpg)
 
 ## Review
 

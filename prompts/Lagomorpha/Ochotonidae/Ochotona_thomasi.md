@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): warmer rufous-brown on
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [管牧山](https://www.inaturalist.org/photos/672162904), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672162904/large.jpg)
+- [stevewhitemk81](https://www.inaturalist.org/observations/414698358), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/763455636/large.jpg)
 
 ## Review
 

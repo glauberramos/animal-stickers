@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has plain grey-brown c
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stefanie De Win](https://www.inaturalist.org/photos/56695405), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/56695405/large.jpg)
+- [Paul Carter](https://www.inaturalist.org/observations/239580568), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/426724293/large.jpg)
+- [Riki Subargia Emtaka](https://www.inaturalist.org/observations/223144046), All rights reserved · [image](https://static.inaturalist.org/photos/395344168/large.jpeg)
 
 ## Review
 

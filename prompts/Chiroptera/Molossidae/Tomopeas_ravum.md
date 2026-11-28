@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has much shorter blunt
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [lizzet luis hilario](https://www.inaturalist.org/photos/406669550), All rights reserved · [image](https://static.inaturalist.org/photos/406669550/large.jpeg)
+- [Joaquín Ugarte](https://www.inaturalist.org/photos/94419193), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/94419193/large.jpg)
 
 ## Review
 

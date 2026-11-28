@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): warmer rusty-orange, v
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/220274593), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/220274593/large.jpg)
+- [Raphaël Sané](https://www.inaturalist.org/observations/344772070), All rights reserved · [image](https://static.inaturalist.org/photos/628225638/large.jpg)
+- [Schmitt Fabrice](https://www.inaturalist.org/observations/331855996), All rights reserved · [image](https://static.inaturalist.org/photos/602113255/large.jpg)
 
 ## Review
 

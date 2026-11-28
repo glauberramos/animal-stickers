@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and broader-fac
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Alpian Maleso](https://www.inaturalist.org/photos/158731094), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158731094/large.jpeg)
+- [Vincent Romera](https://www.inaturalist.org/observations/212264851), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/375112806/large.jpg)
 
 ## Review
 

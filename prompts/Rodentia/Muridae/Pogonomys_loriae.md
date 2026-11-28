@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and darker-bodi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Janos Olah](https://www.inaturalist.org/photos/246124623), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/246124623/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190564842), All rights reserved · [image](https://static.inaturalist.org/photos/334099875/large.jpeg)
 
 ## Review
 

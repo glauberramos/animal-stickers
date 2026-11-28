@@ -35,6 +35,9 @@ Difference from the most similar species (must be shown): has a thick fully furr
 ## References
 
 - [Jean-Pierre Hugot](https://commons.wikimedia.org/wiki/File:Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg), CC BY 2.5 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg/500px-Laonastes_aenigmamus_-_young_male_JP_Hugot_PLOS_ONE.jpg)
+- [Royle Safaris](https://www.inaturalist.org/photos/335485370), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/335485370/large.jpeg)
+- [Thomas Calame](https://www.inaturalist.org/photos/62289961), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/62289961/large.jpg)
+- [nixey](https://www.inaturalist.org/photos/466880357), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/466880357/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and warmer brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/355930), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355930/large.jpg)
+- [COLOMBO Raphaël](https://www.inaturalist.org/photos/307026), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/307026/large.JPG)
+- [melissadonnelly](https://www.inaturalist.org/observations/6304224), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7935623/large.jpg)
+- [Stefan van Lieshout](https://www.inaturalist.org/observations/627206), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/789087/large.JPG)
 
 ## Review
 

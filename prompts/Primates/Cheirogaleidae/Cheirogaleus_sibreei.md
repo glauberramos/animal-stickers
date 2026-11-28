@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): greyer, colder highlan
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Matthias Markolf](https://www.inaturalist.org/photos/6759655), All rights reserved · [image](https://static.inaturalist.org/photos/6759655/large.jpg)
+- [Virginia](https://www.inaturalist.org/observations/70771717), All rights reserved · [image](https://static.inaturalist.org/photos/115108422/large.jpeg)
+- [Fran Wiesner](https://www.inaturalist.org/observations/81256988), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/133136473/large.jpg)
 
 ## Review
 

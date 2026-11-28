@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): muzzle is longer, thin
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Leonan Morim Novaes](https://www.inaturalist.org/photos/102380250), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/102380250/large.jpg)
 
 ## Review
 

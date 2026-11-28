@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and warmer ruf
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ari Rice](https://www.inaturalist.org/photos/45466302), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/45466302/large.jpeg)
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/observations/142236414), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/243822180/large.jpeg)
 
 ## Review
 

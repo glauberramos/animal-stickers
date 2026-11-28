@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): lacks the clear reddis
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jonathan Gagnon](https://www.inaturalist.org/photos/30832946), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30832946/large.jpg)
+- [Internet Archive Book Images](https://www.inaturalist.org/photos/3342778), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3342778/large.jpg)
+- [Rob Routledge](https://www.inaturalist.org/observations/34562874), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/54408057/large.jpg)
 
 ## Review
 

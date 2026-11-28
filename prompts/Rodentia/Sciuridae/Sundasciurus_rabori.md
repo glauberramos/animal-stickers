@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker and more blacki
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Adrian Constantino](https://www.inaturalist.org/photos/635066271), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/635066271/large.jpg)
+- [羅恩至](https://www.inaturalist.org/observations/360929457), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/658645625/large.jpg)
 
 ## Review
 

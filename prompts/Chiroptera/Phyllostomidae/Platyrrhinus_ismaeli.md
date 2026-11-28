@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): draw it slightly small
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Raphaël Sané](https://www.inaturalist.org/photos/314594474), All rights reserved · [image](https://static.inaturalist.org/photos/314594474/large.jpg)
+- [Manuel Ruedi](https://www.inaturalist.org/observations/188093172), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/329097076/large.jpeg)
+- [Venkat Sankar](https://www.inaturalist.org/observations/190562822), All rights reserved · [image](https://static.inaturalist.org/photos/334096825/large.jpeg)
 
 ## Review
 

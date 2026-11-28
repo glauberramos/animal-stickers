@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a much longer narr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Sushil Kumar](https://www.inaturalist.org/photos/559179740), All rights reserved · [image](https://static.inaturalist.org/photos/559179740/large.jpg)
+- [DiGua Su](https://www.inaturalist.org/photos/683251530), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/683251530/large.jpg)
+- [NOAA](https://www.inaturalist.org/photos/304930109), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/304930109/large.jpg)
+- [Elson Chen](https://www.inaturalist.org/observations/374571631), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/684662622/large.jpg)
 
 ## Review
 

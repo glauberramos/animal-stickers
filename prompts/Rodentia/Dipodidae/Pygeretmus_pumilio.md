@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller, with sho
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rémi Bigonneau](https://www.inaturalist.org/photos/127682030), All rights reserved · [image](https://static.inaturalist.org/photos/127682030/large.jpeg)
+- [andriy](https://www.inaturalist.org/photos/80401970), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/80401970/large.jpeg)
+- [Ralph Martin](https://www.inaturalist.org/photos/77163836), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77163836/large.jpg)
+- [Wildlife biologist - Dovchoo](https://www.inaturalist.org/photos/229874503), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/229874503/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has large circular suc
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [batworker](https://www.inaturalist.org/photos/139192601), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/139192601/large.jpeg)
 
 ## Review
 

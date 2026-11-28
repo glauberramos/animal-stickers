@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler and cleaner ash-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [crazyperenties](https://www.inaturalist.org/photos/140577256), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/140577256/large.jpg)
+- [kentdalekelpies](https://www.inaturalist.org/photos/725087377), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725087377/large.jpg)
+- [Xenia](https://www.inaturalist.org/photos/446928270), All rights reserved · [image](https://static.inaturalist.org/photos/446928270/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Marley's golden mole s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Johnny Wilson](https://www.inaturalist.org/photos/3082233), All rights reserved · [image](https://static.inaturalist.org/photos/3082233/large.JPG)
 
 ## Review
 

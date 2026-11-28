@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): show a darker brown bo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jasmine Vink](https://www.inaturalist.org/photos/623844360), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/623844360/large.jpg)
+- [Fenri](https://www.inaturalist.org/photos/585996619), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/585996619/large.jpg)
 
 ## Review
 

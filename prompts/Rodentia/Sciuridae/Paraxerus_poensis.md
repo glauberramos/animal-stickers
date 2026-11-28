@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): green bush squirrel is
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rod Cassidy](https://www.inaturalist.org/photos/100105516), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/100105516/large.jpg)
+- [markus lilje](https://www.inaturalist.org/photos/8804793), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8804793/large.jpg)
+- [David Robichaud](https://www.inaturalist.org/observations/168887323), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292743529/large.jpg)
+- [Carlo](https://www.inaturalist.org/observations/105903979), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/177801570/large.jpg)
 
 ## Review
 

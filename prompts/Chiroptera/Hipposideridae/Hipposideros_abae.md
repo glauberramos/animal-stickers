@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): Aba Roundleaf Bat is a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/274067), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/274067/large.jpg)
+- [Ana Rainho](https://www.inaturalist.org/photos/431209), All rights reserved · [image](https://static.inaturalist.org/photos/431209/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/observations/35149314), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/55392695/large.jpeg)
+- [Adeyanju Temidayo Esther](https://www.inaturalist.org/observations/9460665), All rights reserved · [image](https://static.inaturalist.org/photos/12870418/large.jpg)
 
 ## Review
 

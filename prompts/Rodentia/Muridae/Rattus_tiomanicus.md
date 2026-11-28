@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): tail is about body len
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ganjar Cahyadi](https://www.inaturalist.org/photos/65615560), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/65615560/large.jpg)
+- [marcelfinlay](https://www.inaturalist.org/photos/145798568), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/145798568/large.jpeg)
+- [Patricia](https://www.inaturalist.org/photos/143829482), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/143829482/large.jpeg)
+- [jgrogers](https://www.inaturalist.org/observations/257118586), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/461169790/large.jpg)
 
 ## Review
 

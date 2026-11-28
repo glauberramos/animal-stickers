@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller and warme
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Bikeadventure](https://www.inaturalist.org/photos/2061639), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2061639/large.jpg)
+- [copepodo](https://www.inaturalist.org/observations/1702423), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/73590/large.jpg)
+- [Mica Fraire](https://www.inaturalist.org/observations/36916618), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58435309/large.jpeg)
+- [Pablo Fraire](https://www.inaturalist.org/observations/19019351), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/29167519/large.jpeg)
 
 ## Review
 

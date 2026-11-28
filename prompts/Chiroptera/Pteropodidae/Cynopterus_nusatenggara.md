@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger-looking and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Mark Schellekens](https://www.inaturalist.org/photos/249500047), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/249500047/large.jpg)
+- [Evan Hessels](https://www.inaturalist.org/photos/590213554), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/590213554/large.jpg)
 
 ## Review
 

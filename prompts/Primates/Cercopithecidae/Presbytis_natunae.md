@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show a greyer Natuna s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ahdiani_81](https://www.inaturalist.org/photos/470649154), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/470649154/large.jpeg)
+- [mark_spence](https://www.inaturalist.org/photos/163277260), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/163277260/large.jpg)
+- [Arif Setiawan](https://www.inaturalist.org/observations/266817285), All rights reserved · [image](https://static.inaturalist.org/photos/479415653/large.jpeg)
+- [Novia Ramadhani](https://www.inaturalist.org/observations/369955125), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/675820721/large.jpg)
 
 ## Review
 

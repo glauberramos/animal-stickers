@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and less aquat
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [luis arturo baldez ramirez](https://www.inaturalist.org/photos/360215137), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/360215137/large.jpeg)
+- [Anthony Ramírez Murillo](https://www.inaturalist.org/observations/256970661), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/460868561/large.jpeg)
 
 ## Review
 

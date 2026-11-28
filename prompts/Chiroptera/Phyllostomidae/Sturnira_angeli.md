@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): Thomas's yellow-should
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [melissadonnelly](https://www.inaturalist.org/photos/7938089), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7938089/large.jpg)
+- [Maël Dewynter](https://www.inaturalist.org/observations/353260966), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/644600213/large.jpg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/207058268), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366205423/large.jpeg)
 
 ## Review
 

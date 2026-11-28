@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): red-orange head and th
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [AXEL ANTOINE - FEILL S.](https://www.inaturalist.org/photos/358280328), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/358280328/large.jpg)
+- [pierossi](https://www.inaturalist.org/observations/387768436), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/710100804/large.jpg)
 
 ## Review
 

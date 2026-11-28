@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the very high ar
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chi-Hsuan Shao](https://www.inaturalist.org/photos/435654242), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/435654242/large.jpeg)
+- [Stanley Chan](https://www.inaturalist.org/photos/315414123), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/315414123/large.jpg)
+- [Allen Lyu](https://www.inaturalist.org/photos/199314441), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/199314441/large.jpeg)
+- [Orca Shen](https://www.inaturalist.org/photos/300095575), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/300095575/large.jpeg)
 
 ## Review
 

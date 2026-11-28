@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shows a darker brown c
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Abolfazl Joghatayi](https://www.inaturalist.org/photos/384916757), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/384916757/large.jpg)
 
 ## Review
 

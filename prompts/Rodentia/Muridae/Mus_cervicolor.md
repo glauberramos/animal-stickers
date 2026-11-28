@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): warmer fawn back, clea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kittipong Chaisiri](https://www.inaturalist.org/photos/253084374), All rights reserved · [image](https://static.inaturalist.org/photos/253084374/large.jpeg)
+- [julien CLAUDE](https://www.inaturalist.org/observations/261226705), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/469268510/large.jpeg)
 
 ## Review
 

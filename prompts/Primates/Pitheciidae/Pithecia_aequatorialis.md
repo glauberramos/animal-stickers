@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): pale fur is a forehead
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Benoît Segerer](https://www.inaturalist.org/photos/206416489), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/206416489/large.jpeg)
+- [Buster&Bubby](https://www.inaturalist.org/photos/365688413), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/365688413/large.jpg)
+- [Fray Luis Vela](https://www.inaturalist.org/photos/262248702), All rights reserved · [image](https://static.inaturalist.org/photos/262248702/large.jpeg)
+- [Diego Balbuena](https://www.inaturalist.org/photos/34396116), All rights reserved · [image](https://static.inaturalist.org/photos/34396116/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): very similar to northe
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yvonne A. de Jong](https://www.inaturalist.org/photos/509128490), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/509128490/large.jpg)
+- [Andrew Dreelin](https://www.inaturalist.org/photos/13521979), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/13521979/large.jpg)
+- [Simon Musila](https://www.inaturalist.org/photos/663155192), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/663155192/large.jpg)
+- [katiesan](https://www.inaturalist.org/photos/219449437), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/219449437/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): silvery frosting is on
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stefan van Lieshout](https://www.inaturalist.org/photos/274835), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/274835/large.jpg)
 
 ## Review
 

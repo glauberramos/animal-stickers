@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Husson's yellow bat sh
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Isabella Miranda](https://www.inaturalist.org/photos/449926763), All rights reserved · [image](https://static.inaturalist.org/photos/449926763/large.jpeg)
 
 ## Review
 

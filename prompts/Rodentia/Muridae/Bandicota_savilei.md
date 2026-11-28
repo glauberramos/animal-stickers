@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): paler sandy-brown and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [lordworm_cryptopsy](https://www.inaturalist.org/photos/453451052), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/453451052/large.jpeg)
+- [Kittipong Chaisiri](https://www.inaturalist.org/photos/201564045), All rights reserved · [image](https://static.inaturalist.org/photos/201564045/large.jpeg)
+- [Paisin Lekcharoen](https://www.inaturalist.org/photos/253032307), All rights reserved · [image](https://static.inaturalist.org/photos/253032307/large.jpeg)
 
 ## Review
 

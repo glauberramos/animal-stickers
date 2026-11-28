@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a greyish hoary 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Andrés Camilo Montes-Correa](https://www.inaturalist.org/photos/220711908), All rights reserved · [image](https://static.inaturalist.org/photos/220711908/large.jpg)
+- [Juan Fernando Alzate.](https://www.inaturalist.org/photos/57625548), All rights reserved · [image](https://static.inaturalist.org/photos/57625548/large.jpeg)
+- [Omar Daniel Leon-Alvarado](https://www.inaturalist.org/photos/259969715), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259969715/large.jpeg)
+- [Luis Francisco Madriñán](https://www.inaturalist.org/photos/57501484), All rights reserved · [image](https://static.inaturalist.org/photos/57501484/large.jpeg)
 
 ## Review
 

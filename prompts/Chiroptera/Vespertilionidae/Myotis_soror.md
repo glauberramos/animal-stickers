@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): warmer reddish-cinnamo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/77081975), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77081975/large.jpeg)
+- [張恒嘉](https://www.inaturalist.org/observations/131985612), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/224696899/large.jpg)
 
 ## Review
 

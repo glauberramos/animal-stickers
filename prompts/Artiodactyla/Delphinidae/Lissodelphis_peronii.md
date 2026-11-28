@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has much more white, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Santiago Imberti](https://www.inaturalist.org/photos/27894216), All rights reserved · [image](https://static.inaturalist.org/photos/27894216/large.jpg)
+- [Toby Dickson](https://www.inaturalist.org/photos/57937100), All rights reserved · [image](https://static.inaturalist.org/photos/57937100/large.jpg)
+- [Adrien Pajot](https://www.inaturalist.org/observations/191359923), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/335679982/large.jpeg)
+- [Declan Troy](https://www.inaturalist.org/observations/216118996), All rights reserved · [image](https://static.inaturalist.org/photos/382181878/large.jpg)
 
 ## Review
 

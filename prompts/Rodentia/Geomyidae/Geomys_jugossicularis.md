@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler sandy-tan and sl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Robert Dowler](https://www.inaturalist.org/photos/509195313), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/509195313/large.jpg)
+- [Lisa Edwards](https://www.inaturalist.org/photos/211160718), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/211160718/large.jpg)
 
 ## Review
 

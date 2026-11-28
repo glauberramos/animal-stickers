@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Biak naked-backed frui
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Scott Baker](https://www.inaturalist.org/photos/298750349), All rights reserved · [image](https://static.inaturalist.org/photos/298750349/large.jpeg)
 
 ## Review
 

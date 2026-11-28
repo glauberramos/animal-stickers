@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): plainer and darker gre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [toohey-forest-wildlife](https://www.inaturalist.org/photos/343059506), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/343059506/large.jpg)
+- [emsleysacko](https://www.inaturalist.org/observations/293658032), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/671983814/large.jpg)
+- [junningwu](https://www.inaturalist.org/observations/360146944), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/657162329/large.jpg)
 
 ## Review
 

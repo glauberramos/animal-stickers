@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw as the smaller As
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Abdel Bizid](https://www.inaturalist.org/photos/370761216), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/370761216/large.jpg)
 
 ## Review
 

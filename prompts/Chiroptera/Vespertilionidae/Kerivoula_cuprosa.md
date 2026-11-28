@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): uniform coppery woolly
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/281072), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/281072/large.jpg)
+- [Paul_Webala](https://www.inaturalist.org/observations/705219), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/884280/large.jpg)
+- [Mateusz Ciechanowski](https://www.inaturalist.org/observations/272213368), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/489721639/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): back is darker and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Venkat Sankar](https://www.inaturalist.org/photos/605270976), All rights reserved · [image](https://static.inaturalist.org/photos/605270976/large.jpg)
 
 ## Review
 

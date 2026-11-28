@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): brighter and larger-lo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Saifudeen Muhammad](https://www.inaturalist.org/photos/739135338), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/739135338/large.jpg)
+- [Nigel Harripersad](https://www.inaturalist.org/observations/406338041), All rights reserved · [image](https://static.inaturalist.org/photos/746527842/large.jpg)
 
 ## Review
 

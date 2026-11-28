@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Valparaiso Myotis shou
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Cris Naturalista](https://www.inaturalist.org/photos/444194496), All rights reserved · [image](https://static.inaturalist.org/photos/444194496/large.jpeg)
 
 ## Review
 

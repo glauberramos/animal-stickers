@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a dusky grey throa
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kyle Finn](https://www.inaturalist.org/photos/24582242), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/24582242/large.jpeg)
+- [Adriano Tsinigine](https://www.inaturalist.org/observations/99117760), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/165159985/large.jpeg)
+- [Emily Pollom](https://www.inaturalist.org/observations/97499129), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/162160944/large.jpeg)
 
 ## Review
 

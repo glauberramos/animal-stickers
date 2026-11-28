@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): red bald uakari has a 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [lorena1225](https://www.inaturalist.org/photos/479374743), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/479374743/large.jpeg)
+- [Ipaat](https://www.inaturalist.org/photos/367821098), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/367821098/large.jpg)
+- [Roberta Zouain](https://www.inaturalist.org/photos/367821108), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/367821108/large.jpg)
+- [Zoological Society of London.; Zoological Society of London.](https://www.inaturalist.org/photos/366481083), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366481083/large.jpg)
 
 ## Review
 

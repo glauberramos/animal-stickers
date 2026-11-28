@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): neck mark is a narrow 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [kuanling Kang](https://www.inaturalist.org/photos/211043340), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/211043340/large.jpg)
+- [Rohan Chakravarty](https://www.inaturalist.org/photos/743276763), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/743276763/large.jpg)
+- [游羽暄](https://www.inaturalist.org/photos/510082151), All rights reserved · [image](https://static.inaturalist.org/photos/510082151/large.jpg)
+- [Rohit Chakravarty](https://www.inaturalist.org/observations/406984365), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/747822477/large.jpg)
 
 ## Review
 

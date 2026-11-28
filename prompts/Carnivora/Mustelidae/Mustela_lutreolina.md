@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker chocolate-brown
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ahmad Mursyid](https://www.inaturalist.org/photos/28924715), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28924715/large.jpg)
+- [Luke Foster](https://www.inaturalist.org/photos/764645938), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/764645938/large.jpg)
+- [khalebyordan](https://www.inaturalist.org/photos/565291049), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/565291049/large.jpg)
+- [mnjanra](https://www.inaturalist.org/photos/534798715), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/534798715/large.jpg)
 
 ## Review
 

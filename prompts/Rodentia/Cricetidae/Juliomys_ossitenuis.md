@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): delicate red-nosed tre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [leopivovar](https://www.inaturalist.org/photos/349385622), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/349385622/large.jpg)
+- [Norton Santos](https://www.inaturalist.org/photos/262038469), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/262038469/large.jpg)
+- [Rodrigo Amaral](https://www.inaturalist.org/observations/381779209), All rights reserved · [image](https://static.inaturalist.org/photos/698603727/large.jpg)
+- [Pedro Paz](https://www.inaturalist.org/observations/412276206), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/758578682/large.jpg)
 
 ## Review
 

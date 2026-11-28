@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): plain brown and very s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Woraphot Bunkhwamdi](https://www.inaturalist.org/photos/292797330), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292797330/large.jpg)
+- [pemimook](https://www.inaturalist.org/observations/273778693), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/492324278/large.jpg)
+- [Pachara Gu Dark](https://www.inaturalist.org/observations/276533918), All rights reserved · [image](https://static.inaturalist.org/photos/496562926/large.jpg)
+- [Pipat Soisook](https://www.inaturalist.org/observations/273962162), All rights reserved · [image](https://static.inaturalist.org/photos/492597428/large.jpg)
 
 ## Review
 

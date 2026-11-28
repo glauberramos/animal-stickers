@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw a slightly plaine
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pian](https://www.inaturalist.org/photos/572655581), All rights reserved · [image](https://static.inaturalist.org/photos/572655581/large.jpg)
 
 ## Review
 

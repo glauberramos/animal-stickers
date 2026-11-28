@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and less heavy
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Roberto Sindaco](https://www.inaturalist.org/photos/1537523), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1537523/large.JPG)
 
 ## Review
 

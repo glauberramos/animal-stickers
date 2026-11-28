@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and darker-bod
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vincent Rufray](https://www.inaturalist.org/photos/366073375), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366073375/large.jpeg)
+- [uriotsylvain](https://www.inaturalist.org/photos/430449520), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/430449520/large.jpeg)
 
 ## Review
 

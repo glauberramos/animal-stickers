@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has a conspicuous crea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [delimaelsa](https://www.inaturalist.org/photos/60459138), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60459138/large.jpg)
+- [Joshua Ramos [🍄‍🟫🇵🇭]](https://www.inaturalist.org/observations/245499855), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/438095793/large.jpeg)
 
 ## Review
 

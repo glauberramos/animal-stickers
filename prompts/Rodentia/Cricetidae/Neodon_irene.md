@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and warmer bro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vincent Wang](https://www.inaturalist.org/photos/330480681), All rights reserved · [image](https://static.inaturalist.org/photos/330480681/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): slimmer and less heavy
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zarek Cockar](https://www.inaturalist.org/photos/158584757), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/158584757/large.jpeg)
+- [Mike King](https://www.inaturalist.org/observations/321416529), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/581284805/large.jpg)
+- [Jane Kempler &amp; Andrew Goldby Freelance](https://www.inaturalist.org/observations/265265896), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/476446739/large.jpg)
+- [William Lewis](https://www.inaturalist.org/observations/244373979), All rights reserved · [image](https://static.inaturalist.org/photos/435873156/large.jpg)
 
 ## Review
 

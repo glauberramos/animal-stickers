@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): ears are shorter and l
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Olivier Testa](https://www.inaturalist.org/photos/51329562), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/51329562/large.jpg)
+- [Stanislas](https://www.inaturalist.org/observations/339608095), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/617829966/large.jpg)
 
 ## Review
 

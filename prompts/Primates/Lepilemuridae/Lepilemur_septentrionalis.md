@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): Sahafary Sportive Lemu
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Royle Safaris](https://www.inaturalist.org/photos/311225735), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/311225735/large.jpeg)
+- [mscaus](https://www.inaturalist.org/observations/246855209), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/440772496/large.jpg)
+- [Max S](https://www.inaturalist.org/observations/240967216), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/429390680/large.jpeg)
 
 ## Review
 

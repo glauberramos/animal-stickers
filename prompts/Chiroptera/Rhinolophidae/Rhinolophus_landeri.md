@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and lighter-bo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/665382), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/665382/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/observations/8551394), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/11426415/large.jpg)
+- [Adeyanju Temidayo Esther](https://www.inaturalist.org/observations/20360885), All rights reserved · [image](https://static.inaturalist.org/photos/31439225/large.jpg)
+- [Paul_Webala](https://www.inaturalist.org/observations/569181), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723697/large.jpg)
 
 ## Review
 

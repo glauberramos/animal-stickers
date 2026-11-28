@@ -35,6 +35,9 @@ Difference from the most similar species (must be shown): paler sandy island bat
 ## References
 
 - [Novaes RLM, Cláudio VC, Larsen RJ, Wilson DE, Weksler M, Moratelli R (2021) The taxonomic status of Myotis nesopolus lar](https://commons.wikimedia.org/wiki/File:Myotis_(10.3897-zookeys.1015.59248)_Figure_5.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Myotis_%2810.3897-zookeys.1015.59248%29_Figure_5.jpg/1280px-Myotis_%2810.3897-zookeys.1015.59248%29_Figure_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Sergio Solari](https://www.inaturalist.org/photos/408057), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/408057/large.JPG)
+- [Orlando Padilla](https://www.inaturalist.org/observations/251120846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/449266627/large.jpeg)
+- [femimeaux](https://www.inaturalist.org/observations/354668398), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/646963146/large.jpg)
 
 ## Review
 

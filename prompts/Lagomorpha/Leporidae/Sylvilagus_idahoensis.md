@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): far smaller, with shor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nelson Stauffer](https://www.inaturalist.org/photos/32474), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/32474/large.jpg)
+- [Paul Carter](https://www.inaturalist.org/photos/440521899), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/440521899/large.jpg)
+- [Mason Maron](https://www.inaturalist.org/photos/262933028), All rights reserved · [image](https://static.inaturalist.org/photos/262933028/large.jpg)
+- [Holly Coates](https://www.inaturalist.org/photos/79417675), All rights reserved · [image](https://static.inaturalist.org/photos/79417675/large.jpg)
 
 ## Review
 

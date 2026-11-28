@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): shorter-tailed and blu
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Theodore](https://www.inaturalist.org/photos/108788596), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/108788596/large.jpg)
+- [William Thomas Blanford](https://www.inaturalist.org/photos/54825474), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/54825474/large.jpg)
 
 ## Review
 

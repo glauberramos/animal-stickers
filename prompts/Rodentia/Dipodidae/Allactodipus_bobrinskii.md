@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): three-toed hind feet, 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mickss](https://www.inaturalist.org/photos/668533671), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/668533671/large.jpg)
 
 ## Review
 

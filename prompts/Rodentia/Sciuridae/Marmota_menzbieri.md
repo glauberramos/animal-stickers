@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller and shorter-ta
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Андрей Ожегов (Andrey Ojegov)](https://www.inaturalist.org/photos/395629308), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/395629308/large.jpeg)
+- [Василий Егоров](https://www.inaturalist.org/photos/531815648), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/531815648/large.jpg)
+- [Наталья Бешко](https://www.inaturalist.org/photos/150384323), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/150384323/large.jpeg)
+- [Shakhzod Dekhkonov](https://www.inaturalist.org/photos/347458480), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/347458480/large.jpg)
 
 ## Review
 

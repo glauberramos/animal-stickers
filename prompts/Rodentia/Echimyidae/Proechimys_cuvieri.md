@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): coarse spiny reddish c
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Josh van der Meulen](https://www.inaturalist.org/photos/361912800), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/361912800/large.jpg)
+- [augustinbussac](https://www.inaturalist.org/photos/470619712), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/470619712/large.jpeg)
+- [Roger Le Guen](https://www.inaturalist.org/photos/224567202), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/224567202/large.jpg)
+- [Marllus Rafael Almeida](https://www.inaturalist.org/photos/605931246), All rights reserved · [image](https://static.inaturalist.org/photos/605931246/large.jpg)
 
 ## Review
 

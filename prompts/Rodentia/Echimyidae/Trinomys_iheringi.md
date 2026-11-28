@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has coarse spiny reddi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [edvandroabreuribeiro](https://www.inaturalist.org/photos/236257441), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/236257441/large.jpeg)
+- [Ricardo Bovendorp](https://www.inaturalist.org/photos/116085469), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/116085469/large.jpeg)
+- [Raul Faria Junior](https://www.inaturalist.org/photos/677358740), All rights reserved · [image](https://static.inaturalist.org/photos/677358740/large.jpg)
+- [nena_bergallo](https://www.inaturalist.org/photos/129432180), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129432180/large.jpg)
 
 ## Review
 

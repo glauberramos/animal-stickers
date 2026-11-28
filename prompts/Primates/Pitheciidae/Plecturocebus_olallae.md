@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Olalla's titi should h
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jgrogers](https://www.inaturalist.org/photos/455738981), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455738981/large.jpg)
 
 ## Review
 

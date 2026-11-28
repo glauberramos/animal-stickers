@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a longer, narrower
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/1368666), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1368666/large.jpg)
 
 ## Review
 

@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much smaller and darke
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [adachornelia](https://www.inaturalist.org/photos/5325265), All rights reserved · [image](https://static.inaturalist.org/photos/5325265/large.jpg)
+- [Ramzie Rosli](https://www.inaturalist.org/observations/121322617), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/205284562/large.jpeg)
+- [Pipat Soisook](https://www.inaturalist.org/observations/149122536), All rights reserved · [image](https://static.inaturalist.org/photos/256915102/large.jpg)
 
 ## Review
 

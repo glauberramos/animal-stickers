@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show a sharper white b
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul Carter](https://www.inaturalist.org/photos/415819082), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/415819082/large.jpg)
+- [pfaucher](https://www.inaturalist.org/observations/347165258), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/632954006/large.jpg)
+- [Thành Phan](https://www.inaturalist.org/observations/357394581), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/651854731/large.jpg)
+- [William Lewis](https://www.inaturalist.org/observations/414238243), All rights reserved · [image](https://static.inaturalist.org/photos/762532882/large.jpg)
 
 ## Review
 

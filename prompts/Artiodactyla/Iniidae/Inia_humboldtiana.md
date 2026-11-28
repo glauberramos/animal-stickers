@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a much longer beak
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Christian Nunes](https://www.inaturalist.org/photos/102101329), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/102101329/large.jpg)
+- [Andrés F Salazar](https://www.inaturalist.org/photos/715967549), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/715967549/large.jpg)
+- [Martin Mandák](https://www.inaturalist.org/photos/603284708), All rights reserved · [image](https://static.inaturalist.org/photos/603284708/large.jpg)
+- [David Jeffrey Ringer](https://www.inaturalist.org/photos/60743294), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60743294/large.jpg)
 
 ## Review
 

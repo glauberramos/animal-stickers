@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): more grey-brown and ro
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Todd Fitzgerald](https://www.inaturalist.org/photos/19289170), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/19289170/large.jpeg)
+- [Chris Harrison](https://www.inaturalist.org/photos/578184), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/578184/large.jpg)
+- [Kenedy Seilhan](https://www.inaturalist.org/photos/13316025), All rights reserved · [image](https://static.inaturalist.org/photos/13316025/large.jpeg)
+- [J Michael Roth](https://www.inaturalist.org/photos/164092513), All rights reserved · [image](https://static.inaturalist.org/photos/164092513/large.jpeg)
 
 ## Review
 

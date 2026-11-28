@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): rounder shorter ears a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Manuel Ruedi](https://www.inaturalist.org/photos/112149474), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/112149474/large.jpeg)
+- [Yuzefovich Alexander](https://www.inaturalist.org/observations/254425423), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455715881/large.jpeg)
+- [鐦鍆錒/锎钔锕（Man Hoimoon）](https://www.inaturalist.org/observations/326706025), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/591752362/large.jpg)
+- [emanon](https://www.inaturalist.org/observations/258555501), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/463920227/large.jpeg)
 
 ## Review
 

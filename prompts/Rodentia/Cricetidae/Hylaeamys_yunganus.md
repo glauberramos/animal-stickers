@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): smaller, with tail abo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Norbert VERNEAU](https://www.inaturalist.org/photos/591719074), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/591719074/large.jpg)
+- [Alex Bentley](https://www.inaturalist.org/photos/514717413), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/514717413/large.jpg)
+- [jwiske](https://www.inaturalist.org/photos/367355156), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/367355156/large.jpeg)
+- [Bruno R. Möller](https://www.inaturalist.org/observations/213764128), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/377770431/large.jpeg)
 
 ## Review
 

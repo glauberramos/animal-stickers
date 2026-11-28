@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger, heavier-headed
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/355894), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/355894/large.jpg)
+- [Natalie Weber](https://www.inaturalist.org/observations/55340255), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/88112506/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger and much warmer
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/29255612), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/29255612/large.jpg)
+- [Emily Lara Mena](https://www.inaturalist.org/observations/354018114), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/645878852/large.jpg)
+- [Diego J. Lizcano](https://www.inaturalist.org/observations/117092), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/167301/large.jpg)
+- [David Torres](https://www.inaturalist.org/observations/20244063), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31245416/large.png)
 
 ## Review
 

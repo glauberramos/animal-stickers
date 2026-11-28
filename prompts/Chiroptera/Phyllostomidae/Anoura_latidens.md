@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): broader, heavier muzzl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Diego Torres Arboleda](https://www.inaturalist.org/photos/416433), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/416433/large.jpg)
+- [Juan A. Medina-Gallo](https://www.inaturalist.org/observations/209160571), All rights reserved · [image](https://static.inaturalist.org/photos/370129904/large.jpg)
 
 ## Review
 

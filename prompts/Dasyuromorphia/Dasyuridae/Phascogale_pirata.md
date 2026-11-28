@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and paler nort
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [creator:John Gould](https://www.inaturalist.org/photos/4309980), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4309980/large.jpg)
 
 ## Review
 

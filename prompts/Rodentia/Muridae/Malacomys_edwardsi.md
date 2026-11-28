@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): softer reddish-brown s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [emilyjackjack](https://www.inaturalist.org/photos/671581547), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/671581547/large.jpg)
 
 ## Review
 

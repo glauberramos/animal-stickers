@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a noticeably swoll
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Geoffrey Gomes](https://www.inaturalist.org/photos/1549486), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1549486/large.JPG)
+- [uriotsylvain](https://www.inaturalist.org/observations/241727404), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/430850471/large.jpeg)
+- [Talef Maria Fadul](https://www.inaturalist.org/observations/82203117), All rights reserved · [image](https://static.inaturalist.org/photos/134898774/large.jpeg)
+- [Vincent Rufray](https://www.inaturalist.org/observations/206994588), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366087759/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): less uniformly copper-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [dougnaturalist](https://www.inaturalist.org/photos/604227782), All rights reserved · [image](https://static.inaturalist.org/photos/604227782/large.jpg)
+- [Viktor Björkert](https://www.inaturalist.org/photos/301050304), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/301050304/large.jpeg)
+- [jean jacques gozard](https://www.inaturalist.org/photos/524918306), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/524918306/large.jpg)
+- [danieltiger07](https://www.inaturalist.org/photos/306116220), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/306116220/large.jpg)
 
 ## Review
 

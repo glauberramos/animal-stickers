@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): show the Montagne d’
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [pfaucher](https://www.inaturalist.org/photos/322198286), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/322198286/large.jpeg)
+- [Royle Safaris](https://www.inaturalist.org/photos/311225585), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/311225585/large.jpeg)
+- [mschneider](https://www.inaturalist.org/photos/311572174), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/311572174/large.jpg)
+- [Andrianiaina Angelo](https://www.inaturalist.org/observations/281050282), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/504833037/large.jpg)
 
 ## Review
 

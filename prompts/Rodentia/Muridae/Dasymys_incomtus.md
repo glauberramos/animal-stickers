@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): shaggier, rounder wetl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Martin Terblanche](https://www.inaturalist.org/photos/58967213), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58967213/large.jpg)
+- [augustofaustino](https://www.inaturalist.org/observations/348709979), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/636013329/large.jpg)
 
 ## Review
 

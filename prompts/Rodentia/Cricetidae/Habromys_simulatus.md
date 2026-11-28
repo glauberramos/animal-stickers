@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): tail is longer and mor
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Venkat Sankar](https://www.inaturalist.org/photos/760281932), All rights reserved · [image](https://static.inaturalist.org/photos/760281932/large.jpg)
 
 ## Review
 

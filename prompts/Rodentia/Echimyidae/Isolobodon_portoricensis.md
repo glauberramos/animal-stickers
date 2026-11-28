@@ -35,6 +35,7 @@ Difference from the most similar species (must be shown): more compact and lower
 ## References
 
 - [Skye McDavid](https://www.inaturalist.org/photos/618500053), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/618500053/large.jpg)
+- [derick_gil](https://www.inaturalist.org/photos/122209907), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/122209907/large.jpg)
 
 ## Review
 

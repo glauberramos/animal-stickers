@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and greyer, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Stephen Mahony](https://www.inaturalist.org/photos/623798602), All rights reserved · [image](https://static.inaturalist.org/photos/623798602/large.jpg)
+- [davidwmnelson](https://www.inaturalist.org/photos/59874893), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/59874893/large.jpeg)
 
 ## Review
 

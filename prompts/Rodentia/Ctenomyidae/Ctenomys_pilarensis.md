@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): paler sandy-buff and m
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Maxim Koschmann](https://www.inaturalist.org/photos/284192984), All rights reserved · [image](https://static.inaturalist.org/photos/284192984/large.jpg)
+- [hannesgiglot](https://www.inaturalist.org/observations/406410079), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/746670146/large.jpg)
+- [Axl Mortier](https://www.inaturalist.org/observations/408087700), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/750064667/large.jpg)
+- [timble](https://www.inaturalist.org/observations/410366172), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/754705766/large.jpg)
 
 ## Review
 

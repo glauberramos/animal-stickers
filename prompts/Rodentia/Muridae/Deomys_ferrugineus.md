@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has a clean white bell
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Methode Majyambere](https://www.inaturalist.org/photos/101585576), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/101585576/large.jpeg)
+- [Emily Rampling](https://www.inaturalist.org/observations/189830585), All rights reserved · [image](https://static.inaturalist.org/photos/332650660/large.jpeg)
+- [demos7](https://www.inaturalist.org/observations/256557748), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/460024314/large.jpg)
 
 ## Review
 

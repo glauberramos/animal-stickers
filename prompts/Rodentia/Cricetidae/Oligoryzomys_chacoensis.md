@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): paler sandy Chaco colo
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Diego Santana](https://www.inaturalist.org/photos/179883083), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/179883083/large.jpg)
+- [Jono Dashper](https://www.inaturalist.org/observations/155741838), All rights reserved · [image](https://static.inaturalist.org/photos/269247459/large.jpeg)
 
 ## Review
 

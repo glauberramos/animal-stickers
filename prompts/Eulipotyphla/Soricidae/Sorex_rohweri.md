@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker and sootier ove
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ryan O'Donnell](https://www.inaturalist.org/photos/93912620), All rights reserved · [image](https://static.inaturalist.org/photos/93912620/large.jpeg)
 
 ## Review
 

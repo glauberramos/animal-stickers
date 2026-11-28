@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): smaller and duller gre
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jorgebrito](https://www.inaturalist.org/photos/106954295), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106954295/large.jpg)
+- [L. Vivar.](https://www.inaturalist.org/photos/30030788), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30030788/large.jpg)
 
 ## Review
 

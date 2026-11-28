@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): adult male has only a 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Christopher Laszlo Bonis](https://www.inaturalist.org/photos/408918289), All rights reserved · [image](https://static.inaturalist.org/photos/408918289/large.jpeg)
+- [J.R. Forster](https://www.inaturalist.org/photos/238656945), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/238656945/large.jpg)
 
 ## Review
 

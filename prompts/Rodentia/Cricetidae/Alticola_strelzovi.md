@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): head is lower and flat
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Наталия](https://www.inaturalist.org/photos/314588177), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314588177/large.jpeg)
+- [Денис Жбир](https://www.inaturalist.org/photos/130445180), All rights reserved · [image](https://static.inaturalist.org/photos/130445180/large.jpeg)
+- [evysotsky](https://www.inaturalist.org/photos/103319846), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103319846/large.jpg)
+- [Elena Shnayder](https://www.inaturalist.org/observations/136472092), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/232818924/large.jpeg)
 
 ## Review
 

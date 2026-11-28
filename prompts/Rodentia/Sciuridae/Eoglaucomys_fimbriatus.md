@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): much smaller and grey-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Azan Khan](https://www.inaturalist.org/photos/526022081), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/526022081/large.jpg)
+- [aary](https://www.inaturalist.org/photos/279349409), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/279349409/large.jpg)
+- [Dhyey Shah](https://www.inaturalist.org/photos/278906814), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/278906814/large.jpg)
+- [mohebullah2002](https://www.inaturalist.org/photos/324409258), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/324409258/large.jpeg)
 
 ## Review
 

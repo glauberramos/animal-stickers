@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it as a grey-brow
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Marllus Rafael Almeida](https://www.inaturalist.org/photos/98232366), All rights reserved · [image](https://static.inaturalist.org/photos/98232366/large.jpg)
+- [Diego Matheus de Mello Mendes](https://www.inaturalist.org/observations/316878070), All rights reserved · [image](https://static.inaturalist.org/photos/572551163/large.jpg)
 
 ## Review
 

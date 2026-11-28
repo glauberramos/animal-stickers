@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a longer, almost h
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Estefanía Sorizo Ndá](https://www.inaturalist.org/photos/533892300), All rights reserved · [image](https://static.inaturalist.org/photos/533892300/large.jpg)
 
 ## Review
 

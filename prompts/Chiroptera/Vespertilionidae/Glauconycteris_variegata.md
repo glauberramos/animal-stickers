@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has strongly variegate
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jakob Fahr](https://www.inaturalist.org/photos/274061), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/274061/large.jpg)
+- [Piotr Naskrecki](https://www.inaturalist.org/photos/77781007), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/77781007/large.jpg)
+- [Dawn Cory Toussaint](https://www.inaturalist.org/observations/38573839), All rights reserved · [image](https://static.inaturalist.org/photos/61324424/large.jpg)
+- [Dewald du Plessis](https://www.inaturalist.org/observations/309757972), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/558997341/large.jpg)
 
 ## Review
 

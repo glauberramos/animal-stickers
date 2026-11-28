@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): larger and more woolly
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Parinya Pawangkhanant](https://www.inaturalist.org/photos/118503043), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/118503043/large.jpeg)
+- [Greg Easton](https://www.inaturalist.org/observations/417238200), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/768541482/large.jpg)
 
 ## Review
 

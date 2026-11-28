@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): ears are separate rath
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [José G. Martínez-Fonseca](https://www.inaturalist.org/photos/466701343), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/466701343/large.jpeg)
+- [chrismeyer](https://www.inaturalist.org/photos/1534872), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1534872/large.jpg)
+- [zbwildlife](https://www.inaturalist.org/observations/412626192), All rights reserved · [image](https://static.inaturalist.org/photos/759290712/large.jpg)
+- [Ken Oeser](https://www.inaturalist.org/observations/412917263), All rights reserved · [image](https://static.inaturalist.org/photos/759878458/large.jpg)
 
 ## Review
 

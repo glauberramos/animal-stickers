@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): nose leaf has three ve
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul_Webala](https://www.inaturalist.org/photos/723825), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723825/large.jpg)
+- [julie dewilde](https://www.inaturalist.org/photos/185771), All rights reserved · [image](https://static.inaturalist.org/photos/185771/large.jpg)
+- [Beranrd Risky Agwanda](https://www.inaturalist.org/photos/257141), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/257141/large.jpg)
+- [Ingrid Kaipf](https://www.inaturalist.org/observations/1160097), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1462354/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and finer-buil
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [CORDENOS Thierry](https://www.inaturalist.org/observations/326325109), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/590990971/large.jpg)
 
 ## Review
 

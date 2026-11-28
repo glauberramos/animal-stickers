@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Gunning's golden mole 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vincent Egan](https://www.inaturalist.org/photos/157739987), All rights reserved · [image](https://static.inaturalist.org/photos/157739987/large.jpeg)
 
 ## Review
 

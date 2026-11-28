@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): generally colder grey 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Anatoly Kotlov](https://www.inaturalist.org/photos/57018379), All rights reserved · [image](https://static.inaturalist.org/photos/57018379/large.jpg)
 
 ## Review
 

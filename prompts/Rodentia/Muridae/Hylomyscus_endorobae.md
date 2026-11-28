@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and darker, wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Zarek Cockar](https://www.inaturalist.org/photos/8409011), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8409011/large.jpeg)
 
 ## Review
 

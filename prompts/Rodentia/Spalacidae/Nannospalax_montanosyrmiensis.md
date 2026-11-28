@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): has protruding orange 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Vincze Tibor](https://www.inaturalist.org/photos/579718401), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/579718401/large.jpg)
+- [Éva Kovács](https://www.inaturalist.org/photos/647824779), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/647824779/large.jpg)
+- [Csaba Bán](https://www.inaturalist.org/observations/363374545), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/663296265/large.jpg)
 
 ## Review
 

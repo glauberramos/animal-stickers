@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shorter-tailed Himalay
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Laxmi Rai](https://www.inaturalist.org/photos/164717267), All rights reserved · [image](https://static.inaturalist.org/photos/164717267/large.jpeg)
+- [Lagay Tshering](https://www.inaturalist.org/photos/427877807), All rights reserved · [image](https://static.inaturalist.org/photos/427877807/large.jpeg)
+- [Sikkim Birds](https://www.inaturalist.org/photos/468376307), All rights reserved · [image](https://static.inaturalist.org/photos/468376307/large.jpeg)
+- [Luson Prakash Gogoi](https://www.inaturalist.org/photos/760344553), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/760344553/large.jpg)
 
 ## Review
 

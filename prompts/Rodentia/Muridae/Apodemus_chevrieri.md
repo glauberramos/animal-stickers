@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): warmer ochre-brown upp
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [高任飞](https://www.inaturalist.org/photos/678980722), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/678980722/large.jpg)
 
 ## Review
 

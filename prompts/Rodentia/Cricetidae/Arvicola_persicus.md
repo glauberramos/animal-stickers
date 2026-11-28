@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): much smaller and vole-
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ahmad Mahmoudi](https://www.inaturalist.org/observations/277292763), All rights reserved · [image](https://static.inaturalist.org/photos/497916831/large.jpg)
+- [Kamran Laknsb](https://www.inaturalist.org/observations/292586597), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/526547563/large.jpg)
 
 ## Review
 

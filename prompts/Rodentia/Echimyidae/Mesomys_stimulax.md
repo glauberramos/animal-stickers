@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): draw it as a redder, m
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Pedro Peloso](https://www.inaturalist.org/photos/335799386), All rights reserved · [image](https://static.inaturalist.org/photos/335799386/large.jpg)
+- [IPBio - Reserva Jutuarana](https://www.inaturalist.org/photos/484818053), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/484818053/large.jpeg)
+- [Otávio Vulcão](https://www.inaturalist.org/photos/348328771), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/348328771/large.jpeg)
+- [Erika Berenguer](https://www.inaturalist.org/photos/266084671), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/266084671/large.jpeg)
 
 ## Review
 

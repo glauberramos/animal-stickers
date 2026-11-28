@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): duller and darker over
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Edem Archibong Eniang](https://www.inaturalist.org/photos/334321232), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/334321232/large.jpeg)
+- [A. C. Tatarinov](https://www.inaturalist.org/photos/366429019), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366429019/large.jpg)
 
 ## Review
 

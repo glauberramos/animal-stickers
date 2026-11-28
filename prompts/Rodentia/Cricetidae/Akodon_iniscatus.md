@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): shorter-tailed, stocki
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [marshallm7](https://www.inaturalist.org/photos/613531546), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/613531546/large.jpg)
+- [Miguel Angel Avalos](https://www.inaturalist.org/photos/358717854), All rights reserved · [image](https://static.inaturalist.org/photos/358717854/large.jpg)
 
 ## Review
 

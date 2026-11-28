@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker grey-brown and 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ryan O'Donnell](https://www.inaturalist.org/photos/48102859), All rights reserved · [image](https://static.inaturalist.org/photos/48102859/large.jpeg)
+- [Alice Abela](https://www.inaturalist.org/photos/13833718), All rights reserved · [image](https://static.inaturalist.org/photos/13833718/large.jpg)
+- [Mike Cardwell](https://www.inaturalist.org/observations/8068882), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/10694640/large.jpeg)
+- [Jason K.](https://www.inaturalist.org/observations/18735738), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/28687436/large.jpg)
 
 ## Review
 

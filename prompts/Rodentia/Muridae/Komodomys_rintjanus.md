@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): heavier-bodied with br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Shashank Uma Deepak](https://www.inaturalist.org/observations/249675587), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/446363916/large.jpg)
+- [Jake Smith](https://www.inaturalist.org/observations/199638092), All rights reserved · [image](https://static.inaturalist.org/photos/352097857/large.jpg)
+- [feli12345](https://www.inaturalist.org/observations/381308650), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/697691058/large.jpg)
+- [kenty_8881](https://www.inaturalist.org/observations/223032386), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/395145279/large.jpg)
 
 ## Review
 

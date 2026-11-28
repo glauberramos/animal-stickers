@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Desmalopex microleucop
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Lorenzo Vinciguerra](https://www.inaturalist.org/photos/31612172), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31612172/large.jpg)
 
 ## Review
 

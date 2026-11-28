@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Laotian giant flying s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [antelopeeyes](https://www.inaturalist.org/photos/278775005), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/278775005/large.jpg)
 
 ## Review
 

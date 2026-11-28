@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it as a northern 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Venkat Sankar](https://www.inaturalist.org/photos/334092341), All rights reserved · [image](https://static.inaturalist.org/photos/334092341/large.jpeg)
+- [Thomas Hiller (he/him)](https://www.inaturalist.org/observations/116297515), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/196295945/large.jpg)
 
 ## Review
 

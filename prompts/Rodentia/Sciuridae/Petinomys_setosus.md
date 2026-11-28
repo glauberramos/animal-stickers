@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): lacks the reddish-oran
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Patta Vangtal](https://www.inaturalist.org/photos/212234743), All rights reserved · [image](https://static.inaturalist.org/photos/212234743/large.jpg)
+- [Chien Lee](https://www.inaturalist.org/photos/57789154), All rights reserved · [image](https://static.inaturalist.org/photos/57789154/large.jpg)
+- [Jay Ballard](https://www.inaturalist.org/photos/241150713), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/241150713/large.jpg)
+- [BioM_Akekachoke.B](https://www.inaturalist.org/observations/111759168), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/188705882/large.jpeg)
 
 ## Review
 

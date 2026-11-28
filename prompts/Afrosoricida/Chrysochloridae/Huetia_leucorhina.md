@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): darker Congo animal wi
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Rod Cassidy](https://www.inaturalist.org/photos/99776121), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/99776121/large.jpeg)
+- [Joseph Huet (1827-1903)](https://www.inaturalist.org/photos/17921367), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/17921367/large.jpg)
 
 ## Review
 

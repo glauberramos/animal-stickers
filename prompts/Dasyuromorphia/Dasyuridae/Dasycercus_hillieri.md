@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): shows a dark crest or 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yingyod Lapwong](https://www.inaturalist.org/photos/138476016), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/138476016/large.jpg)
+- [Matt Brun](https://www.inaturalist.org/photos/116584899), All rights reserved · [image](https://static.inaturalist.org/photos/116584899/large.jpeg)
+- [Mike Letnic](https://www.inaturalist.org/observations/45570121), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/72264690/large.jpeg)
+- [Karl Vernes](https://www.inaturalist.org/observations/34190684), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/53779420/large.jpeg)
 
 ## Review
 

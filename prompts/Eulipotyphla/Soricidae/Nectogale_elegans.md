@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has broader webbed pad
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chekiangense Longpotamon](https://www.inaturalist.org/photos/245095067), All rights reserved · [image](https://static.inaturalist.org/photos/245095067/large.jpg)
+- [nekrosprime](https://www.inaturalist.org/observations/394590317), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723412235/large.jpg)
 
 ## Review
 

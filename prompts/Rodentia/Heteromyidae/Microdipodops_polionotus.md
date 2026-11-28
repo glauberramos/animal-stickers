@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): far smaller and rounde
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [jschweg](https://www.inaturalist.org/photos/8525253), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8525253/large.jpg)
+- [Hannah Leabhart](https://www.inaturalist.org/photos/390890411), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/390890411/large.jpg)
+- [Kristine Green](https://www.inaturalist.org/photos/208979401), All rights reserved · [image](https://static.inaturalist.org/photos/208979401/large.jpeg)
+- [jhhmgs90](https://www.inaturalist.org/observations/377292487), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/689924327/large.jpg)
 
 ## Review
 

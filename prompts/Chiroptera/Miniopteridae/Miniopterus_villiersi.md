@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw it as smaller, da
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Natalie Weber](https://www.inaturalist.org/photos/373862), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/373862/large.jpg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): noticeably smaller and
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Kittipong Chaisiri](https://www.inaturalist.org/observations/276899552), All rights reserved · [image](https://static.inaturalist.org/photos/497221871/large.jpeg)
 
 ## Review
 

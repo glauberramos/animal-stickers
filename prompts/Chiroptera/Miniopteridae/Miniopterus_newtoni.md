@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): darker and smaller isl
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ana Rainho](https://www.inaturalist.org/photos/196917), All rights reserved · [image](https://static.inaturalist.org/photos/196917/large.jpg)
+- [Břeněk Michálek](https://www.inaturalist.org/observations/404403197), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/742656300/large.jpg)
+- [nicolas Senator](https://www.inaturalist.org/observations/337963072), All rights reserved · [image](https://static.inaturalist.org/photos/614496831/large.jpg)
+- [ernstklimsa](https://www.inaturalist.org/observations/108799288), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/183254672/large.jpg)
 
 ## Review
 

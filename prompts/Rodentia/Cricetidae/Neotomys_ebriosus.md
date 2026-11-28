@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): much smaller and colde
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [mathieu_fr](https://www.inaturalist.org/photos/297849899), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/297849899/large.jpeg)
+- [Agustina Murgia](https://www.inaturalist.org/photos/219688309), All rights reserved · [image](https://static.inaturalist.org/photos/219688309/large.jpeg)
+- [Oliver Kohler](https://www.inaturalist.org/observations/413832881), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/761716309/large.jpg)
 
 ## Review
 

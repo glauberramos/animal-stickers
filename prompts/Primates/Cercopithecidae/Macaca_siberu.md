@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker overall with a 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Arif Setiawan](https://www.inaturalist.org/photos/463891033), All rights reserved · [image](https://static.inaturalist.org/photos/463891033/large.jpg)
 
 ## Review
 

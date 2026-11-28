@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): stockier, blunter-head
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jake Smith](https://www.inaturalist.org/photos/634317318), All rights reserved · [image](https://static.inaturalist.org/photos/634317318/large.jpg)
+- [anne_monge](https://www.inaturalist.org/photos/761569604), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/761569604/large.jpg)
+- [Prosenjit Dawn](https://www.inaturalist.org/photos/423293800), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/423293800/large.jpeg)
+- [Saurabh Sawant](https://www.inaturalist.org/observations/415799721), All rights reserved · [image](https://static.inaturalist.org/photos/765688122/large.jpg)
 
 ## Review
 

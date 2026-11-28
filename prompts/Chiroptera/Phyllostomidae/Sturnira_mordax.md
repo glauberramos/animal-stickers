@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw it darker and hea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Melquiades Castillo](https://www.inaturalist.org/photos/103677646), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/103677646/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a long thin tail a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [yihangli](https://www.inaturalist.org/photos/534181613), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/534181613/large.jpg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): warmer Balsas-basin gr
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Iván Briseño Hernández](https://www.inaturalist.org/photos/191978689), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/191978689/large.jpeg)
+- [Alejandro Mijangos Betanzos](https://www.inaturalist.org/photos/59511435), All rights reserved · [image](https://static.inaturalist.org/photos/59511435/large.jpg)
+- [Judith Areli Nájera](https://www.inaturalist.org/photos/23248250), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/23248250/large.jpg)
+- [Vazquez -Arroyo, E.](https://www.inaturalist.org/photos/333981400), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/333981400/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): has a conspicuous hair
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Paul Block](https://www.inaturalist.org/photos/539359524), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/539359524/large.jpg)
+- [Ruan I. Stander](https://www.inaturalist.org/photos/703244895), All rights reserved · [image](https://static.inaturalist.org/photos/703244895/large.jpg)
+- [Abdel Bizid](https://www.inaturalist.org/photos/671922467), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/671922467/large.jpg)
+- [Vlada Trailin](https://www.inaturalist.org/photos/373073), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/373073/large.jpg)
 
 ## Review
 

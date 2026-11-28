@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has tiny hidden ears a
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Henry Sandi Amador](https://www.inaturalist.org/photos/93071878), All rights reserved · [image](https://static.inaturalist.org/photos/93071878/large.jpeg)
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker, colder grey-br
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Hari Basnet](https://www.inaturalist.org/photos/43138354), All rights reserved · [image](https://static.inaturalist.org/photos/43138354/large.jpeg)
 
 ## Review
 

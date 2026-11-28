@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): yellow throat mark is 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Александр Гончаров](https://www.inaturalist.org/photos/109871460), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/109871460/large.jpeg)
 
 ## Review
 

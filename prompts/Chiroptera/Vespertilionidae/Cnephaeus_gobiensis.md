@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): much paler and sand-co
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Yuzefovich Alexander](https://www.inaturalist.org/photos/639550145), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/639550145/large.jpg)
 
 ## Review
 

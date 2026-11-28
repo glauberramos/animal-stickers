@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): face pattern is more s
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [ꦩꦸꦲꦩ꧀ꦩꦢ꧀ꦕꦺꦴꦅꦫꦸꦢ꧀ꦢꦶꦱ꧀ꦄꦗ꦳ꦶꦱ꧀](https://www.inaturalist.org/photos/157024077), All rights reserved · [image](https://static.inaturalist.org/photos/157024077/large.jpeg)
+- [Iman Akbar](https://www.inaturalist.org/photos/54457251), CC BY-NC-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/54457251/large.jpeg)
+- [Lucía HS](https://www.inaturalist.org/observations/343322333), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/625352416/large.jpg)
+- [Andrea Aquino](https://www.inaturalist.org/observations/150566125), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/259644902/large.jpg)
 
 ## Review
 

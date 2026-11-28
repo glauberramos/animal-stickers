@@ -34,7 +34,9 @@ Difference from the most similar species (must be shown): browner and slimmer, w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Nereston (Nelinho) Camargo](https://www.inaturalist.org/photos/276302220), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/276302220/large.jpg)
+- [Talita Viana](https://www.inaturalist.org/photos/676647357), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/676647357/large.jpg)
+- [David Barros Muniz](https://www.inaturalist.org/photos/115098820), All rights reserved · [image](https://static.inaturalist.org/photos/115098820/large.jpeg)
 
 ## Review
 

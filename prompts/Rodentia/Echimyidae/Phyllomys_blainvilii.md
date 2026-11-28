@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): golden-rufous overall 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Filipe Amorim](https://www.inaturalist.org/photos/263953586), All rights reserved · [image](https://static.inaturalist.org/photos/263953586/large.jpeg)
+- [Cicero Simão](https://www.inaturalist.org/observations/369511565), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/674964933/large.jpg)
 
 ## Review
 

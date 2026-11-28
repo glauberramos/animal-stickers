@@ -34,7 +34,10 @@ Difference from the most similar species (must be shown): larger, darker and bul
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Michael Pennay](https://www.inaturalist.org/photos/130921), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/130921/large.jpg)
+- [awmccutcheon](https://www.inaturalist.org/observations/377663791), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/690650733/large.jpg)
+- [EcoNeighbour_](https://www.inaturalist.org/observations/414100729), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/762261574/large.jpg)
+- [Lisa Cawthen](https://www.inaturalist.org/observations/188325482), All rights reserved · [image](https://static.inaturalist.org/photos/329581788/large.png)
 
 ## Review
 

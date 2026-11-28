@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): woolly pale head and p
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Jonathan Newman](https://www.inaturalist.org/photos/372566561), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/372566561/large.jpeg)
 
 ## Review
 

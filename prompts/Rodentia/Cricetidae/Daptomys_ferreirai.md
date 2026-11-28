@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and more strea
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Henrique C. Costa](https://www.inaturalist.org/photos/106550183), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106550183/large.jpeg)
 
 ## Review
 

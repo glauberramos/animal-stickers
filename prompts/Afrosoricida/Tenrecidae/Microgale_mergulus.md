@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has broad webbed hind 
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Chien Lee](https://www.inaturalist.org/photos/112403212), All rights reserved · [image](https://static.inaturalist.org/photos/112403212/large.jpg)
 
 ## Review
 
