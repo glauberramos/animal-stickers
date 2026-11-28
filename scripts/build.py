@@ -370,6 +370,12 @@ NOT_A_PHOTO = re.compile(
 )
 
 
+# Photos rejected in review (a museum skin, a specimen plate, a photo of the wrong animal) by page URL,
+# with the reason: the picker never uses them again.
+REJECTED_PATH = DATA / "rejected-references.json"
+REJECTED = set(json.loads(REJECTED_PATH.read_text())) if REJECTED_PATH.exists() else set()
+
+
 def commons_api(params, refresh):
     q = urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
     return fetch(f"{COMMONS}?{q}", refresh)
@@ -506,12 +512,15 @@ def commons_items(name, inat_id, wants_male, refresh):
         if not author or author.lower() in ("unknown", "anonymous") or author in authors:
             continue
         thumb = ii.get("thumburl") or ii["url"]
+        page = ii.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{t.replace(' ', '_')}"
+        if page in REJECTED:
+            continue
         if not looks_like_colour_photo({"url": thumb, "commons": True}, refresh):
             continue
         authors.add(author)
         items.append({
             "source": "commons",
-            "page": ii.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{t.replace(' ', '_')}",
+            "page": page,
             "image": thumb,
             "author": author,
             "license": lic,
@@ -587,7 +596,8 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
 
     items, authors, seen = [], set(skip_authors), set()
     for photo, page, author in candidates:
-        if photo.get("license_code") not in allowed or photo["id"] in seen or author in authors:
+        if (photo.get("license_code") not in allowed or photo["id"] in seen or author in authors
+                or page in REJECTED or f"https://www.inaturalist.org/photos/{photo['id']}" in REJECTED):
             continue
         seen.add(photo["id"])
         if not (colour[photo["id"]] if photo["id"] in colour else looks_like_colour_photo(photo, refresh)):

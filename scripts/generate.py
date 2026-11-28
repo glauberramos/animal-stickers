@@ -95,11 +95,12 @@ def board(s, name, size):
         # Cached by URL, so a new reference board never reuses an old board's photos.
         f = cache / (hashlib.sha1(item["image"].encode()).hexdigest()[:16] + ".jpg")
         if not f.exists():
-            for attempt in range(4):
+            for attempt in range(6):
                 r = requests.get(item["image"], timeout=60, headers={"User-Agent": UA})
                 if r.status_code not in (429, 503):
                     break
-                time.sleep(10 * (attempt + 1))
+                # Wikimedia limits downloads of original files per IP: wait as long as it asks.
+                time.sleep(max(15 * (attempt + 1), min(int(r.headers.get("Retry-After") or 0), 300)))
             r.raise_for_status()
             Image.open(io.BytesIO(r.content)).convert("RGB").save(f, quality=90)
         photo = ImageOps.fit(Image.open(f), cell, Image.LANCZOS)
