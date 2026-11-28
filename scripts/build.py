@@ -552,12 +552,15 @@ def commons_items(name, inat_id, wants_male, refresh):
     return items
 
 
+NO_COMMONS = set()  # scientific names to skip Commons for (--no-commons)
+
+
 def reference_board(taxon, wants_male, refresh):
     """Up to REF_PHOTOS reusable photos by different people: Wikimedia Commons first (the Wikidata
     image, Featured/Quality/Valued images, then the species category), filled up with iNaturalist
     photos only when Commons doesn't have enough."""
     try:
-        commons = commons_items(taxon["name"], taxon["id"], wants_male, refresh)
+        commons = [] if taxon["name"] in NO_COMMONS else commons_items(taxon["name"], taxon["id"], wants_male, refresh)
     except Exception as e:  # noqa: BLE001 - Commons throttled or down: use iNaturalist for this species
         print(f"Commons failed for {taxon['name']} ({e}); using iNaturalist photos", flush=True)
         commons = []
@@ -768,6 +771,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=3000)
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--no-commons", metavar="FILE",
+                    help="file of scientific names (one per line) to pick iNaturalist-only boards for, e.g. species "
+                    "whose Commons files Wikimedia refuses to serve to this client; their old boards are dropped")
     ap.add_argument("--research-missing", action="store_true",
                     help="search again for species the last build found no reference photo for")
     ap.add_argument("--fresh-references-global", type=int, default=0, metavar="N",
@@ -780,6 +786,8 @@ def main():
     args = ap.parse_args()
 
     cards = json.loads((DATA / "field-marks.json").read_text())
+    if args.no_commons:
+        NO_COMMONS.update(n.strip() for n in pathlib.Path(args.no_commons).read_text().splitlines() if n.strip())
     top = top_species(args.count, args.refresh)
     lists = {tid: {"global": rank} for rank, (tid, _) in enumerate(top, 1)}
     for spec in args.place:
@@ -820,6 +828,8 @@ def main():
         stem = t["name"].replace(" ", "_")
         rank = lists.get(tid, {}).get("global", 10**9)
         fresh = args.keep_references_top < rank <= args.fresh_references_global
+        if t["name"] in NO_COMMONS and stem not in reviews:
+            fresh = True
         if stem in previous and not fresh:
             return tid, previous[stem]
         if stem in no_photo and not fresh:
