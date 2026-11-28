@@ -24405,7 +24405,10 @@
   "marks": "medium free-tailed bat with long narrow pointed wings; dark chocolate-brown fur above and slightly paler brown belly; large rounded ears joined together by a low band across the forehead; blunt dark muzzle with wrinkled upper lips; tail thick at base and projecting well beyond the tail membrane for about half its length; tail membrane narrow and dark; small feet",
   "similar": "Tadarida brasiliensis",
   "difference": "ears are joined across the forehead and look larger and rounder; tail projects farther beyond the membrane; face is broader and more wrinkled than the Brazilian free-tailed bat",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Face clearly visible below the ears: dark eyes, a pointed muzzle and deeply wrinkled upper lips; the large rounded ears are joined across the forehead and point forward over the face, but must not hide it."
+  ]
  },
  "Saccopteryx gymnura": {
   "pose": "flying-bat",
