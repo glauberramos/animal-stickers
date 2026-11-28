@@ -289,22 +289,6 @@ def wikidata_ids(inat_ids, refresh):
             if ids:
                 out[r["ids"]["inaturalist"]] = ids
 
-        def lookup(inat):
-            try:
-                qid = wikidata_item(inat, refresh)
-                if not qid:
-                    return inat, None
-                q = urllib.parse.urlencode({"action": "wbgetclaims", "entity": qid, "property": "P846", "format": "json"})
-                claims = fetch(f"{WIKIDATA_API}?{q}", refresh).get("claims", {}).get("P846", [])
-                gbif = next((c["mainsnak"]["datavalue"]["value"] for c in claims if c["mainsnak"].get("datavalue")), None)
-                return inat, {"wikidata": qid, "gbif": gbif}
-            except Exception:  # noqa: BLE001 - leave this species without IDs
-                return inat, None
-
-        with ThreadPoolExecutor(4) as pool:
-            for inat, ids in pool.map(lookup, [i for i in inat_ids if i not in out]):
-                if ids:
-                    out[inat] = ids
         return out
     for b in bindings:
         inat = int(b["inat"]["value"])
@@ -387,6 +371,67 @@ def commons_api(params, refresh):
     return fetch(f"{COMMONS}?{q}", refresh)
 
 
+WD_BATCH = {}  # iNat taxon ID -> {"wikidata": QID, "gbif": ID or None, "p18": [file names]}, see prefetch_wikidata
+CAT_FILES = {}  # Commons category title -> number of files in it, see prefetch_categories
+
+
+def prefetch_wikidata(inat_ids, refresh):
+    """Wikidata item, GBIF ID and chosen image(s) for many iNat taxa, 50 at a time: one search for 50
+    iNat IDs and one wbgetentities for the items found. Wikimedia rate-limits per IP, so this is far
+    cheaper than a search and two claim lookups per species."""
+    for i in range(0, len(inat_ids), 50):
+        chunk = inat_ids[i:i + 50]
+        q = urllib.parse.urlencode({"action": "query", "list": "search", "srlimit": 50, "srprop": "", "format": "json",
+                                    "srsearch": "haswbstatement:" + "|".join(f"P3151={x}" for x in chunk)})
+        try:
+            qids = [h["title"] for h in fetch(f"{WIKIDATA_API}?{q}", refresh).get("query", {}).get("search", [])]
+            if not qids:
+                continue
+            q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(qids), "props": "claims", "format": "json"})
+            entities = fetch(f"{WIKIDATA_API}?{q}", refresh).get("entities", {})
+        except Exception as e:  # noqa: BLE001 - these species fall back to the per-species lookup
+            print(f"Wikidata batch failed ({e})", flush=True)
+            continue
+
+        def values(claims, prop):
+            return [c["mainsnak"]["datavalue"]["value"] for c in claims.get(prop, []) if c.get("mainsnak", {}).get("datavalue")]
+
+        for qid, ent in entities.items():
+            claims = ent.get("claims", {})
+            for inat in values(claims, "P3151"):
+                if inat.isdigit() and int(inat) in chunk:
+                    WD_BATCH.setdefault(int(inat), {"wikidata": qid, "gbif": (values(claims, "P846") or [None])[0],
+                                                    "p18": values(claims, "P18")})
+        if (i // 50) % 10 == 9:
+            print(f"wikidata: {i + 50}/{len(inat_ids)}", flush=True)
+
+
+def species_categories(name, wants_male):
+    cats = [f"Featured pictures of {name}", f"Quality images of {name}", f"Valued images of {name}"]
+    if wants_male:
+        cats.append(f"{name} (male)")
+    return cats + [name]
+
+
+def prefetch_categories(cats, refresh):
+    """How many files each Commons category has, 50 categories per request, so that empty ones (most
+    Featured/Quality/Valued categories of rarer species, and missing categories) are not listed."""
+    titles = [f"Category:{c}" for c in dict.fromkeys(cats)]
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        try:
+            r = commons_api({"action": "query", "titles": "|".join(chunk), "prop": "categoryinfo"}, refresh)
+        except Exception as e:  # noqa: BLE001 - these categories are simply listed as before
+            print(f"Commons category batch failed ({e})", flush=True)
+            continue
+        norm = {n["to"]: n["from"] for n in r.get("query", {}).get("normalized", [])}
+        for page in r.get("query", {}).get("pages", []):
+            title = norm.get(page["title"], page["title"])
+            CAT_FILES[title] = 0 if page.get("missing") else page.get("categoryinfo", {}).get("files", 0)
+        if (i // 50) % 20 == 19:
+            print(f"categories: {i + 50}/{len(titles)}", flush=True)
+
+
 def wikidata_item(inat_id, refresh):
     """The Wikidata item for an iNaturalist taxon ID, via the search API (the SPARQL service is often
     down)."""
@@ -401,18 +446,17 @@ def commons_files(name, inat_id, wants_male, refresh):
     Featured, Quality and Valued images of it, then (for a male card) its male category, then the
     species category itself."""
     titles = []
-    qid = wikidata_item(inat_id, refresh)
-    if qid:
+    if inat_id in WD_BATCH:
+        titles += ["File:" + v for v in WD_BATCH[inat_id]["p18"]]
+    elif qid := wikidata_item(inat_id, refresh):
         q = urllib.parse.urlencode({"action": "wbgetclaims", "entity": qid, "property": "P18", "format": "json"})
         for c in fetch(f"{WIKIDATA_API}?{q}", refresh).get("claims", {}).get("P18", []):
             value = c.get("mainsnak", {}).get("datavalue", {}).get("value")
             if value:
                 titles.append("File:" + value)
-    cats = [f"Featured pictures of {name}", f"Quality images of {name}", f"Valued images of {name}"]
-    if wants_male:
-        cats.append(f"{name} (male)")
-    cats.append(name)
-    for cat in cats:
+    for cat in species_categories(name, wants_male):
+        if CAT_FILES.get(f"Category:{cat}") == 0:  # known to be empty or missing
+            continue
         members = commons_api({"action": "query", "list": "categorymembers", "cmtitle": f"Category:{cat}",
                                "cmtype": "file", "cmlimit": 50}, refresh)
         titles += [m["title"] for m in members.get("query", {}).get("categorymembers", [])]
@@ -713,6 +757,22 @@ def main():
         card = cards.get(t["name"])
         return tid, curated_board(stem) or reference_board(
             t, bool(re.search(r"\bmale\b", (card or {}).get("draw", ""))), args.refresh)
+
+    # Species that need a reference board picked, or have no Wikidata ID yet: look them up in batches.
+    def needs_board(tid):
+        stem = taxa[tid]["name"].replace(" ", "_")
+        rank = lists.get(tid, {}).get("global", 10**9)
+        fresh = args.keep_references_top < rank <= args.fresh_references_global
+        return fresh or (stem not in previous and stem not in no_photo and not curated_board(stem))
+
+    board_ids = [tid for tid in ids if needs_board(tid)]
+    prefetch_wikidata(list(dict.fromkeys(board_ids + [tid for tid in ids if tid not in wd])), args.refresh)
+    for tid, v in WD_BATCH.items():
+        wd.setdefault(tid, {"wikidata": v["wikidata"], "gbif": v["gbif"]})
+    prefetch_categories([c for tid in board_ids for c in species_categories(
+        taxa[tid]["name"], bool(re.search(r"\bmale\b", (cards.get(taxa[tid]["name"]) or {}).get("draw", ""))))],
+        args.refresh)
+    print(f"{len(board_ids)} species need a reference board", flush=True)
 
     references = {}
     with ThreadPoolExecutor(8) as pool:
