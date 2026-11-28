@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Draft field-mark cards with an OpenAI text model, for species that have none yet.
+
+The cards go into data/field-marks.json in the same format as the hand-written ones, plus
+"drafted": "<model>", so they can be told apart and checked later. Cards that fail validation
+(unknown pose, missing fields, similar species = itself) are skipped and listed.
+
+Requires: requests, and OPENAI_API_KEY in the environment or in .env.
+Usage:    python3 scripts/draft_cards.py --top 500 [--model gpt-5.5] [--batch 10]
+"""
+import argparse
+import concurrent.futures
+import json
+import pathlib
+import re
+import sys
+import urllib.parse
+
+import requests
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from build import MAMMALIA, POSES, species_counts  # noqa: E402
+from generate import api_key  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CARDS = ROOT / "data" / "field-marks.json"
+EXAMPLES = ["Odocoileus hemionus", "Tamias striatus", "Callithrix penicillata", "Artibeus lituratus"]
+
+INSTRUCTIONS = """You write field-mark cards for a set of realistic mammal stickers. An image model draws
+each species from its card, so the card must say exactly what to draw and how to tell it from the
+species the model is most likely to draw instead. Be concrete about proportions and colours
+("tail about a third of the body length, held low", not "long tail"); name the obvious parts too.
+Describe one typical adult (say which sex if antlers, horns, manes or colour differ).
+
+For each species return an object with:
+- "pose": one of {poses}. Use "standing" for most land mammals, "walking-primate" for monkeys and
+  apes, "flying-bat" for bats, "swimming" for whales, dolphins, porpoises and sirenians,
+  "hauled-out-seal" for true seals, "upright-sea-lion" for sea lions and fur seals,
+  "upright-kangaroo" for kangaroos and wallabies, "hanging" for sloths, "clinging-trunk" only for koala-like tree-clingers.
+- "draw": what to draw, e.g. "adult male (buck) in summer coat, with antlers" or "adult".
+- "marks": the key field marks, as one line of short clauses separated by semicolons.
+- "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
+- "difference": how it differs from that look-alike, briefly.
+
+Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else."""
+
+
+def top_species(n):
+    rows = species_counts({"taxon_id": MAMMALIA, "quality_grade": "research"}, n + 20, False)
+    return [(r["taxon"]["name"], r["taxon"].get("preferred_common_name") or "", r["taxon"].get("iconic_taxon_name"))
+            for r in rows if r["taxon"]["rank"] == "species"][:n]
+
+
+def draft(batch, cards, model):
+    examples = {k: cards[k] for k in EXAMPLES if k in cards}
+    user = ("Examples of good cards:\n" + json.dumps(examples, ensure_ascii=False, indent=1)
+            + "\n\nWrite cards for these species (scientific name, English name):\n"
+            + "\n".join(f"- {name} ({common})" for name, common, _ in batch))
+    r = requests.post(
+        "https://api.openai.com/v1/chat/completions",
+        headers={"Authorization": f"Bearer {api_key()}"},
+        json={"model": model, "response_format": {"type": "json_object"},
+              "messages": [{"role": "system", "content": INSTRUCTIONS.format(poses=", ".join(POSES))},
+                           {"role": "user", "content": user}]},
+        timeout=600,
+    )
+    r.raise_for_status()
+    return json.loads(r.json()["choices"][0]["message"]["content"]).get("cards", {})
+
+
+def valid(name, card):
+    keys = {"pose", "draw", "marks", "similar", "difference"}
+    if not isinstance(card, dict) or not keys <= card.keys():
+        return "missing fields"
+    if card["pose"] not in POSES:
+        return f"unknown pose {card['pose']!r}"
+    if not re.fullmatch(r"[A-Z][a-z]+ [a-z-]+", card["similar"].strip()) or card["similar"].strip() == name:
+        return f"bad similar {card['similar']!r}"
+    return ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--top", type=int, default=500)
+    ap.add_argument("--model", default="gpt-5.5")
+    ap.add_argument("--batch", type=int, default=10)
+    a = ap.parse_args()
+
+    cards = json.loads(CARDS.read_text())
+    todo = [s for s in top_species(a.top) if s[0] not in cards]
+    print(f"{len(todo)} species need cards", flush=True)
+    batches = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]
+    added, skipped = 0, []
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        for batch, result in zip(batches, pool.map(lambda b: draft(b, cards, a.model), batches)):
+            for name, _, _ in batch:
+                card = result.get(name)
+                problem = valid(name, card) if card else "not returned"
+                if problem:
+                    skipped.append((name, problem))
+                    continue
+                cards[name] = {k: card[k].strip().rstrip(".") for k in ("pose", "draw", "marks", "similar", "difference")}
+                cards[name]["drafted"] = a.model
+                added += 1
+    # Merge into the file as it is now (generate.py may have saved corrections meanwhile), under its lock.
+    import fcntl, os
+    with open(CARDS.with_suffix(".lock"), "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        current = json.loads(CARDS.read_text())
+        for name, card in cards.items():
+            current.setdefault(name, card)
+        tmp = CARDS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(current, ensure_ascii=False, indent=1) + "\n")
+        os.replace(tmp, CARDS)
+    print(f"added {added} cards; skipped {len(skipped)}: {skipped}")
+
+
+if __name__ == "__main__":
+    main()
