@@ -168,7 +168,7 @@ def fetch(url, refresh=False, binary=False):
     else:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
         api = "api.inaturalist.org" in url or "query.wikidata.org" in url
-        if "/w/api.php" in url or "upload.wikimedia.org" in url:  # Wikimedia APIs and image files
+        if "/w/api.php" in url or "upload.wikimedia.org" in url or "thumb.wikimedia.org" in url:  # Wikimedia APIs and image files
             _wait_for_commons_slot()
         # One API request in flight at a time (iNat stalls parallel connections from one client), at most
         # about one a second; static photo files are fetched in parallel.
