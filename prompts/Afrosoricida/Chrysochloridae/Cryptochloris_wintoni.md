@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): De Winton's golden mol
 
 ## References
 
-- [Jp le Roux](https://www.inaturalist.org/photos/337842804), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337842804/large.jpeg)
+- [Jp le Roux](https://commons.wikimedia.org/wiki/File:De_Winton%27s_golden_mole_(Cryptochloris_wintoni).jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/6/6a/De_Winton%27s_golden_mole_%28Cryptochloris_wintoni%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 ## Review
 

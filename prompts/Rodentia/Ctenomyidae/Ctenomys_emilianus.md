@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): draw it paler and sand
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Juan Diego Döke](https://commons.wikimedia.org/wiki/File:Fam.Ctenomyidae,_Ctenomys_emilianus_-Tuco-tuco_neuquino,_Salto_El_Agrio,_2015_03_10_IMG_8452.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fam.Ctenomyidae%2C_Ctenomys_emilianus_-Tuco-tuco_neuquino%2C_Salto_El_Agrio%2C_2015_03_10_IMG_8452.jpg/1280px-Fam.Ctenomyidae%2C_Ctenomys_emilianus_-Tuco-tuco_neuquino%2C_Salto_El_Agrio%2C_2015_03_10_IMG_8452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Valentín González Feltrup](https://commons.wikimedia.org/wiki/File:Tuco_tuco.jpg), CC BY-SA 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/5/58/Tuco_tuco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 ## Review
 

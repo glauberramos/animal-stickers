@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): stockier montane rat w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Ch'ien Lee](https://commons.wikimedia.org/wiki/File:Rattus_baluensis_visiting_Nepenthes_rajah.png), CC BY 2.5 · [image](https://upload.wikimedia.org/wikipedia/commons/1/13/Rattus_baluensis_visiting_Nepenthes_rajah.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 ## Review
 

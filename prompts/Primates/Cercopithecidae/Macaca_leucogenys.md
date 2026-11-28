@@ -34,7 +34,8 @@ Difference from the most similar species (must be shown): has bold white cheek w
 
 ## References
 
-None found with a reusable license. Generate from the description alone, or pick a photo by hand.
+- [Cheng Li](https://commons.wikimedia.org/wiki/File:Macaca_leucogenys_female.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/5/5b/Macaca_leucogenys_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+- [Dibyendu Ash](https://commons.wikimedia.org/wiki/File:White-cheeked_Macaque_Walong_Arunachal_Pradesh_India_November_2019.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/White-cheeked_Macaque_Walong_Arunachal_Pradesh_India_November_2019.jpg/1280px-White-cheeked_Macaque_Walong_Arunachal_Pradesh_India_November_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

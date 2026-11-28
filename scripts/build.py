@@ -20,6 +20,7 @@ import contextlib
 import csv
 import hashlib
 import json
+import os
 import pathlib
 import re
 import threading
@@ -146,6 +147,9 @@ def _wait_for_api_slot():
         time.sleep(wait)
 
 
+# Seconds between Wikimedia requests. Thumbnails that have to be rendered fresh (rarely viewed files) are
+# limited harder than the API: raise this (e.g. WIKIMEDIA_INTERVAL=1.5) for a pass that retries 429s.
+WIKIMEDIA_INTERVAL = float(os.environ.get("WIKIMEDIA_INTERVAL", 0.35))
 _commons_lock = threading.Lock()
 _commons_next = [0.0]
 
@@ -155,7 +159,7 @@ def _wait_for_commons_slot():
     with _commons_lock:
         now = time.monotonic()
         wait = _commons_next[0] - now
-        _commons_next[0] = max(now, _commons_next[0]) + 0.35
+        _commons_next[0] = max(now, _commons_next[0]) + WIKIMEDIA_INTERVAL
     if wait > 0:
         time.sleep(wait)
 
