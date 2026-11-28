@@ -302,7 +302,14 @@
    "conservation": {
     "iucn": null
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult female, upperside",
+    "marks": "small white butterfly with rounded wings; clean white ground colour; forewing tip has a small charcoal-grey triangular patch that runs along the leading edge and only a short way down the outer edge; each forewing has two round black spots in the middle and a dark dash on the inner edge; each hindwing has one black spot near the leading edge; thin grey dusting at the wing bases; body dark grey with white hairs; antennae black and white with clubbed tips",
+    "similar": "Pieris brassicae",
+    "difference": "smaller, with a much smaller grey-black forewing tip patch and smaller round forewing spots",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Pieris_rapae.webp",
     "status": "pending",
@@ -419,7 +426,14 @@
    "conservation": {
     "iucn": "LC"
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside",
+    "marks": "medium-sized butterfly with angular forewings; salmon-orange ground colour crossed by black patches and bars; forewing tip black with four to five white spots of different sizes; forewing has a black basal patch, a black bar across the middle, and black marks along the outer edge; hindwing orange-brown with a row of four small black eyespots near the outer margin, the rear spots often blue-centred; outer borders black with pale checks in the fringe; body brown and furry; antennae black with pale-tipped clubs",
+    "similar": "Vanessa virginiensis",
+    "difference": "hindwing upperside has four small black eyespots rather than two large eyespots, and the forewing lacks a single conspicuous white spot set in the orange middle area",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Vanessa_cardui.webp",
     "status": "pending",
@@ -505,7 +519,14 @@
    "conservation": {
     "iucn": "LC"
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult male, upperside",
+    "marks": "large, long-winged fritillary with narrow pointed forewings and rounded hindwings; bright pumpkin-orange ground colour; forewing has three black spots in the cell, several round black spots beyond the cell, and black streaks along the veins near the outer half; forewing outer edge has a narrow black border; hindwing orange with scattered black spots near the base and middle, plus a broad dark border containing a row of pale orange crescents; no tails; body orange-brown above; antennae thin and black with clubbed tips",
+    "similar": "Dryas iulia",
+    "difference": "has many black spots on both wings and a dark bordered hindwing, while Dryas iulia is mostly plain orange with only a black forewing tip and edge",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Dione_vanillae.webp",
     "status": "pending",
@@ -690,7 +711,14 @@
    "conservation": {
     "iucn": "LC"
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult male, upperside",
+    "marks": "large black swallowtail with broad triangular forewings; black ground colour; forewing has two rows of yellow spots, a broken row of small yellow spots near the outer edge and a row of larger yellow spots across the middle; hindwing has a broad curved band of large yellow spots, blue dusting between that band and the edge, and an orange-red eyespot with a black centre near the inner tail corner; each hindwing has one short black tail tipped with yellow; wing edges scalloped with yellow marginal spots; body black with yellow side spots; antennae black",
+    "similar": "Battus philenor",
+    "difference": "shows two clear rows of yellow spots on the forewing and a yellow-spotted hindwing band; Battus philenor is mostly black with a solid blue hindwing sheen and lacks the yellow bands",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Papilionidae/Papilio_polyxenes.webp",
     "status": "pending",
@@ -801,7 +829,14 @@
    "conservation": {
     "iucn": null
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside",
+    "marks": "medium-small woodland butterfly with rounded wings; dark chocolate-brown ground colour; forewing has several irregular pale cream to yellow patches along the leading edge and outer half; one black eyespot with a white pupil sits near the forewing tip inside a pale patch; hindwing has a row of three to four black eyespots with white pupils, each set in a pale yellow patch; outer margins lightly scalloped and fringed brown and cream; body brown and hairy; antennae brown with pale-ringed clubs",
+    "similar": "Lasiommata megera",
+    "difference": "overall dark brown with separate cream spots, not orange-brown with broad orange bands; forewing normally has one apical eyespot rather than two large forewing eyespots",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Pararge_aegeria.webp",
     "status": "pending",
@@ -916,7 +951,14 @@
    "conservation": {
     "iucn": null
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside",
+    "marks": "large butterfly with broad scalloped wings; rich red to maroon ground colour; each forewing has a huge eyespot near the tip, made of blue, black, yellow and white rings within a dark apical patch; forewing leading edge has black and yellow blotches near the base and tip; each hindwing has a large round blue-centred black eyespot near the outer leading corner; hindwing inner half dark brown to black with red outer area; outer borders dark and scalloped; body dark brown and furry; antennae black with clubbed tips",
+    "similar": "Aglais urticae",
+    "difference": "has four very large blue-centred eyespots, while Aglais urticae has rows of small black spots on orange wings and no large peacock eyespots",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Aglais_io.webp",
     "status": "pending",
@@ -1002,7 +1044,14 @@
    "conservation": {
     "iucn": null
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside (red-spotted purple form)",
+    "marks": "large admiral with broad rounded wings and no tails; dark black-brown ground colour with strong blue iridescence on the hindwings and outer forewings; no continuous white band across the wings; forewing tip has a small cluster of white spots near the leading edge; forewing outer margin has a row of orange-red spots; hindwing has black veins over blue sheen and a row of orange-red crescent spots just inside the outer edge; wing edges scalloped with pale checks in the fringe; body black above; antennae black with clubbed tips",
+    "similar": "Battus philenor",
+    "difference": "has no hindwing tails and has white spots near the forewing tip plus orange-red marginal spots; Battus philenor has tailed hindwings and a smoother solid blue hindwing field",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Limenitis_arthemis.webp",
     "status": "pending",
@@ -1090,7 +1139,14 @@
    "conservation": {
     "iucn": "LC"
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult, upperside",
+    "marks": "medium-sized butterfly with squared forewings and scalloped edges; warm brown ground colour; each forewing has two orange bars near the base and a broad pale cream band before the tip; forewing has two eyespots, one small black-and-white spot near the leading edge and one larger black eyespot with yellow and blue rings in the lower outer half; each hindwing has two large eyespots, the front one smaller and the rear one large with black, yellow, blue and orange rings; hindwing outer margin has an orange submarginal band and a pale tan edge; body brown and hairy; antennae dark with pale-tipped clubs",
+    "similar": "Junonia evarete",
+    "difference": "has a bold pale cream forewing band and two strongly ringed eyespots on each hindwing; Junonia evarete is plainer brown with less contrasting bands and smaller, less colourful eyespots",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Junonia_coenia.webp",
     "status": "pending",
@@ -1175,7 +1231,14 @@
    "conservation": {
     "iucn": null
    },
-   "fieldMarks": null,
+   "fieldMarks": {
+    "pose": "open-dorsal",
+    "draw": "adult male, upperside",
+    "marks": "small compact skipper with stout body and pointed forewings; brilliant orange to golden ground colour; forewing has a jagged black outer border, black along the leading edge and base, and a short thick black diagonal stigma in the middle; a few small dark spots sit near the forewing outer half; hindwing bright orange with a broad uneven black border, especially along the outer and leading edges; fringe checkered orange and black; body orange-brown and furry; antennae short with hooked dark clubs",
+    "similar": "Atalopedes campestris",
+    "difference": "brighter fiery orange with a more jagged black border and a short thick stigma; Atalopedes campestris is duller and browner with a longer, more oblique black stigma",
+    "drafted": "gpt-5.5"
+   },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Hylephila_phyleus.webp",
     "status": "pending",
