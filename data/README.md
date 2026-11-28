@@ -25,7 +25,7 @@
 | `traits.massG` | Adult body mass in grams; `source.name` is the EltonTraits name it was taken from | EltonTraits 1.0 |
 | `conservation.iucn` | Global IUCN Red List category as listed on iNaturalist; `null` for domestic animals and for taxa IUCN assesses under another name (e.g. *Giraffa giraffa*) | iNaturalist |
 | `fieldMarks` | The card from `field-marks.json` | this project |
-| `sticker` | File path, status (`pending` → `draft` → `approved`), review score and quality-bar flag, license, and the reference board it is drawn from (each photo's `source`, page, author and license; `null` when no reusable photo was found) | this project |
+| `sticker` | File path, status (`pending` → `draft` → `approved`), review score and quality-bar flag, license, and the reference board it is drawn from (each photo's `source`, page, author and license, and `"open": false` for a photo that is not CC0 / CC BY / CC BY-SA; `null` when no photo was found and the sticker was drawn from the description alone). `referenceTerms` summarises it: `open`, `mixed`, `restricted` or `none` | this project |
 
 ## Notes
 

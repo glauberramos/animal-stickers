@@ -42,6 +42,10 @@ UA = "mammal-stickers/0.9 (https://github.com/glauberramos/mammal-stickers) pyth
 VERSION = "0.10.0-draft"
 REF_LICENSES = "cc0,cc-by,cc-by-sa"  # photo licenses that allow reuse and adaptation, including commercial
 REF_PHOTOS = 4
+# A species with fewer open photos than this gets its board filled with iNaturalist photos under any
+# license (CC BY-NC, ND, all rights reserved), as huashu-bird-sticker does. They are only looked at by
+# the image model, never redistributed; each item records its license and "open": false.
+MIN_OPEN = 2
 
 # EltonTraits follows Mammal Species of the World 3 (2005). Where iNat's current name differs, the
 # MSW3 name it maps to. Species split since 2005 take the mass of the species they were split from.
@@ -562,15 +566,24 @@ def reference_board(taxon, wants_male, refresh):
     inat = inat_board(taxon, wants_male, refresh, skip_authors={i["author"] for i in commons})
     inat_items = (inat["items"] if inat["type"] == "board" else [inat]) if inat else []
     items = commons + [{"source": "inaturalist", **i} for i in inat_items][:REF_PHOTOS - len(commons)]
+    if len(items) < MIN_OPEN:
+        # Too few openly licensed photos: fill up with iNaturalist photos under any license.
+        more = inat_board(taxon, wants_male, refresh, skip_authors={i["author"] for i in items}, any_license=True)
+        more_items = (more["items"] if more["type"] == "board" else [more]) if more else []
+        seen = {i["page"] for i in items}
+        items += [{"source": "inaturalist", **i} for i in more_items if i["page"] not in seen][:REF_PHOTOS - len(items)]
     if not items:
         return None
     return {"type": "board", "items": items} if len(items) > 1 else {"type": "photo", **items[0]}
 
 
-def inat_board(taxon, wants_male, refresh, skip_authors=()):
+def inat_board(taxon, wants_male, refresh, skip_authors=(), any_license=False):
     """Up to REF_PHOTOS reusable iNaturalist photos by different people: the curated photos on the
-    taxon's iNat page first, then the most-faved research-grade observations."""
+    taxon's iNat page first, then the most-faved research-grade observations. With any_license, photos
+    under any license (or none) qualify, open ones still first."""
     allowed = set(REF_LICENSES.split(","))
+    if any_license:
+        allowed = None
     candidates = [
         (tp["photo"], f"https://www.inaturalist.org/photos/{tp['photo']['id']}", author_of(tp["photo"], None))
         for tp in taxon.get("taxon_photos") or []
@@ -578,7 +591,7 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
     base = {
         "taxon_id": taxon["id"],
         "quality_grade": "research",
-        "photo_license": REF_LICENSES,
+        **({} if any_license else {"photo_license": REF_LICENSES}),
         "order_by": "votes",
         "per_page": 50,
     }
@@ -600,9 +613,14 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
 
     # Pre-check the first candidates' photos in parallel (static files, no rate limit); the loop below
     # then reads them from the cache.
+    def ok(photo):
+        return allowed is None or photo.get("license_code") in allowed
+
+    if any_license:  # open photos first, then the rest; stable, so each keeps its order
+        candidates.sort(key=lambda c: (c[0].get("license_code") or "") not in REF_LICENSES.split(","))
     first, firsts_authors, firsts_ids = [], set(), set()
     for photo, page, author in candidates:
-        if photo.get("license_code") in allowed and photo["id"] not in firsts_ids and author not in firsts_authors:
+        if ok(photo) and photo["id"] not in firsts_ids and author not in firsts_authors:
             first.append(photo)
             firsts_ids.add(photo["id"])
             firsts_authors.add(author)
@@ -613,7 +631,7 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
 
     items, authors, seen = [], set(skip_authors), set()
     for photo, page, author in candidates:
-        if (photo.get("license_code") not in allowed or photo["id"] in seen or author in authors
+        if (not ok(photo) or photo["id"] in seen or author in authors
                 or page in REJECTED or f"https://www.inaturalist.org/photos/{photo['id']}" in REJECTED):
             continue
         seen.add(photo["id"])
@@ -625,8 +643,10 @@ def inat_board(taxon, wants_male, refresh, skip_authors=()):
                 "page": page,
                 "image": re.sub(r"/(square|medium|small|original)\.", "/large.", photo["url"]),
                 "author": author,
-                "license": photo["license_code"].upper().replace("CC-", "CC "),
+                "license": (photo.get("license_code") or "all rights reserved").upper().replace("CC-", "CC ")
+                if photo.get("license_code") else "All rights reserved",
                 "attribution": photo.get("attribution"),
+                **({} if photo.get("license_code") in REF_LICENSES.split(",") else {"open": False}),
             }
         )
         if len(items) == REF_PHOTOS:
@@ -646,25 +666,32 @@ def corrections_block(card):
     return ("\n\nCorrections (these win over anything above):\n" + "\n".join(f"- {c}" for c in fixes)) if fixes else ""
 
 
+IMAGE_NOTE = """Image 1: reference photos of this species (several may be combined). Use them only
+to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
+proportions; pose and angle follow the written rules, don't copy the photos; don't
+draw watermarks, text, collars, tags or people from the photos."""
+TEXT_ONLY_NOTE = """No reference photo: draw this species from the description below and what is
+known about it; where the description is silent, keep to the plainest look typical
+of its genus rather than inventing marks."""
+
+
 def render_prompt(rec, card, similar_name):
     pose = POSES[card["pose"]]
+    image_note = IMAGE_NOTE if rec["sticker"]["reference"] else TEXT_ONLY_NOTE
     canvas = "1024x1536 portrait" if rec["scientificName"] in TALL else pose["canvas"]
     sim = f"{similar_name}, {card['similar']}" if similar_name else card["similar"]
     return f"""# {rec['names'].get('en') or rec['scientificName']} · *{rec['scientificName']}*
 
 `{rec['taxonomy']['order']} / {rec['taxonomy']['family']}` · sticker: `{rec['sticker']['file']}`
 
-Attach the reference photos listed below as image 1 (one image, or a board of several).
+{"Attach the reference photos listed below as image 1 (one image, or a board of several)." if rec["sticker"]["reference"] else "No reference photo was found: generate from the text alone."}
 
 ```
 TAIL: draw the whole tail at its true length and shape for this species. The canvas
 has room on purpose: never shorten, curl or crop the tail, ears, horns or antlers to
 make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
-proportions; pose and angle follow the written rules, don't copy the photos; don't
-draw watermarks, text, collars, tags or people from the photos.
+{image_note}
 
 {canvas} canvas. Draw only one animal, complete and centred, with space all around;
 nose, ears, feet and tail tip inside the frame. The whole background flat light grey
@@ -699,6 +726,16 @@ prompt (e.g. "tail about a third of the body length, held low"), add them under
 """
 
 
+def reference_terms(ref):
+    """"open" when every reference photo is CC0 / public domain / CC BY / CC BY-SA, "restricted" when none
+    is, "mixed" otherwise, and "none" for a sticker drawn from the written description alone."""
+    if not ref:
+        return "none"
+    items = ref["items"] if ref["type"] == "board" else [ref]
+    closed = sum(1 for i in items if i.get("open") is False)
+    return "open" if not closed else "restricted" if closed == len(items) else "mixed"
+
+
 def curated_board(stem):
     """A board picked by hand, in references/<Genus_species>/references.json, wins over the automatic one."""
     path = REFERENCES / stem / "references.json"
@@ -717,7 +754,7 @@ def curated_board(stem):
 
 def reference_lines(ref):
     if not ref:
-        return "None found with a reusable license. Generate from the description alone, or pick a photo by hand."
+        return "None found on Wikimedia Commons or iNaturalist. Generate from the description alone, or pick a photo by hand."
     items = ref["items"] if ref["type"] == "board" else [ref]
     lines = []
     if ref.get("curated"):
@@ -731,6 +768,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=3000)
     ap.add_argument("--refresh", action="store_true")
+    ap.add_argument("--research-missing", action="store_true",
+                    help="search again for species the last build found no reference photo for")
     ap.add_argument("--fresh-references-global", type=int, default=0, metavar="N",
                     help="pick new reference photos for the global top N even if their stickers exist "
                     "(they must then be regenerated, so the credits match the images)")
@@ -774,7 +813,7 @@ def main():
         previous = {r["id"]: r["sticker"]["reference"] for r in old_species
                     if r["id"] in made and r["sticker"].get("reference")}
         # Species the last build found no reusable photo for: don't search again unless --refresh.
-        no_photo = set() if args.refresh else {r["id"] for r in old_species if not r["sticker"].get("reference")}
+        no_photo = set() if args.refresh or args.research_missing else {r["id"] for r in old_species if not r["sticker"].get("reference")}
 
     def pick_references(tid):
         t = taxa[tid]
@@ -851,6 +890,7 @@ def main():
                     "license": "CC-BY-4.0",
                     **reviews.get(stem, {}),
                     "reference": references[tid],
+                    "referenceTerms": reference_terms(references[tid]),
                 },
             }
         )

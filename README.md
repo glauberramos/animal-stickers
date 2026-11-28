@@ -6,7 +6,12 @@ It follows the model of [huashu-bird-sticker](https://github.com/alchaincyf/huas
 
 > **Status: draft.** **3,173 stickers** for the **4,532 mammal species with research-grade observations on iNaturalist** (every one of them; Brazil's top 100 are all among them). The other 1,359 have data and a prompt but no sticker: most have no openly licensed photo on Wikimedia Commons or iNaturalist to draw from, some only photos of museum skins, skulls, paintings, maps or dead animals (listed in `data/rejected-references.json`), and 30 have a reference board but were not generated in the last run (15 had their photos refused by Wikimedia's rate limits).
 
-- **Reference photos:** every sticker is drawn from a board of up to four CC0 / CC BY / CC BY-SA photos. They come from Wikimedia Commons first, with iNaturalist filling in only when Commons doesn't have enough.
+- **Reference photos:** stickers are drawn from a board of up to four photos.
+  - Openly licensed photos (CC0 / CC BY / CC BY-SA) come first: from Wikimedia Commons, with iNaturalist filling in when Commons doesn't have enough.
+  - When a species has fewer than two of those, the board is filled with iNaturalist photos under any license (CC BY-NC, ND, all rights reserved), as [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) does.
+  - A species with no photo anywhere is drawn from its written description alone. Those stickers are more likely to contain mistakes.
+  - `sticker.referenceTerms` says which case applies: `open`, `mixed`, `restricted` or `none`. Filter on it if the license of the references matters for your use.
+  - The photos are only shown to the image model, never included here. Whether a drawing made from a photo is bound by that photo's license is not settled law.
 - **Images:** `gpt-image-2.5-flare` (medium quality), via the OpenAI Images API.
 - **Field-mark cards:** about 300 were written one at a time. The rest were drafted in batches by `gpt-5.5` and are marked `"drafted"`. None have been checked by an expert.
 - **Review:** each sticker was reviewed by Claude against its reference photos and card. That is an AI check, not an expert one.

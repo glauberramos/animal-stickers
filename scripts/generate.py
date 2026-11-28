@@ -138,14 +138,15 @@ def main():
                 prompt += "\n\nCorrections (these win over anything above):"
             prompt += "\n" + "\n".join(f"- {c}" for c in new)
 
-    board_bytes = board(s, a.species, size)
-    if a.board_px:
+    text_only = not s["sticker"].get("reference") and not (ROOT / "references" / a.species / "board.jpg").exists()
+    board_bytes = None if text_only else board(s, a.species, size)
+    if a.board_px and board_bytes:
         im = Image.open(io.BytesIO(board_bytes)).convert("RGB")
         im.thumbnail((a.board_px, a.board_px), Image.LANCZOS)
         buf = io.BytesIO()
         im.save(buf, "JPEG", quality=88)
         board_bytes = buf.getvalue()
-    files = [("image[]", ("board.jpg", board_bytes, "image/jpeg"))]
+    files = [] if text_only else [("image[]", ("board.jpg", board_bytes, "image/jpeg"))]
     if a.style:
         src = next((f for f in (ROOT / "references" / a.style / "generated.png", OUT / a.style / "approved.png") if f.exists()), None)
         if not src:
@@ -160,13 +161,13 @@ def main():
     (out / f"{name}.prompt.txt").write_text(prompt)
     for attempt in range(5):
         try:
-            r = requests.post(
-                "https://api.openai.com/v1/images/edits",
-                headers={"Authorization": f"Bearer {api_key()}"},
-                data={"model": a.model, "prompt": prompt, "size": f"{size[0]}x{size[1]}", "quality": a.quality, "n": "1"},
-                files=files,
-                timeout=600,
-            )
+            params = {"model": a.model, "prompt": prompt, "size": f"{size[0]}x{size[1]}", "quality": a.quality, "n": 1}
+            if files:
+                r = requests.post("https://api.openai.com/v1/images/edits", headers={"Authorization": f"Bearer {api_key()}"},
+                                  data={**params, "n": "1"}, files=files, timeout=600)
+            else:  # no reference photo: generate from the text alone
+                r = requests.post("https://api.openai.com/v1/images/generations",
+                                  headers={"Authorization": f"Bearer {api_key()}"}, json=params, timeout=600)
             # Retry rate limits and server errors; out-of-credit errors (insufficient_quota, billing) are final.
             retry = r.status_code >= 500 or (r.status_code == 429 and "quota" not in r.text and "billing" not in r.text)
         except (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError,
