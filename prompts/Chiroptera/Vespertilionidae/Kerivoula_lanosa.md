@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): browner and less silve
 
 ## References
 
-- [Biodiversity Heritage Library](https://www.inaturalist.org/photos/633528), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/633528/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

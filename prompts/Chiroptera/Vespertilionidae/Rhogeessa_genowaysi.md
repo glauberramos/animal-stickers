@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): slightly larger and le
 
 ## References
 
-- [Aaron dp](https://commons.wikimedia.org/wiki/File:Holotype_-_Rhogeessa_genowaysi.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Holotype_-_Rhogeessa_genowaysi.jpg/1280px-Holotype_-_Rhogeessa_genowaysi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

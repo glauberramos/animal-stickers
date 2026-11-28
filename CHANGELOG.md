@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.0-draft (2026-11-28)
+
+- **Every mammal species with research-grade observations on iNaturalist: 4,532**, up from the top 3,000. **3,173 stickers** in total (418 new).
+- 1,532 more field-mark cards drafted by `gpt-5.5`.
+- Of the 1,532 new species, 495 had a reference board, and 418 of those passed review. 66 were skipped because none of their photos shows a live animal: museum skins and specimens, skulls and skeletons, paintings and book plates, range maps, footprints, statues, dead animals. 15 more were refused by Wikimedia's rate limits for automated clients during this run. After the rejected photos were dropped, 1,084 of the new species have no usable CC0 / CC BY / CC BY-SA photo. 30 have a board but no sticker yet: the 15 refused by Wikimedia, and 15 that got a new board in place of their rejected photos.
+- 405 passed on round 1 and 13 on later rounds: primates with genitals showing or a tail drawn on a gibbon; a bearded saki's beard; an armadillo's ears; a cuscus whose drafted card got the coat colour wrong; a bat with its face hidden.
+- `data/rejected-references.json`: photos rejected in review, by page URL, with the reason. `build.py` never picks them again.
+- `build.py`:
+  - Wikidata items, GBIF IDs and chosen images are looked up 50 species at a time, and one request checks 50 Commons categories, so empty ones are skipped. Picking boards takes about 12 times fewer Wikimedia API requests.
+  - Commons thumbnails always use a standard width: Wikimedia refuses downloads of original files from automated clients.
+  - Requests to `thumb.wikimedia.org` are paced, and `WIKIMEDIA_INTERVAL` sets the pace.
+  - A `Retry-After` longer than two minutes fails fast.
+  - Wikidata SPARQL queries are chunked (one GET with every ID returned HTTP 414); when the query service is down, IDs come from the Wikidata API.
+- `generate.py` waits as long as Wikimedia's `Retry-After` asks when downloading reference photos.
+- `draft_cards.py` retries dropped connections and server errors instead of losing the whole run.
+
 ## 0.9.0-draft (2026-11-27)
 
 - Global ranks 2,501–3,000 from Wikimedia Commons-first boards: **2,755 stickers** in total (350 new). Commons was thin for these (15 boards with four Commons photos, 231 mixed, 104 iNaturalist only); 150 of the 500 have no reusable photo, 245 in all. 345 of 350 passed on round 1; 5 needed more (primates with genitals or a coloured rump showing, an animal on a branch, a bat with a doubled head).

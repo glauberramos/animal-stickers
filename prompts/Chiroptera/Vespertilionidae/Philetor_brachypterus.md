@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): broader, shorter wings
 
 ## References
 
-- [Mark Bulahao](https://commons.wikimedia.org/wiki/File:Philetor_brachypterus_516159394.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Philetor_brachypterus_516159394.jpg/1280px-Philetor_brachypterus_516159394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Mark Bulahao](https://www.inaturalist.org/observations/287079301), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/516159394/large.jpg)
 
 ## Review
 

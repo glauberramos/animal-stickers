@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): adult male has a bold 
 
 ## References
 
-- [Dawn Pedersen](https://www.inaturalist.org/photos/162136841), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/162136841/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

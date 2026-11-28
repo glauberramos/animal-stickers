@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): much larger, with a ta
 
 ## References
 
-- [zhangshen](https://commons.wikimedia.org/wiki/File:Tscherskia_triton_90912113.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Tscherskia_triton_90912113.jpg/1280px-Tscherskia_triton_90912113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [zhangshen](https://commons.wikimedia.org/wiki/File:Tscherskia_triton.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tscherskia_triton.jpg/1280px-Tscherskia_triton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

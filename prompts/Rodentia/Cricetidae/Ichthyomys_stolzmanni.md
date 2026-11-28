@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more specialized for w
 
 ## References
 
-- [Joseph Smit](https://commons.wikimedia.org/wiki/File:Ichthyomys_stolzmanni.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ichthyomys_stolzmanni.jpg/1280px-Ichthyomys_stolzmanni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter, thicker tail 
 
 ## References
 
-- [zhangshen](https://commons.wikimedia.org/wiki/File:Himalayan_shrew_(Soriculus_nigrescens).jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Himalayan_shrew_%28Soriculus_nigrescens%29.jpg/1280px-Himalayan_shrew_%28Soriculus_nigrescens%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [zhangshen](https://commons.wikimedia.org/wiki/File:Himalayan_shrew_(Soriculus_nigrescens)2.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Himalayan_shrew_%28Soriculus_nigrescens%292.jpg/1280px-Himalayan_shrew_%28Soriculus_nigrescens%292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

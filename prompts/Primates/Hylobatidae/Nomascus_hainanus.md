@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: small tailless ape with very long arms, hands reaching below the knees; slim black body and black limbs; glossy black head with a high pointed crown crest; black naked face; short pale grey-buff cheek whiskers at the sides of the face; hands and feet black with no white cuffs; legs much shorter than arms.
 Difference from the most similar species (must be shown): all-black crested gibbon with black hands and feet; white-handed gibbon has a pale face ring and obvious white hands and feet, and lacks the tall black crown crest
 (most similar: Lar Gibbon, Hylobates lar).
+
+Corrections (these win over anything above):
+- Gibbons have no tail at all: draw no tail of any kind; the rump is rounded and tailless; very long arms.
 ```
 
 ## References

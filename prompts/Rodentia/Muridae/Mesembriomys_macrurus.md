@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a distinct golden 
 
 ## References
 
-- [Genevieve Early](https://www.inaturalist.org/photos/715430062), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/715430062/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

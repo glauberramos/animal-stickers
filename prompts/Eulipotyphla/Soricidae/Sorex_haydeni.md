@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): paler and more buff-gr
 
 ## References
 
-- [Jeff D Hansen](https://commons.wikimedia.org/wiki/File:Sorex_haydeni_96234211.jpg), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sorex_haydeni_96234211.jpg/1280px-Sorex_haydeni_96234211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Jeff Hansen](https://www.inaturalist.org/photos/96234211), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/96234211/large.jpeg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

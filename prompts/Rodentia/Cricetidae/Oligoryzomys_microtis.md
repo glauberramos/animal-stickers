@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has visibly smaller, l
 
 ## References
 
-- [Sidnei Dantas](https://www.inaturalist.org/photos/106167708), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106167708/large.jpeg)
+- [Sidnei Dantas](https://www.inaturalist.org/photos/106167689), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106167689/large.jpeg)
 
 ## Review
 

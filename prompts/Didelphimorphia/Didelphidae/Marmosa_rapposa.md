@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more fox-red and orang
 
 ## References
 
-- [The Trustees of the Natural History Museum, London](https://www.inaturalist.org/photos/366175641), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366175641/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

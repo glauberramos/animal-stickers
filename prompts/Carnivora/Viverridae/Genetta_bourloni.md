@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): spots are larger and b
 
 ## References
 
-- [Laura Flamme](https://commons.wikimedia.org/wiki/File:Genetta_bourloni.png), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Genetta_bourloni.png/1280px-Genetta_bourloni.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

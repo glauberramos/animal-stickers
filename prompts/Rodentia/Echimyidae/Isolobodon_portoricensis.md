@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more compact and lower
 
 ## References
 
-- [Skye McDavid](https://commons.wikimedia.org/wiki/File:Isolobodon.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Isolobodon.jpg/1280px-Isolobodon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Skye McDavid](https://www.inaturalist.org/photos/618500053), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/618500053/large.jpg)
 
 ## Review
 

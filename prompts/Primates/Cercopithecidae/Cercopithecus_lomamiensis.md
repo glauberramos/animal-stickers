@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: medium guenon with long tail longer than the body; upright monkey body with long limbs; back grey-brown; shoulders, arms and legs dark charcoal to blackish; thick pale blond to buff mane and ruff around the head, neck and shoulders; bare pale bluish-grey human-like face with long narrow nose and pale tan muzzle and chin; dark eyes under a slight brow; blue scrotal and rump skin visible behind.
 Difference from the most similar species (must be shown): Cercopithecus lomamiensis has a pale blond mane, paler bare blue-grey face and tan muzzle; Cercopithecus hamlyni is darker-faced with a bold vertical white nose stripe and a stronger owl-faced pattern
 (most similar: Owl-faced Guenon, Cercopithecus hamlyni).
+
+Corrections (these win over anything above):
+- The groin and rump are covered by the hind leg and tail; no bare skin, blue patch or genitals visible anywhere.
 ```
 
 ## References

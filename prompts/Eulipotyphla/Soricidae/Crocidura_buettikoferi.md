@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and slimmer, w
 
 ## References
 
-- [Unknown authorUnknown author](https://commons.wikimedia.org/wiki/File:Crocidura_buettikoferi.jpg), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Crocidura_buettikoferi.jpg/1280px-Crocidura_buettikoferi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

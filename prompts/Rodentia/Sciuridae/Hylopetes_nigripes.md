@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): blackish hands and fee
 
 ## References
 
-- [Magalhães](https://commons.wikimedia.org/wiki/File:Hylopetes_nigripes.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hylopetes_nigripes.jpg/1280px-Hylopetes_nigripes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

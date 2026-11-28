@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and yellower, 
 
 ## References
 
-- [James Eaton](https://www.inaturalist.org/observations/199164087), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/351183683/large.jpeg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

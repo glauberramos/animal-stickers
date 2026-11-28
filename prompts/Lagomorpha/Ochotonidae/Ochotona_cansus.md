@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller-looking and da
 
 ## References
 
-- [Gustav Mützel](https://commons.wikimedia.org/wiki/File:Ochotona_cansus.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ochotona_cansus.jpg/1280px-Ochotona_cansus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Gustav Mützel](https://commons.wikimedia.org/wiki/File:Nauchnyerezulyt1impe_0347.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nauchnyerezulyt1impe_0347.jpg/1280px-Nauchnyerezulyt1impe_0347.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

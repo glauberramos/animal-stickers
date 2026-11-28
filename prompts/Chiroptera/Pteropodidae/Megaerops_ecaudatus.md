@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): tailless, with a very 
 
 ## References
 
-- [Naturalis Biodiversity Center](https://commons.wikimedia.org/wiki/File:Megaerops_ecaudatus.png), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Megaerops_ecaudatus.png/1280px-Megaerops_ecaudatus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

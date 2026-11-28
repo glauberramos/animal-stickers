@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): larger and usually pal
 
 ## References
 
-- [Benjamin Healley](https://commons.wikimedia.org/wiki/File:Notoryctes_typhlops_II.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Notoryctes_typhlops_II.jpg/1280px-Notoryctes_typhlops_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Emőke Dénes](https://www.inaturalist.org/photos/89385820), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/89385820/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

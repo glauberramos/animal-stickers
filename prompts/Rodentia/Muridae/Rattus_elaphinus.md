@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and paler fawn-
 
 ## References
 
-- [Naturalis Biodiversity Center](https://commons.wikimedia.org/wiki/File:Rattus_elaphinus.jpg), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rattus_elaphinus.jpg/1280px-Rattus_elaphinus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

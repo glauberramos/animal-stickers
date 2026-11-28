@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler and sandier, wit
 
 ## References
 
-- [Daderot](https://commons.wikimedia.org/wiki/File:Genetta_abyssinica_-_Museo_Civico_di_Storia_Naturale_Giacomo_Doria_-_Genoa,_Italy_-_DSC02695.JPG), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Genetta_abyssinica_-_Museo_Civico_di_Storia_Naturale_Giacomo_Doria_-_Genoa%2C_Italy_-_DSC02695.JPG/1280px-Genetta_abyssinica_-_Museo_Civico_di_Storia_Naturale_Giacomo_Doria_-_Genoa%2C_Italy_-_DSC02695.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

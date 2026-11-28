@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller and finer-buil
 
 ## References
 
-- [Bannikova et al.](https://commons.wikimedia.org/wiki/File:Sorex_wardi-Sorex_bedfordiae-Sorex_cylindicauda_-_Bannikova_et_al_2025.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sorex_wardi-Sorex_bedfordiae-Sorex_cylindicauda_-_Bannikova_et_al_2025.jpg/1280px-Sorex_wardi-Sorex_bedfordiae-Sorex_cylindicauda_-_Bannikova_et_al_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): paler desert-grey anim
 
 ## References
 
-- [Ixfd64](https://commons.wikimedia.org/wiki/File:Merriam%27s_shrew.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Merriam%27s_shrew.jpg/1280px-Merriam%27s_shrew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

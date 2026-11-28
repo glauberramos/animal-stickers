@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): white tail contrasts w
 
 ## References
 
-- [Costa-Araújo R, de Melo FR, Canale GR, Hernández-Rangel SM, Messias MR, Rossi RV, Silva FE, da Silva MNF, Nash SD, Boubli JP, Farias IP, Hrbek T.](https://www.inaturalist.org/photos/366441140), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/366441140/large.png)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

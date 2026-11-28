@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): golden myotis is disti
 
 ## References
 
-- [Ricardo Moratelli, Liu Idárraga, Don Ellis Wilson](https://commons.wikimedia.org/wiki/File:Myotis_midastactus_dorsal_ventral.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Myotis_midastactus_dorsal_ventral.jpg/1280px-Myotis_midastactus_dorsal_ventral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

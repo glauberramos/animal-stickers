@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): teeth are shorter pair
 
 ## References
 
-- [Notafly](https://www.inaturalist.org/photos/467092), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/467092/large.jpeg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

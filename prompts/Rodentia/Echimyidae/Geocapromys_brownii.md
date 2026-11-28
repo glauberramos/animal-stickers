@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): Jamaican hutia is dark
 
 ## References
 
-- [Uknown employe of Museum of Comparitive Zoology, Harvard University](https://www.inaturalist.org/photos/232503), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/232503/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

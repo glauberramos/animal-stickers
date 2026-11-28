@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): shorter, less exaggera
 
 ## References
 
-- [Unknown authorUnknown author](https://commons.wikimedia.org/wiki/File:Microakodontomys_transitorius.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Microakodontomys_transitorius.jpg/1280px-Microakodontomys_transitorius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

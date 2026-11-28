@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): draw colder pale grey 
 
 ## References
 
-- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/316403), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/316403/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

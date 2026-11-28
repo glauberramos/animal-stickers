@@ -39,7 +39,7 @@ INAT = "https://api.inaturalist.org/v1"
 MAMMALIA = 40151
 ELTON_URL = "https://ndownloader.figshare.com/files/5631084"  # EltonTraits 1.0 MamFuncDat.txt, CC0
 UA = "mammal-stickers/0.9 (https://github.com/glauberramos/mammal-stickers) python-urllib"
-VERSION = "0.9.0-draft"
+VERSION = "0.10.0-draft"
 REF_LICENSES = "cc0,cc-by,cc-by-sa"  # photo licenses that allow reuse and adaptation, including commercial
 REF_PHOTOS = 4
 

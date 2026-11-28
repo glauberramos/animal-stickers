@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): kouprey bull has a muc
 
 ## References
 
-- [Christian Pirkl](https://commons.wikimedia.org/wiki/File:Saen_Monourom_Mondul_Kiri_Cambodia_3067.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Saen_Monourom_Mondul_Kiri_Cambodia_3067.jpg/1280px-Saen_Monourom_Mondul_Kiri_Cambodia_3067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Graham Maclachlan](https://commons.wikimedia.org/wiki/File:Sangkat_Sokh_Dom,_Krong_Saen_Monourom,_Cambodia_-_panoramio.jpg), CC BY-SA 3.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sangkat_Sokh_Dom%2C_Krong_Saen_Monourom%2C_Cambodia_-_panoramio.jpg/1280px-Sangkat_Sokh_Dom%2C_Krong_Saen_Monourom%2C_Cambodia_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Christian Pirkl](https://commons.wikimedia.org/wiki/File:Saen_Monourom_Mondul_Kiri_Cambodia_crop.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Saen_Monourom_Mondul_Kiri_Cambodia_crop.jpg/1280px-Saen_Monourom_Mondul_Kiri_Cambodia_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

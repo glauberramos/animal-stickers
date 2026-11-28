@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): shorter-legged and sof
 
 ## References
 
-- [Original work: R.I.Pocock Derivative work: Kürschner](https://commons.wikimedia.org/wiki/File:PZSL1907Plate54_(crop,_genets_of_Nigeria).jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/PZSL1907Plate54_%28crop%2C_genets_of_Nigeria%29.jpg/1280px-PZSL1907Plate54_%28crop%2C_genets_of_Nigeria%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [R.I.Pocock](https://commons.wikimedia.org/wiki/File:PZSL1907Plate54.png), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/PZSL1907Plate54.png/1280px-PZSL1907Plate54.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

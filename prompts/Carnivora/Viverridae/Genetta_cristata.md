@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a clear black erec
 
 ## References
 
-- [Plate3-genetta.jpg](https://www.inaturalist.org/photos/1683400), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1683400/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

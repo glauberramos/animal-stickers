@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: large heavy bear-cuscus with a bear-like round head; thick shaggy dark brown to blackish-brown fur; ears small, rounded and conspicuously black; blunt pale muzzle with a dark nose; body broad and slow-looking with strong grasping hands and feet; tail thick, prehensile, about half to two thirds of the body length, furred at the base with a naked gripping tip; no spots, stripes or bright patches.
 Difference from the most similar species (must be shown): shows distinctly black ears and a darker, more uniformly black-brown coat; Sulawesi bear cuscus is usually paler grey-brown with less contrasting ears
 (most similar: Sulawesi Bear Cuscus, Ailurops ursinus).
+
+Corrections (these win over anything above):
+- Coat pale creamy-buff to light yellowish-grey, woolly and dense, as in the reference photos, not dark brown; only the small round ears are black; pale face with dark eyes and a pinkish nose.
 ```
 
 ## References

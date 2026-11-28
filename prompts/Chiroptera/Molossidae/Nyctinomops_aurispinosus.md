@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: medium free-tailed bat with long narrow pointed wings; dark chocolate-brown fur above and slightly paler brown belly; large rounded ears joined together by a low band across the forehead; blunt dark muzzle with wrinkled upper lips; tail thick at base and projecting well beyond the tail membrane for about half its length; tail membrane narrow and dark; small feet.
 Difference from the most similar species (must be shown): ears are joined across the forehead and look larger and rounder; tail projects farther beyond the membrane; face is broader and more wrinkled than the Brazilian free-tailed bat
 (most similar: Mexican Free-tailed Bat, Tadarida brasiliensis).
+
+Corrections (these win over anything above):
+- Face clearly visible below the ears: dark eyes, a pointed muzzle and deeply wrinkled upper lips; the large rounded ears are joined across the forehead and point forward over the face, but must not hide it.
 ```
 
 ## References

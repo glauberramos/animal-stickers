@@ -30,6 +30,10 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: tailless small ape; arms very long, hanging past the knees, with long curved fingers; legs short; body and limbs glossy black; narrow white eyebrow streak above each eye, not a full face mask; black face with pale brow only; small rounded head; white genital tuft visible below the belly.
 Difference from the most similar species (must be shown): eastern hoolock male has narrower, more separated white brow streaks and a white genital tuft; western hoolock usually shows broader white brows that meet or nearly meet across the forehead
 (most similar: Western Hoolock Gibbon, Hoolock hoolock).
+
+Corrections (these win over anything above):
+- The groin is covered by the hind leg; no white or pale tuft or patch at the groin or between the legs; the only white marks are the brows (and the beard area if any).
+- The near hind leg is stepped forward so the thigh hides the whole groin; the fur between the legs is solid black like the rest of the body, with no pale patch anywhere below the waist.
 ```
 
 ## References

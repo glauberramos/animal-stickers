@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): Cuban solenodon is dar
 
 ## References
 
-- [Emőke Dénes](https://www.inaturalist.org/photos/383618361), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/383618361/large.jpg)
-- [José Garrido](https://www.inaturalist.org/observations/151354841), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/261138109/large.jpeg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): golden-yellow belly co
 
 ## References
 
-- [Katie Sayers](https://commons.wikimedia.org/wiki/File:Tupaia_chrysogaster.jpg), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tupaia_chrysogaster.jpg/1280px-Tupaia_chrysogaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): kipunji is brown and s
 
 ## References
 
-- [Zina Deretsky, National Science Foundation](https://commons.wikimedia.org/wiki/File:Kipunji_walking_h.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kipunji_walking_h.jpg/1280px-Kipunji_walking_h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Zina Deretsky, National Science Foundation](https://commons.wikimedia.org/wiki/File:Kipunji_face_h.jpg), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kipunji_face_h.jpg/1280px-Kipunji_face_h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

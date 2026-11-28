@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small squat armadillo with a low oval shell; wedge-shaped head with small eyes; large rounded ears; armor pale yellowish tan with pinkish edges; about a dozen narrow movable bands across the middle of the back; underside pinkish and hairy; tail short, about one third of body length, smooth pink-grey and naked-looking, without armor rings; forefeet huge with long curved digging claws, especially the middle claw; hind feet short and stout.
 Difference from the most similar species (must be shown): has a short naked tail and massive digging claws; do not draw the long armored tail, long narrow snout, and nine broad bands of a nine-banded armadillo
 (most similar: Southern Long-nosed Armadillo, Dasypus novemcinctus).
+
+Corrections (these win over anything above):
+- Ears small, broad and funnel-shaped, set wide apart low on the head, not tall; body broad and flattened with many narrow shell bands; tail short, thin and naked with no armour rings; front feet with one huge sickle-shaped middle claw.
 ```
 
 ## References

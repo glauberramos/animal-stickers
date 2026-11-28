@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): slimmer and more point
 
 ## References
 
-- [Lynx Edicions](https://commons.wikimedia.org/wiki/File:Caviidae.png), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Caviidae.png/1280px-Caviidae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

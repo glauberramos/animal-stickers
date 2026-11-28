@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker, smaller, and m
 
 ## References
 
-- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/4644787), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4644787/large.jpeg)
+- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/4644793), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/4644793/large.jpeg)
 
 ## Review
 

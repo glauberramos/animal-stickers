@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): darker ochre-brown and
 
 ## References
 
-- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/745531995), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/745531995/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

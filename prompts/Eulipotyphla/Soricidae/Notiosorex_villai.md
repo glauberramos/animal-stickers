@@ -34,8 +34,7 @@ Difference from the most similar species (must be shown): draw slightly larger a
 
 ## References
 
-- [(c) Juan Cruzado Cortés, some rights reserved (CC BY-SA)](https://commons.wikimedia.org/wiki/File:Villa%27s_Gray_Shrew_imported_from_iNaturalist_photo_678063_on_11_July_2023.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Villa%27s_Gray_Shrew_imported_from_iNaturalist_photo_678063_on_11_July_2023.jpg/1280px-Villa%27s_Gray_Shrew_imported_from_iNaturalist_photo_678063_on_11_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/678063), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/678063/large.JPG)
+- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/678065), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/678065/large.JPG)
 
 ## Review
 

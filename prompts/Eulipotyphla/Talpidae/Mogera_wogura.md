@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and stockier, w
 
 ## References
 
-- [Coenraad Jacob Temminck?](https://commons.wikimedia.org/wiki/File:Mogera_wogura_-_Temminck_1842.png), Public domain · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mogera_wogura_-_Temminck_1842.png/1280px-Mogera_wogura_-_Temminck_1842.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

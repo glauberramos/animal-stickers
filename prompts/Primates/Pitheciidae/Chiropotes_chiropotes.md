@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: medium-large New World monkey with a heavy shaggy coat; black bare face with dark muzzle; high black crown and brow; long square black beard hanging from the chin and throat; arms, legs, shoulders, hands, feet, and tail black; middle back and rump rich chestnut-red; tail thick and bushy, slightly longer than the body, carried low or gently arched, not prehensile; body deep-chested and robust.
 Difference from the most similar species (must be shown): has a clear chestnut-red back and rump; black bearded saki is essentially all black, without the red saddle
 (most similar: Black-bearded Saki, Chiropotes satanas).
+
+Corrections (these win over anything above):
+- A large, thick, bushy black beard hangs under the chin and jaw, and two rounded swollen tufts of black hair sit on top of the head like a bouffant; these are the species' most obvious marks.
 ```
 
 ## References

@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): grey-brown rather than
 
 ## References
 
-- [Sandoval et al.](https://commons.wikimedia.org/wiki/File:Bisbalus_citus_topotype_-_Sandoval_et_al_2024.png), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bisbalus_citus_topotype_-_Sandoval_et_al_2024.png/1280px-Bisbalus_citus_topotype_-_Sandoval_et_al_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

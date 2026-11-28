@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and heavier, wi
 
 ## References
 
-- [Donna Belder](https://commons.wikimedia.org/wiki/File:Crocidura_maxi.jpg), CC BY 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Crocidura_maxi.jpg/1280px-Crocidura_maxi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Donna Belder](https://www.inaturalist.org/photos/490406468), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/490406468/large.jpg)
 
 ## Review
 

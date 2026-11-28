@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): larger and more robust
 
 ## References
 
-- [Laura Flamme](https://www.inaturalist.org/photos/620996754), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620996754/large.jpg)
+None found with a reusable license. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

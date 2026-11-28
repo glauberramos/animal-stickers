@@ -4,7 +4,7 @@ Realistic, white-outlined stickers for the **mammal species with the most resear
 
 It follows the model of [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), whose bird stickers power the [Bird Collage](https://glauberramos.github.io/inat/bird-collage.html), so the same kind of collage can work for mammals.
 
-> **Status: draft.** **2,755 stickers** cover the **global top 3,000** mammal species on iNaturalist (Brazil's top 100 are all among them). The other 245 have no openly licensed photo on Wikimedia Commons or iNaturalist to draw from, so they have data and a prompt but no sticker yet.
+> **Status: draft.** **3,173 stickers** for the **4,532 mammal species with research-grade observations on iNaturalist** (every one of them; Brazil's top 100 are all among them). The other 1,359 have data and a prompt but no sticker: most have no openly licensed photo on Wikimedia Commons or iNaturalist to draw from, some only photos of museum skins, skulls, paintings, maps or dead animals (listed in `data/rejected-references.json`), and 30 have a reference board but were not generated in the last run (15 had their photos refused by Wikimedia's rate limits).
 
 - **Reference photos:** every sticker is drawn from a board of up to four CC0 / CC BY / CC BY-SA photos. They come from Wikimedia Commons first, with iNaturalist filling in only when Commons doesn't have enough.
 - **Images:** `gpt-image-2.5-flare` (medium quality), via the OpenAI Images API.
@@ -23,6 +23,7 @@ On iNaturalist, mammal observations are concentrated in few species: the top 100
 | `data/species.csv`, `data/names.csv`, `data/stickers.json` | Flattened and index versions of the same |
 | `data/field-marks.json` | The field-mark cards the prompts are built from, with reviewer corrections |
 | `data/review.json` | Review results of finished stickers |
+| `data/rejected-references.json` | Reference photos rejected in review (museum skins, skulls, paintings, maps, dead animals), with the reason; the picker never uses them |
 | `data/mdd/` | The Mammal Diversity Database v2.5, the full global mammal checklist (CC BY 4.0) |
 | `scripts/build.py` | Fetches the species list, data and reference photos, and writes everything in `data/` and `prompts/` |
 | `scripts/generate.py` | Generates a sticker image from a species' prompt and reference board with the OpenAI Images API |
@@ -48,7 +49,7 @@ Each prompt also works by hand: attach its reference photos and send it to any i
 ## Rebuilding the data
 
 ```bash
-python3 scripts/build.py                     # global top 3,000; uses the cache in .cache/
+python3 scripts/build.py --count 4600        # every species with research-grade observations; uses the cache in .cache/
 python3 scripts/build.py --refresh           # fetch everything again
 python3 scripts/build.py --count 3500        # extend the list
 python3 scripts/build.py --place 6878:100    # also include a place's top species (here Brazil's top 100)
