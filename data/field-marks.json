@@ -29472,7 +29472,10 @@
   "marks": "very small nectar bat; fur pale cinnamon-brown to light grey-brown; muzzle very long and narrow like a little tube; tiny triangular nose leaf on the end of the muzzle; tongue may be shown long and brush-tipped; ears small and rounded; eyes relatively large; wings dark brown; no visible tail; tail membrane narrow between the legs",
   "similar": "Glossophaga soricina",
   "difference": "pale brown long-tongued bat is paler and more delicate, with a narrower tubular muzzle and no visible tail; Pallas's long-tongued bat is darker, broader-muzzled and has a small tail in the tail membrane",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Mouth closed: no tongue, no ball or object hanging from the mouth; long narrow muzzle with a small nose leaf."
+  ]
  },
  "Antechinus arktos": {
   "pose": "standing",
@@ -30096,7 +30099,10 @@
   "marks": "tailless nectar bat with a sturdy body; fur dark brown to blackish brown, shaggy on the back and greyer on the belly; long face but with a broad heavy muzzle rather than a needle-thin snout; small spear-shaped nose leaf; ears short and rounded; no visible tail; membrane between the legs very narrow and deeply notched; long tongue may protrude from the mouth",
   "similar": "Anoura geoffroyi",
   "difference": "broader, heavier muzzle and more robust head; Anoura geoffroyi is slimmer-faced with a narrower snout",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Mouth closed: no tongue showing; small spear-shaped nose leaf on a long muzzle; no visible tail."
+  ]
  },
  "Musonycteris harrisoni": {
   "pose": "flying-bat",
@@ -30104,7 +30110,10 @@
   "marks": "small nectar bat with an extremely elongated pencil-like snout, nearly as long as the rest of the head; tiny triangular nose leaf near the end of the snout; small rounded ears set far back; grey-brown back and paler grey belly; slim body; long narrow dark wings; no obvious tail; very narrow membrane between the legs; long tongue may project from the tubular muzzle",
   "similar": "Choeronycteris mexicana",
   "difference": "snout is even longer, thinner and more tubular, giving a banana-shaped profile; Choeronycteris mexicana has a shorter, less exaggerated muzzle and a larger head",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "The muzzle is long and narrow but furred and bat-like, about one and a half times the length of the rest of the head, not a thin bare beak; small rounded ears; pale fawn fur."
+  ]
  },
  "Nycteris woodi": {
   "pose": "flying-bat",
@@ -30160,7 +30169,10 @@
   "marks": "very large pouched bat with a flat head; dark chocolate-brown to blackish fur, slightly paler brown below; short broad muzzle; small rounded ears set apart; visible pouch or slit on the throat; long narrow wings with dark membranes; tail mostly inside the tail membrane, with the tail tip emerging through the upper surface near the middle, not a long free tail",
   "similar": "Saccolaimus saccolaimus",
   "difference": "larger and mostly uniform dark brown without bold white spotting; naked-rumped pouched bat often shows paler or whitish patches and a more contrasting rump",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Mouth closed; no throat pouch or flap hanging from the chin or throat; narrow long wings; short tail tip free above the tail membrane."
+  ]
  },
  "Diclidurus ingens": {
   "pose": "flying-bat",
@@ -30848,7 +30860,10 @@
   "marks": "small island flying squirrel; head with large dark eyes, short muzzle and small rounded ears; upperparts dull dark brown to grey-brown, not bright red; cheeks brown-grey with no strong orange patch; underside whitish to pale buff from throat to belly; gliding membrane brown above with a pale lower edge; tail flattened and well furred, about equal to the head-and-body length, dark brown with a darker tip; feet small and pale-edged",
   "similar": "Hylopetes spadiceus",
   "difference": "duller, darker brown and less rufous; lacks the conspicuous orange-red cheek and flank tones of Hylopetes spadiceus; tail tip appears darker and the belly is paler",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "The gliding membrane is a soft furred fold of skin along the flank between the front and hind legs; no thin white line, cord or loop drawn across the body."
+  ]
  },
  "Pteromyscus pulverulentus": {
   "pose": "standing",
@@ -31168,7 +31183,10 @@
   "marks": "small flying squirrel; soft grey-brown to chestnut-brown upperparts; paler grey or buff cheeks; white to cream belly; large dark eyes; small rounded ears; flat furred gliding membrane running from wrist to ankle along each side; tail very broad and flattened, almost as long as the head-and-body, with a blunt squared tip; limbs short, feet small",
   "similar": "Hylopetes spadiceus",
   "difference": "has a very broad flattened tail and subdued grey-buff cheeks; red-cheeked flying squirrel has brighter rufous cheeks and a less paddle-like tail",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "The gliding membrane is a soft furred fold of skin along the flank between the front and hind legs; no thin white line, cord or loop drawn across the body."
+  ]
  },
  "Juliomys pictipes": {
   "pose": "standing",
@@ -31347,7 +31365,10 @@
   "marks": "small Madagascar trident bat with very large ears; ears tall, broad and rounded, clearly longer than the head and flaring out to the sides; face has a trident noseleaf with three upright prongs over the nostrils; short naked muzzle; fur grey-brown to fawn-brown above, paler buff-grey below; wings dark brown and fairly broad; tail carried within a broad tail membrane",
   "similar": "Paratriaenops furcula",
   "difference": "ears are much larger and longer than the head; Trouessart's trident bat has shorter, less conspicuous ears while keeping the same trident noseleaf",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Ears moderately large and rounded, about as long as the head, not huge rabbit-like ears; a small trident-shaped nose leaf on the muzzle."
+  ]
  },
  "Asellia italosomalica": {
   "pose": "flying-bat",
@@ -32819,7 +32840,10 @@
   "marks": "small cylindrical desert marsupial mole; silky pale cream to golden fur over the whole body; no visible eyes; no external ears; blunt wedge-shaped head with a smooth leathery nose shield; huge spade-like forefeet turned outward, each with two very large triangular digging claws; small hindfeet; short bare leathery tail knob at the rear; body has almost no neck and no dark markings",
   "similar": "Notoryctes caurinus",
   "difference": "larger and usually paler golden-cream, with a broader body and heavier foreclaws; northern marsupial mole is smaller and often slightly deeper yellow",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Marsupial mole: tiny animal with silky pale golden-cream fur, no visible eyes or ears, a horny shield on the nose, two huge spade-like claws on the forefeet, short stubby leathery tail; keep the size and shape of a small mole."
+  ]
  },
  "Peroryctes raffrayanus": {
   "pose": "standing",
@@ -34027,7 +34051,10 @@
   "marks": "small to medium West African forest white-toothed shrew; body slim with a normal narrow head; upperparts warm reddish brown to dark chestnut-brown; underparts dull grey-brown, not white; long pointed snout; tiny eyes; small rounded ears partly hidden in the fur; fine short legs and dark feet; tail slender, about two thirds of the head-and-body length, brown above and paler below, with obvious long bristle hairs",
   "similar": "Crocidura grandiceps",
   "difference": "smaller and slimmer, warmer rufous-brown, and lacking the oversized broad head; C. grandiceps is larger, darker grey-brown, and heavy-headed",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Coat dark blackish-brown to sooty grey all over, as in the reference photo, not reddish-brown; slightly paler grey underside; small ears; long pointed snout."
+  ]
  },
  "Crocidura maxi": {
   "pose": "standing",
@@ -34803,7 +34830,10 @@
   "marks": "small horseshoe bat; fur warm brown on the back and paler buff-brown on the belly; ears large, rounded and separate, with no tragus; dark face with a neat horseshoe nose leaf around the nostrils, a narrow central saddle and a pointed upper lancet; wings dark brown, thin and rounded; tail fully enclosed in the broad tail membrane; body tiny compared with the wings, with short feet and curved claws",
   "similar": "Rhinolophus landeri",
   "difference": "Maendeleo horseshoe bat is a small brown African horseshoe bat but should be drawn warmer buff-brown and more delicate; Lander's horseshoe bat is usually shown greyer or darker with a slightly heavier, broader nose leaf",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Horseshoe bat: a large horseshoe-shaped nose leaf around the nostrils with a pointed lancet above; no plain nose."
+  ]
  },
  "Rhinolophus sakejiensis": {
   "pose": "flying-bat",
@@ -35155,7 +35185,10 @@
   "marks": "small titi monkey; rounded head with a dark face and short muzzle; pale buff cheek whiskers forming a soft beard; crown and back grey-brown agouti; chest, belly, inner arms, inner legs, hands and feet rich orange-rufous; long thick non-prehensile tail, about as long as the body or slightly longer, grey-brown and bushy with a paler frosted tip; tail carried trailing, not curled around a branch",
   "similar": "Plecturocebus modestus",
   "difference": "Olalla's titi should have richer orange underparts and orange hands and feet, with a bushy grey-brown tail; Beni titi is usually duller and greyer with less extensive bright orange",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Coat as in the reference photo: dense reddish-brown to maroon all over, including head, limbs and body; face dark; tail long, bushy and reddish-brown; no grey head and no bright orange limbs."
+  ]
  },
  "Artibeus schwartzi": {
   "pose": "flying-bat",
@@ -35830,7 +35863,10 @@
   "marks": "bald uakari with naked vivid red face, forehead and crown; shaggy golden-orange to tawny rufous body coat, paler and yellower than brick-red uakaris; darker reddish brown hands, feet and short tail; tail bushy but very short, about one third of body length, not prehensile; rounded skull; long limbs; thick cheek ruffs framing the bare red face",
   "similar": "Cacajao rubicundus",
   "difference": "Kanamari bald uakari is drawn golden-orange or tawny, not deep brick red; keep the same red bald head but make the body paler and yellower than Cacajao rubicundus",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Coat long, shaggy and whitish to pale cream all over, as in the reference photo, not orange; bare bright red face and crown."
+  ]
  },
  "Macaca selai": {
   "pose": "walking-primate",
@@ -36174,7 +36210,10 @@
   "marks": "small long-tailed mole with a narrow cylindrical body; velvety dark brown to blackish-grey fur; long pointed flexible snout with a bare pink tip; eyes tiny and hidden in fur; no visible ear flaps; forefeet narrow but strong, with long pale claws, not broad spades; hind feet small; tail conspicuously long for a mole, about half the head-and-body length, thin, furred and held straight back",
   "similar": "Talpa europaea",
   "difference": "has a long thin tail and narrower forefeet; lacks the chunky body and huge sideways spade-hands of the European mole",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Mole: broad, flattened body; very short legs; front feet turned outward as huge broad spade-like digging hands with long claws; no visible eyes or ears; long naked pink snout; long scaly tail about half the body length."
+  ]
  },
  "Alionoctula dhofarensis": {
   "pose": "flying-bat",
@@ -36214,6 +36253,9 @@
   "marks": "compact cylindrical rodent; blunt wedge-shaped head with no neck; tiny eyes completely hidden under fur and skin; no external ear pinnae; dense short grey-brown to sandy-brown fur, slightly paler below; large orange chisel incisors protrude in front of the lips; short legs tucked under the body; small rodent forefeet and hind feet with five pale claws, not broad mole spades; tail absent or only a hidden nub",
   "similar": "Heterocephalus glaber",
   "difference": "furred, grey-brown, stocky and blind-looking with hidden eyes; naked mole-rat is pink, wrinkled, almost hairless, with visible tiny eyes and a slimmer body",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Blind mole-rat: no visible eyes and no visible tail at all; broad flat head with a wide nose pad; large protruding incisors."
+  ]
  }
 }
