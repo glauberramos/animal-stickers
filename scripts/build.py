@@ -487,6 +487,23 @@ def commons_license(meta):
     return None  # NC, ND, GFDL-only, fair use, unknown
 
 
+THUMB_SIZES = (1280, 960, 500, 330)  # standard Wikimedia thumbnail widths
+
+
+def standard_thumb(ii):
+    """A thumbnail URL in a standard width. For a photo narrower than the requested 1,200 px the API
+    returns the original file instead, and Wikimedia refuses (HTTP 429) downloads of originals from
+    automated clients; build a standard-width thumbnail URL for those."""
+    url = ii.get("thumburl") or ii["url"]
+    if "/thumb/" in url or "/commons/" not in ii["url"]:
+        return url
+    width = next((w for w in THUMB_SIZES if w < ii.get("width", 0)), None)
+    if not width:
+        return url
+    base, name = ii["url"].split("?")[0].rsplit("/", 1)
+    return f"{base.replace('/commons/', '/commons/thumb/', 1)}/{name}/{width}px-{name}"
+
+
 def commons_items(name, inat_id, wants_male, refresh):
     """Reusable Commons photos of a species, by different people, in order of preference."""
     titles = commons_files(name, inat_id, wants_male, refresh)
@@ -511,7 +528,7 @@ def commons_items(name, inat_id, wants_male, refresh):
         author = re.sub(r"\s+", " ", author)[:120]
         if not author or author.lower() in ("unknown", "anonymous") or author in authors:
             continue
-        thumb = ii.get("thumburl") or ii["url"]
+        thumb = standard_thumb(ii)
         page = ii.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{t.replace(' ', '_')}"
         if page in REJECTED:
             continue
