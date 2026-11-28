@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: bald uakari with naked vivid red face, forehead and crown; shaggy golden-orange to tawny rufous body coat, paler and yellower than brick-red uakaris; darker reddish brown hands, feet and short tail; tail bushy but very short, about one third of body length, not prehensile; rounded skull; long limbs; thick cheek ruffs framing the bare red face.
 Difference from the most similar species (must be shown): Kanamari bald uakari is drawn golden-orange or tawny, not deep brick red; keep the same red bald head but make the body paler and yellower than Cacajao rubicundus
 (most similar: Red Bald Uacari, Cacajao rubicundus).
+
+Corrections (these win over anything above):
+- Coat long, shaggy and whitish to pale cream all over, as in the reference photo, not orange; bare bright red face and crown.
 ```
 
 ## References

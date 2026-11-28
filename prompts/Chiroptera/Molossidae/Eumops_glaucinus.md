@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): smaller, with ears lar
 
 ## References
 
-- [Thamurdock](https://commons.wikimedia.org/wiki/File:SAM_1600.JPG), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/SAM_1600.JPG/960px-SAM_1600.JPG)
+- [Thamurdock](https://www.inaturalist.org/photos/130418898), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/130418898/large.jpeg)
 - [Martin Mandák](https://www.inaturalist.org/photos/47735764), All rights reserved · [image](https://static.inaturalist.org/photos/47735764/large.png)
 - [Franco N. Fabre](https://www.inaturalist.org/observations/246034161), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/439140869/large.jpeg)
 

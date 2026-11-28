@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): large-eared tenrec has
 
 ## References
 
-- [Daniel Austin](https://www.inaturalist.org/photos/304192409), All rights reserved · [image](https://static.inaturalist.org/photos/304192409/large.jpg)
+- [Daniel Austin](https://www.inaturalist.org/photos/304192414), All rights reserved · [image](https://static.inaturalist.org/photos/304192414/large.jpg)
 
 ## Review
 

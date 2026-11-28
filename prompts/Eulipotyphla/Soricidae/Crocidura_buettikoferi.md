@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small to medium West African forest white-toothed shrew; body slim with a normal narrow head; upperparts warm reddish brown to dark chestnut-brown; underparts dull grey-brown, not white; long pointed snout; tiny eyes; small rounded ears partly hidden in the fur; fine short legs and dark feet; tail slender, about two thirds of the head-and-body length, brown above and paler below, with obvious long bristle hairs.
 Difference from the most similar species (must be shown): smaller and slimmer, warmer rufous-brown, and lacking the oversized broad head; C. grandiceps is larger, darker grey-brown, and heavy-headed
 (most similar: Large-headed Shrew, Crocidura grandiceps).
+
+Corrections (these win over anything above):
+- Coat dark blackish-brown to sooty grey all over, as in the reference photo, not reddish-brown; slightly paler grey underside; small ears; long pointed snout.
 ```
 
 ## References

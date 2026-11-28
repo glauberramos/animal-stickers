@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small island flying squirrel; head with large dark eyes, short muzzle and small rounded ears; upperparts dull dark brown to grey-brown, not bright red; cheeks brown-grey with no strong orange patch; underside whitish to pale buff from throat to belly; gliding membrane brown above with a pale lower edge; tail flattened and well furred, about equal to the head-and-body length, dark brown with a darker tip; feet small and pale-edged.
 Difference from the most similar species (must be shown): duller, darker brown and less rufous; lacks the conspicuous orange-red cheek and flank tones of Hylopetes spadiceus; tail tip appears darker and the belly is paler
 (most similar: Red-cheeked Flying Squirrel, Hylopetes spadiceus).
+
+Corrections (these win over anything above):
+- The gliding membrane is a soft furred fold of skin along the flank between the front and hind legs; no thin white line, cord or loop drawn across the body.
 ```
 
 ## References

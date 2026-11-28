@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small flying squirrel; soft grey-brown to chestnut-brown upperparts; paler grey or buff cheeks; white to cream belly; large dark eyes; small rounded ears; flat furred gliding membrane running from wrist to ankle along each side; tail very broad and flattened, almost as long as the head-and-body, with a blunt squared tip; limbs short, feet small.
 Difference from the most similar species (must be shown): has a very broad flattened tail and subdued grey-buff cheeks; red-cheeked flying squirrel has brighter rufous cheeks and a less paddle-like tail
 (most similar: Red-cheeked Flying Squirrel, Hylopetes spadiceus).
+
+Corrections (these win over anything above):
+- The gliding membrane is a soft furred fold of skin along the flank between the front and hind legs; no thin white line, cord or loop drawn across the body.
 ```
 
 ## References

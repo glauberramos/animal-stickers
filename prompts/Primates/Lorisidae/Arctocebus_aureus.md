@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: small slow loris-like primate; woolly golden-orange to rufous-buff fur over the whole back; rounded head with short blunt muzzle; very large forward-facing dark eyes; small rounded ears mostly buried in fur; pale cream face center and underparts; limbs short and equal, hands and feet grasping; index finger tiny; tail absent or just a hidden nub.
 Difference from the most similar species (must be shown): Golden Angwantibo is warm golden to orange-rufous; Calabar Angwantibo is duller grey-brown to brown and should not be bright golden
 (most similar: Calabar Angwantibo, Arctocebus calabarensis).
+
+Corrections (these win over anything above):
+- Tail only a tiny vestigial stub hidden in the fur: no visible tail at all; golden-orange woolly coat; large eyes; slow-loris-like body.
 ```
 
 ## References

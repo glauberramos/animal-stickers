@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: very large pouched bat with a flat head; dark chocolate-brown to blackish fur, slightly paler brown below; short broad muzzle; small rounded ears set apart; visible pouch or slit on the throat; long narrow wings with dark membranes; tail mostly inside the tail membrane, with the tail tip emerging through the upper surface near the middle, not a long free tail.
 Difference from the most similar species (must be shown): larger and mostly uniform dark brown without bold white spotting; naked-rumped pouched bat often shows paler or whitish patches and a more contrasting rump
 (most similar: Bare-rumped Sheath-tailed Bat, Saccolaimus saccolaimus).
+
+Corrections (these win over anything above):
+- Mouth closed; no throat pouch or flap hanging from the chin or throat; narrow long wings; short tail tip free above the tail membrane.
 ```
 
 ## References

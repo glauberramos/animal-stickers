@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small round pika with no visible tail; compact guinea-pig-like body; dense silver-grey fur over the head and back with frosted pale tips; belly light grey-white; short rounded ears edged pale, each about one quarter of the head length; blunt muzzle with black eyes and long whiskers; short legs mostly hidden by fur; feet small and fur-covered.
 Difference from the most similar species (must be shown): colder silver-grey overall and lacks a strong rusty neck collar or sandy-brown back; make it a frosted grey pika, not a warm buff Pallas's pika
 (most similar: Ochotona pallasi).
+
+Corrections (these win over anything above):
+- Summer coat as in the reference photo: bright rufous-orange head and back, paler below; not grey.
 ```
 
 ## References

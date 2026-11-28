@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): Pennant's red colobus 
 
 ## References
 
-- [Daniel Giraud Elliot, 1835-1915, modified by A. C. Tatarinov](https://commons.wikimedia.org/wiki/File:Piliocolobus_pennantii.jpg), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Piliocolobus_pennantii.jpg/960px-Piliocolobus_pennantii.jpg)
 - [Araks Ohanyan](https://www.inaturalist.org/photos/140384356), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/140384356/large.jpg)
 - [nathanaelstanek](https://www.inaturalist.org/photos/89693), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/89693/large.jpg)
 - [Royle Safaris](https://www.inaturalist.org/photos/346380155), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/346380155/large.jpg)
+- [Curtis Hart](https://www.inaturalist.org/observations/282008466), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/506633559/large.jpg)
 
 ## Review
 

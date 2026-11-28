@@ -34,7 +34,6 @@ Difference from the most similar species (must be shown): larger and warmer rufo
 
 ## References
 
-- [Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Bot](https://commons.wikimedia.org/wiki/File:Molossops_neglectus_(10.3897-zoologia.37.e36514)_Figures_18%E2%80%9329_(cropped).jpg), CC BY 4.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg/500px-Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg)
 - [Luis F. Aguirre](https://www.inaturalist.org/photos/463187), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/463187/large.JPG)
 - [ruben barquez](https://www.inaturalist.org/photos/393008), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/393008/large.jpg)
 

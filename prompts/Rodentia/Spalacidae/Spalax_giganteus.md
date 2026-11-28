@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): fully furred, grey-san
 
 ## References
 
-- [anton_abushin](https://www.inaturalist.org/photos/649512128), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/649512128/large.jpg)
+- [anton_abushin](https://www.inaturalist.org/photos/649497734), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/649497734/large.jpg)
 
 ## Review
 

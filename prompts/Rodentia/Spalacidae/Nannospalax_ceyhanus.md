@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: compact cylindrical rodent; blunt wedge-shaped head with no neck; tiny eyes completely hidden under fur and skin; no external ear pinnae; dense short grey-brown to sandy-brown fur, slightly paler below; large orange chisel incisors protrude in front of the lips; short legs tucked under the body; small rodent forefeet and hind feet with five pale claws, not broad mole spades; tail absent or only a hidden nub.
 Difference from the most similar species (must be shown): furred, grey-brown, stocky and blind-looking with hidden eyes; naked mole-rat is pink, wrinkled, almost hairless, with visible tiny eyes and a slimmer body
 (most similar: Naked Molerat, Heterocephalus glaber).
+
+Corrections (these win over anything above):
+- Blind mole-rat: no visible eyes and no visible tail at all; broad flat head with a wide nose pad; large protruding incisors.
 ```
 
 ## References

@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: very small nectar bat; fur pale cinnamon-brown to light grey-brown; muzzle very long and narrow like a little tube; tiny triangular nose leaf on the end of the muzzle; tongue may be shown long and brush-tipped; ears small and rounded; eyes relatively large; wings dark brown; no visible tail; tail membrane narrow between the legs.
 Difference from the most similar species (must be shown): pale brown long-tongued bat is paler and more delicate, with a narrower tubular muzzle and no visible tail; Pallas's long-tongued bat is darker, broader-muzzled and has a small tail in the tail membrane
 (most similar: Pallas's Long-tongued Bat, Glossophaga soricina).
+
+Corrections (these win over anything above):
+- Mouth closed: no tongue, no ball or object hanging from the mouth; long narrow muzzle with a small nose leaf.
 ```
 
 ## References

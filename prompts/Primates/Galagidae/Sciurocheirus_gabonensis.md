@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): larger and heavier, wi
 
 ## References
 
-- [Katie Sayers](https://commons.wikimedia.org/wiki/File:Sciurocheirus_gabonensis.jpg), CC0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Sciurocheirus_gabonensis.jpg/960px-Sciurocheirus_gabonensis.jpg)
 - [Rogério Ferreira](https://www.inaturalist.org/photos/190707230), All rights reserved · [image](https://static.inaturalist.org/photos/190707230/large.jpeg)
 - [Thibaut POULIQUEN](https://www.inaturalist.org/observations/205383997), All rights reserved · [image](https://static.inaturalist.org/photos/363150299/large.jpeg)
 - [Mathias D'haen](https://www.inaturalist.org/observations/33469759), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/52571095/large.jpg)
+- [Jane Kempler &amp; Andrew Goldby Freelance](https://www.inaturalist.org/observations/266814991), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/479337408/large.jpg)
 
 ## Review
 

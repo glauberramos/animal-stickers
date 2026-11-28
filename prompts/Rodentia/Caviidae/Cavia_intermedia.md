@@ -34,8 +34,9 @@ Difference from the most similar species (must be shown): smaller and darker ove
 
 ## References
 
-- [Carlos H. Salvador](https://commons.wikimedia.org/wiki/File:Cavia_intermedia_f825.JPG), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Cavia_intermedia_f825.JPG/500px-Cavia_intermedia_f825.JPG)
 - [André Ambrozio](https://www.inaturalist.org/photos/292073213), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/292073213/large.jpeg)
+- [fernandofariasbirding](https://www.inaturalist.org/photos/474613676), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/474613676/large.jpg)
+- [Carlos H. Salvador](https://www.inaturalist.org/photos/1281511), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1281511/large.jpeg)
 
 ## Review
 

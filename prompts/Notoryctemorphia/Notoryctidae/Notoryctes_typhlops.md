@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small cylindrical desert marsupial mole; silky pale cream to golden fur over the whole body; no visible eyes; no external ears; blunt wedge-shaped head with a smooth leathery nose shield; huge spade-like forefeet turned outward, each with two very large triangular digging claws; small hindfeet; short bare leathery tail knob at the rear; body has almost no neck and no dark markings.
 Difference from the most similar species (must be shown): larger and usually paler golden-cream, with a broader body and heavier foreclaws; northern marsupial mole is smaller and often slightly deeper yellow
 (most similar: Notoryctes caurinus).
+
+Corrections (these win over anything above):
+- Marsupial mole: tiny animal with silky pale golden-cream fur, no visible eyes or ears, a horny shield on the nose, two huge spade-like claws on the forefeet, short stubby leathery tail; keep the size and shape of a small mole.
 ```
 
 ## References

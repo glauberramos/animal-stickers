@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: small tailless ape with very long arms reaching near the ground; body slim and upright; shaggy fur glossy black over head, body, arms and legs; two clean white eyebrow streaks above the eyes, separated by a black gap in the middle; dark bare face framed by black fur; no white hands, no white feet, no pale face ring; fingers long and hook-like.
 Difference from the most similar species (must be shown): male is all black except for two white eyebrow streaks; lar gibbon usually has a pale face ring and white hands and feet, which this species lacks
 (most similar: Lar Gibbon, Hylobates lar).
+
+Corrections (these win over anything above):
+- Gibbons have no tail at all: draw no tail of any kind; the rump is rounded and tailless.
 ```
 
 ## References

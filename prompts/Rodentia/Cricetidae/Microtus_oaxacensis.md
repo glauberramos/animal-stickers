@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): more mole-like and dar
 
 ## References
 
-- [Juan Cruzado Cortés](https://commons.wikimedia.org/wiki/File:Microtus_oaxacensis_3167529.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Microtus_oaxacensis_3167529.jpg/1280px-Microtus_oaxacensis_3167529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Juan Cruzado Cortés](https://www.inaturalist.org/photos/3167489), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3167489/large.JPG)
 
 ## Review
 

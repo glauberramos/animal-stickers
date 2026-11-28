@@ -4,7 +4,9 @@ Realistic, white-outlined stickers for the **mammal species with the most resear
 
 It follows the model of [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), whose bird stickers power the [Bird Collage](https://glauberramos.github.io/inat/bird-collage.html), so the same kind of collage can work for mammals.
 
-> **Status: draft.** **3,173 stickers** for the **4,532 mammal species with research-grade observations on iNaturalist** (every one of them; Brazil's top 100 are all among them). The other 1,359 have data and a prompt but no sticker: most have no openly licensed photo on Wikimedia Commons or iNaturalist to draw from, some only photos of museum skins, skulls, paintings, maps or dead animals (listed in `data/rejected-references.json`), and 30 have a reference board but were not generated in the last run (15 had their photos refused by Wikimedia's rate limits).
+> **Status: draft.** **4,532 stickers**, one for **every mammal species with research-grade observations on iNaturalist** (Brazil's top 100 are all among them).
+>
+> Like [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), species without openly licensed photos are drawn from iNaturalist photos under other licenses, or from the written description alone. By reference terms: 3,177 `open`, 16 `mixed`, 1,281 `restricted`, 58 `none` (text only).
 
 - **Reference photos:** stickers are drawn from a board of up to four photos.
   - Openly licensed photos (CC0 / CC BY / CC BY-SA) come first: from Wikimedia Commons, with iNaturalist filling in when Commons doesn't have enough.

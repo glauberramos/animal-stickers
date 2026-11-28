@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: tailless nectar bat with a sturdy body; fur dark brown to blackish brown, shaggy on the back and greyer on the belly; long face but with a broad heavy muzzle rather than a needle-thin snout; small spear-shaped nose leaf; ears short and rounded; no visible tail; membrane between the legs very narrow and deeply notched; long tongue may protrude from the mouth.
 Difference from the most similar species (must be shown): broader, heavier muzzle and more robust head; Anoura geoffroyi is slimmer-faced with a narrower snout
 (most similar: Geoffroy's tailless bat, Anoura geoffroyi).
+
+Corrections (these win over anything above):
+- Mouth closed: no tongue showing; small spear-shaped nose leaf on a long muzzle; no visible tail.
 ```
 
 ## References

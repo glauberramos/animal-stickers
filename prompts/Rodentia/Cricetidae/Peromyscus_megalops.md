@@ -34,7 +34,6 @@ Difference from the most similar species (must be shown): broader-faced and heav
 
 ## References
 
-- [James Gathany](https://commons.wikimedia.org/wiki/File:Sigmodon_hispidus1.jpg), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sigmodon_hispidus1.jpg/500px-Sigmodon_hispidus1.jpg)
 - [Juan Cruzado Cortés](https://www.inaturalist.org/photos/3166446), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3166446/large.JPG)
 
 ## Review

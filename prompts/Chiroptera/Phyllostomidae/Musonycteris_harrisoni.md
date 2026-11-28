@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: small nectar bat with an extremely elongated pencil-like snout, nearly as long as the rest of the head; tiny triangular nose leaf near the end of the snout; small rounded ears set far back; grey-brown back and paler grey belly; slim body; long narrow dark wings; no obvious tail; very narrow membrane between the legs; long tongue may project from the tubular muzzle.
 Difference from the most similar species (must be shown): snout is even longer, thinner and more tubular, giving a banana-shaped profile; Choeronycteris mexicana has a shorter, less exaggerated muzzle and a larger head
 (most similar: Long-tongued Bat, Choeronycteris mexicana).
+
+Corrections (these win over anything above):
+- The muzzle is long and narrow but furred and bat-like, about one and a half times the length of the rest of the head, not a thin bare beak; small rounded ears; pale fawn fur.
 ```
 
 ## References

@@ -34,9 +34,7 @@ Difference from the most similar species (must be shown): lower jaw is not a hug
 
 ## References
 
-- [Gabe T](https://www.inaturalist.org/photos/105235822), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/105235822/large.jpeg)
-- [Elena_Sherehora](https://www.inaturalist.org/observations/396629145), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/727367465/large.jpg)
-- [Евгений Дунаев](https://www.inaturalist.org/observations/396051358), All rights reserved · [image](https://static.inaturalist.org/photos/726272850/large.jpg)
+- [Gabe T](https://www.inaturalist.org/photos/105235225), CC BY-NC-ND · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/105235225/large.jpeg)
 
 ## Review
 

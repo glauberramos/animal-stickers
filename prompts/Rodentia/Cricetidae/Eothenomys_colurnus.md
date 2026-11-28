@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): has a clear rusty red 
 
 ## References
 
-- [rodent_enthusiast](https://www.inaturalist.org/photos/314937572), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314937572/large.jpg)
+- [rodent_enthusiast](https://www.inaturalist.org/photos/314937588), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/314937588/large.jpg)
 
 ## Review
 

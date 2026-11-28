@@ -29,6 +29,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: small horseshoe bat; fur warm brown on the back and paler buff-brown on the belly; ears large, rounded and separate, with no tragus; dark face with a neat horseshoe nose leaf around the nostrils, a narrow central saddle and a pointed upper lancet; wings dark brown, thin and rounded; tail fully enclosed in the broad tail membrane; body tiny compared with the wings, with short feet and curved claws.
 Difference from the most similar species (must be shown): Maendeleo horseshoe bat is a small brown African horseshoe bat but should be drawn warmer buff-brown and more delicate; Lander's horseshoe bat is usually shown greyer or darker with a slightly heavier, broader nose leaf
 (most similar: Lander's horseshoe bat, Rhinolophus landeri).
+
+Corrections (these win over anything above):
+- Horseshoe bat: a large horseshoe-shaped nose leaf around the nostrils with a pointed lancet above; no plain nose.
 ```
 
 ## References

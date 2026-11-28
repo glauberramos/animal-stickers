@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: very small African trident bat; grey-brown to reddish-brown fur, paler below; face with a distinctive three-pronged trident noseleaf, the three narrow points rising above the muzzle; ears extremely large, round-funnel shaped and much taller than the snout, joined low across the forehead; eyes tiny; wings dark and fairly broad; tail enclosed in the membrane between the legs.
 Difference from the most similar species (must be shown): much smaller, with oversized round funnel ears and a delicate three-pronged noseleaf; Asellia tridens is larger and usually shows a longer muzzle and less comically huge ears
 (most similar: Geoffroy's Trident Leaf-nosed Bat, Asellia tridens).
+
+Corrections (these win over anything above):
+- Ears very small and rounded, almost hidden in the fur, not large; a trident-shaped nose leaf.
 ```
 
 ## References

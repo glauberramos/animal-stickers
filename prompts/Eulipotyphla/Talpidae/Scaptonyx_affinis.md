@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: small long-tailed mole with a narrow cylindrical body; velvety dark brown to blackish-grey fur; long pointed flexible snout with a bare pink tip; eyes tiny and hidden in fur; no visible ear flaps; forefeet narrow but strong, with long pale claws, not broad spades; hind feet small; tail conspicuously long for a mole, about half the head-and-body length, thin, furred and held straight back.
 Difference from the most similar species (must be shown): has a long thin tail and narrower forefeet; lacks the chunky body and huge sideways spade-hands of the European mole
 (most similar: European Mole, Talpa europaea).
+
+Corrections (these win over anything above):
+- Mole: broad, flattened body; very short legs; front feet turned outward as huge broad spade-like digging hands with long claws; no visible eyes or ears; long naked pink snout; long scaly tail about half the body length.
 ```
 
 ## References

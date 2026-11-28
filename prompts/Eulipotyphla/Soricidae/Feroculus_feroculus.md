@@ -2,17 +2,16 @@
 
 `Eulipotyphla / Soricidae` · sticker: `stickers/Eulipotyphla/Soricidae/Feroculus_feroculus.webp`
 
-Attach the reference photos listed below as image 1 (one image, or a board of several).
+No reference photo was found: generate from the text alone.
 
 ```
 TAIL: draw the whole tail at its true length and shape for this species. The canvas
 has room on purpose: never shorten, curl or crop the tail, ears, horns or antlers to
 make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
-proportions; pose and angle follow the written rules, don't copy the photos; don't
-draw watermarks, text, collars, tags or people from the photos.
+No reference photo: draw this species from the description below and what is
+known about it; where the description is silent, keep to the plainest look typical
+of its genus rather than inventing marks.
 
 1536x1024 landscape canvas. Draw only one animal, complete and centred, with space all around;
 nose, ears, feet and tail tip inside the frame. The whole background flat light grey
@@ -34,8 +33,7 @@ Difference from the most similar species (must be shown): has much longer diggin
 
 ## References
 
-- [N.Moinudheen](https://www.inaturalist.org/photos/323477181), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/323477181/large.jpeg)
-- [Azhar Aerath 2](https://www.inaturalist.org/observations/331088669), All rights reserved · [image](https://static.inaturalist.org/photos/600541609/large.jpg)
+None found on Wikimedia Commons or iNaturalist. Generate from the description alone, or pick a photo by hand.
 
 ## Review
 

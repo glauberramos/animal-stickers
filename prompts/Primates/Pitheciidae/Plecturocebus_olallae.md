@@ -30,6 +30,9 @@ Pose: walking on all fours, side view: both hands and both feet flat on an invis
 Key points: small titi monkey; rounded head with a dark face and short muzzle; pale buff cheek whiskers forming a soft beard; crown and back grey-brown agouti; chest, belly, inner arms, inner legs, hands and feet rich orange-rufous; long thick non-prehensile tail, about as long as the body or slightly longer, grey-brown and bushy with a paler frosted tip; tail carried trailing, not curled around a branch.
 Difference from the most similar species (must be shown): Olalla's titi should have richer orange underparts and orange hands and feet, with a bushy grey-brown tail; Beni titi is usually duller and greyer with less extensive bright orange
 (most similar: Río Beni Titi, Plecturocebus modestus).
+
+Corrections (these win over anything above):
+- Coat as in the reference photo: dense reddish-brown to maroon all over, including head, limbs and body; face dark; tail long, bushy and reddish-brown; no grey head and no bright orange limbs.
 ```
 
 ## References

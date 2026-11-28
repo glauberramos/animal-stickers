@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): has huge rounded ears,
 
 ## References
 
-- [Philip Sclater](https://commons.wikimedia.org/wiki/File:The_book_of_antelopes_(1894)_Dorcotragus_megalotis.png), Public domain · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_book_of_antelopes_%281894%29_Dorcotragus_megalotis.png/500px-The_book_of_antelopes_%281894%29_Dorcotragus_megalotis.png)
 - [Nik Borrow](https://www.inaturalist.org/photos/62046306), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/62046306/large.jpg)
 - [Mathieu Mahamoud-Issa](https://www.inaturalist.org/photos/455670716), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/455670716/large.jpg)
 - [peter maaskant](https://www.inaturalist.org/photos/496446461), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/496446461/large.jpeg)
+- [Philip Sclater](https://www.inaturalist.org/photos/63701666), PD · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/63701666/large.jpg)
 
 ## Review
 

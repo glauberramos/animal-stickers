@@ -30,6 +30,9 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: stocky spotted cuscus; round head with short muzzle and pink nose; very small ears hidden in fur; creamy white to pale buff coat with large irregular dark brown to black spots across the head, back, sides and rump; belly paler cream with few or no spots; short sturdy limbs with curved claws; prehensile tail about body length, furred and spotted at the base, distal half naked pale pinkish cream and curled for gripping.
 Difference from the most similar species (must be shown): whiter ground colour with darker black-brown spots and a pale naked tail; common spotted cuscus often has warmer orange-rufous spotting and a more orange-toned face
 (most similar: Common Spotted Cuscus, Spilocuscus maculatus).
+
+Corrections (these win over anything above):
+- Coat as in the reference photos: mostly black-brown with large irregular rufous-orange and cream-white patches, not cream with small dark spots; bare pinkish prehensile tail tip.
 ```
 
 ## References

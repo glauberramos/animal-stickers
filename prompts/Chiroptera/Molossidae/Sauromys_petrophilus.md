@@ -34,7 +34,7 @@ Difference from the most similar species (must be shown): much flatter-headed an
 
 ## References
 
-- [Alex Rebelo](https://www.inaturalist.org/photos/715184862), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/715184862/large.jpg)
+- [Alex Rebelo](https://www.inaturalist.org/photos/716134692), CC BY-NC · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/716134692/large.jpg)
 
 ## Review
 

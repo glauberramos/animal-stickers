@@ -30,6 +30,10 @@ Pose: standing, side view: all four legs visible, near and far legs slightly apa
 Key points: odd long-legged pig; rounded body on slim deer-like legs; long narrow pig head with small ears; coarse shaggy grey-brown to yellow-brown hair covering the body; small tuft at tail tip; lower tusks curve upward from the sides of the mouth; upper tusks grow vertically through the top of the snout and curve back toward the forehead like two thin antlers; dark bare snout and hooves.
 Difference from the most similar species (must be shown): hairier, with a shaggy coat and a tail tuft; North Sulawesi babirusa is mostly naked-looking grey skin with much sparser hair
 (most similar: Sulawesi Babirusa, Babyrousa celebensis).
+
+Corrections (these win over anything above):
+- Adult male: the long upper tusks grow up through the top of the snout and curve back toward the forehead; the lower tusks curve up outside the mouth; long shaggy grey-brown hair; slender legs.
+- The upper canine tusks do NOT come out of the mouth: they erupt straight up through the skin on the TOP of the snout, in front of the eyes, and curve backward toward the forehead like two horns; only the lower tusks come out of the mouth at the sides.
 ```
 
 ## References

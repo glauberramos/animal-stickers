@@ -30,6 +30,9 @@ Pose: in flight, seen from below and slightly in front, wings fully spread and s
 Key points: small Madagascar trident bat with very large ears; ears tall, broad and rounded, clearly longer than the head and flaring out to the sides; face has a trident noseleaf with three upright prongs over the nostrils; short naked muzzle; fur grey-brown to fawn-brown above, paler buff-grey below; wings dark brown and fairly broad; tail carried within a broad tail membrane.
 Difference from the most similar species (must be shown): ears are much larger and longer than the head; Trouessart's trident bat has shorter, less conspicuous ears while keeping the same trident noseleaf
 (most similar: Trouessart's Trident Bat, Paratriaenops furcula).
+
+Corrections (these win over anything above):
+- Ears moderately large and rounded, about as long as the head, not huge rabbit-like ears; a small trident-shaped nose leaf on the muzzle.
 ```
 
 ## References
