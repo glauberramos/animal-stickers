@@ -263,15 +263,20 @@ def iucn_status(taxon):
 
 
 def wikidata_ids(inat_ids, refresh):
-    values = " ".join(f'"{i}"' for i in inat_ids)
-    query = (
-        "SELECT ?inat ?item ?gbif WHERE { VALUES ?inat {" + values + "} ?item wdt:P3151 ?inat. "
-        "OPTIONAL { ?item wdt:P846 ?gbif } }"
-    )
-    url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": query})
+    def sparql_url(chunk):
+        values = " ".join(f'"{i}"' for i in chunk)
+        query = (
+            "SELECT ?inat ?item ?gbif WHERE { VALUES ?inat {" + values + "} ?item wdt:P3151 ?inat. "
+            "OPTIONAL { ?item wdt:P846 ?gbif } }"
+        )
+        return "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"format": "json", "query": query})
+
     out = {}
     try:
-        bindings = fetch(url, refresh)["results"]["bindings"]
+        # In chunks: one GET with every ID is longer than the service accepts (HTTP 414) past ~3,000.
+        bindings = []
+        for i in range(0, len(inat_ids), 500):
+            bindings += fetch(sparql_url(inat_ids[i:i + 500]), refresh)["results"]["bindings"]
     except Exception as e:  # noqa: BLE001 - Wikidata Query Service is down or rate-limiting: keep the IDs we had
         print(f"Wikidata query failed ({e}); keeping the Wikidata/GBIF IDs from the last build", flush=True)
         old = DATA / "species.json"
