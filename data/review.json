@@ -5871,6 +5871,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Dasyprocta_kalinowskii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Dasyprocta_leporina": {
   "status": "approved",
   "reviewScore": 90,
@@ -6446,6 +6454,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Diplogale_hosei": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Diplomys_labilis": {
   "status": "approved",
@@ -7343,6 +7359,14 @@
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Euchoreutes_naso": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Euderma_maculatum": {
   "status": "approved",
   "reviewScore": 90,
@@ -7982,6 +8006,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Galea_flavidens": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Galea_leucoblephara": {
   "status": "approved",
@@ -11423,6 +11455,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Lichonycteris_obscura": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Lionycteris_spurrelli": {
   "status": "approved",
   "reviewScore": 90,
@@ -13311,6 +13351,14 @@
   "generated": "2026-11-28",
   "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
+ "Mesoplodon_peruvianus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Metachirus_myosuros": {
   "status": "approved",
   "reviewScore": 90,
@@ -13959,6 +14007,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Microtus_xanthognathus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Millardia_gleadowi": {
   "status": "approved",
   "reviewScore": 90,
@@ -14494,6 +14550,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Muntiacus_atherodes": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Muntiacus_crinifrons": {
   "status": "approved",
@@ -16831,6 +16895,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Nycteris_arge": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Nycteris_grandis": {
   "status": "approved",
   "reviewScore": 90,
@@ -17118,6 +17190,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-28",
   "note": "made with iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card; passed on round 2 (coat drawn grey on round 1)"
+ },
+ "Ochotona_cansus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Ochotona_collaris": {
   "status": "approved",
@@ -19423,6 +19503,14 @@
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
  },
+ "Petrogale_coenensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
+ },
  "Petrogale_godmani": {
   "status": "approved",
   "reviewScore": 90,
@@ -19582,6 +19670,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Phalanger_intercastellanus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Phalanger_matabiru": {
   "status": "approved",
@@ -21246,6 +21342,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "made with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Pronolagus_crassicaudatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Pronolagus_randensis": {
   "status": "approved",
@@ -28198,6 +28302,14 @@
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-27",
   "note": "redone with Wikimedia Commons references (2026-11-27); reviewed by Claude against the reference photos and card"
+ },
+ "Zenkerella_insignis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-28",
+  "note": "made with Wikimedia Commons / iNaturalist references (2026-11-28); reviewed by Claude against the reference photos and card"
  },
  "Ziphius_cavirostris": {
   "status": "approved",
