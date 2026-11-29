@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Silvery Blue, Glaucopsyche lygdamus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small lycaenid with smooth rounded wings and no tails; underside pale pearl-grey to silvery white; forewing underside has a curved row of six to eight round black spots, each sharply ringed white, plus a black cell-end spot; hindwing underside has scattered round black basal and postmedian spots, all white-ringed; no orange crescents and no metallic blue-green marginal spots; fringe white, lightly checked with black at the veins; body grey and fuzzy; antennae black-and-white ringed with dark clubs tipped orange.
-Difference from the most similar species (must be shown): lacks the orange submarginal crescents on the hindwing underside; spots are simple black-and-white on a silvery grey ground
-(most similar: Boisduval's Blue, Icaricia icarioides).
+This butterfly: Silvery Blue, Glaucopsyche lygdamus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue butterfly with rounded wings and no tails; upperside luminous silvery violet-blue; forewing with a narrow charcoal outer border widest at the apex and a thin black terminal line; hindwing with a narrow dark edge and a faint row of small black marginal dots; white fringes, lightly checkered at vein ends; furry blue-gray body; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): more silvery violet and round-winged, with a clearer row of small black dots along the hindwing margin; not the cleaner azure blue of Celastrina ladon
+(most similar: Spring Azure, Celastrina ladon).
 ```
 
 ## References
 
 - [Owen Strickland](https://www.inaturalist.org/photos/20225419), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/20225419/large.jpg)
-- [Bernie Paquette](https://www.inaturalist.org/observations/165903437), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/287236285/large.jpeg)
-- [Roberto Daniel Avila](https://www.inaturalist.org/observations/270284797), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/486064949/large.jpg)
-- [Jimmy Dee](https://www.inaturalist.org/observations/27994355), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/43608022/large.jpg)
+- [Garth Harwood](https://www.inaturalist.org/observations/74336663), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/121479926/large.jpeg)
+- [Roberto Daniel Avila](https://www.inaturalist.org/observations/270286903), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/486071337/large.jpg)
+- [Christine Stone](https://www.inaturalist.org/observations/79296128), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/129870076/large.jpeg)
 
 ## Review
 

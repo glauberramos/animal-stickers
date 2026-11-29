@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Hoary Edge, Cecropterus lyciades. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large spread-wing skipper; forewing underside dark brown with a rusty-orange patch near the base and several small translucent pale spots in the outer half; hindwing underside dark brown with a broad frosty hoary-white patch along the outer and trailing edge, the centre of the hindwing otherwise plain brown with no silver patch; wings angular with pointed forewing tips, no tails; body stout, dark brown above and paler hairy below; antennae dark with pale rings and hooked clubs.
-Difference from the most similar species (must be shown): lacks the large bright silver-white central patch on the underside of the hindwing; the pale marking is a hoary outer edge instead
+This butterfly: Hoary Edge, Cecropterus lyciades. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium spread-wing skipper with long pointed forewings and rounded hindwings; upperside dark chocolate brown to blackish brown; forewing has a curved chain of six to eight translucent whitish spots, including three small subapical spots, two larger rectangular spots beyond the cell, a small cell spot, and a lower spot near the inner margin; hindwing mostly plain dark brown with a pale hoary gray-white fringe and pale scaling along the inner edge and anal angle; no tails; body stout and dark brown with olive-gray hairs; antennae dark with hooked clubs.
+Difference from the most similar species (must be shown): lacks the large golden-orange forewing patch and is more uniformly dark; hindwing is plain above except for the hoary pale edge
 (most similar: Silver-spotted Skipper, Epargyreus clarus).
 ```
 

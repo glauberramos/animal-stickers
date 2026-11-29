@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Melissa Blue, Plebejus melissa. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue butterfly; underside light grey to tan; forewing underside has a black cell-end spot and a curved postmedian row of round black spots, each neatly ringed white; forewing outer margin has a faint row of orange crescents above small black marginal dots; hindwing underside has many round black basal and median spots ringed white, a complete row of six bright orange submarginal crescents, black chevrons outside the orange, and tiny blue-green metallic scales near the margin; wings without tails; fringe white with dark checks; body grey and hairy; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): orange crescents continue onto the forewing underside and the black spots are larger and more evenly round; the metallic blue-green marginal scales are weaker
-(most similar: Plebejus acmon).
+This butterfly: Melissa Blue, Plebejus melissa. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue with rounded wings and no tails; bright violet-blue ground colour; forewing has a thin black outer border, narrow black costa, white fringe, and usually a row of small orange crescents near the outer margin, strongest toward the rear corner; hindwing blue with a black terminal line, black marginal dots, and a single row of six orange crescents along the outer edge; fringes white and slightly checkered; body blue-grey above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): male usually shows obvious orange crescents on both forewing and hindwing above; Plebejus idas males usually have little or no orange on the forewing upperside
+(most similar: Northern Blue, Plebejus idas).
 ```
 
 ## References
 
 - [Joey Bom](https://www.inaturalist.org/photos/301798888), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/301798888/large.jpg)
 - [Robbie Hannawacker](https://www.inaturalist.org/photos/223560732), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/223560732/large.jpeg)
-- [Anders Hastings](https://www.inaturalist.org/observations/221183309), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/391663931/large.jpeg)
 - [Chris Quirin](https://www.inaturalist.org/observations/46127865), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/73159054/large.jpg)
+- [Nick Block](https://www.inaturalist.org/observations/2748340), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/3105839/large.JPG)
 
 ## Review
 

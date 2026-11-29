@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Indian Palm Bob, Suastus gremius. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small palm skipper with compact body and short rounded wings held roof-like; underside warm brown to ochre brown; forewing underside darker brown with one rectangular translucent white cell spot, two small white spots across the middle, and three tiny white subapical spots; hindwing underside plain brown with a curved row of four small white spots from the costa toward the centre plus one lower white spot, all narrowly dark-edged; no tails; body furry brown with large dark eyes; antennae brown and white ringed with hooked clubs.
-Difference from the most similar species (must be shown): has a clear row of white spots on the hindwing underside, whereas Pelopidas mathias is much plainer below with no curved white hindwing spot row
-(most similar: Small Branded Swift, Pelopidas mathias).
+This butterfly: Indian Palm Bob, Suastus gremius. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small robust skipper with rounded forewings; dark sooty-brown ground colour; forewing has a clear set of glassy white spots: three minute apical dots in an oblique row, two larger square spots beyond the cell, one rectangular spot at the end of the cell, and a small lower spot near the inner half of the wing; hindwing plain dark brown with no pale band or spots; fringes pale brown and slightly chequered; body thick and dark brown; antennae brown with hooked clubs.
+Difference from the most similar species (must be shown): colder dark brown with clear whitish hyaline forewing spots and a plain hindwing; Iambrix salsala is warmer chestnut-brown with yellowish spots and a broader dark border
+(most similar: Chestnut Bob, Iambrix salsala).
 ```
 
 ## References

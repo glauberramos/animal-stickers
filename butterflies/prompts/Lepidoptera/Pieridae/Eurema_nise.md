@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Mimosa Yellow, Eurema nise. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small yellow pierid with rounded hindwing and slightly pointed forewing; underside bright lemon yellow, paler on the hindwing; forewing underside has a tiny dark cell spot and a curved row of three to four small rust-brown postmedian dots near the outer half; hindwing underside has two small dark basal dots, one larger brown cell-end spot, and a broken curved row of five rust-brown dots before the margin; wing edges finely brown with a pale yellow fringe; body yellow below and greyish above; antennae dark reddish brown with small clubs.
-Difference from the most similar species (must be shown): underside has more numerous brown spots, including the pair of dark basal dots on the hindwing; E. lisa is cleaner yellow below with fewer, smaller markings
-(most similar: Little Yellow, Eurema lisa).
+This butterfly: Mimosa Yellow, Eurema nise. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small yellow pierid; clear lemon-yellow ground colour; forewing triangular with a narrow black costal line and a broad black triangular apical patch running down the outer margin, the inner edge smoothly curved and ending above the tornus; hindwing rounded bright yellow with only a fine dark terminal line or slight dark dusting at the apex, not a full black border; fringes yellow-white; body yellowish with darker thorax; antennae brown-black with pale clubs.
+Difference from the most similar species (must be shown): black is mostly restricted to the forewing apical wedge; hindwing lacks the broad continuous black outer border typical of Eurema hecabe
+(most similar: Common Grass Yellow, Eurema hecabe).
 ```
 
 ## References

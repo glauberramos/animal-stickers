@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Jezebel, Delias eucharis. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium white pierid with rounded wings; forewing underside white with black veins, a black costal edge, and a broad black apical patch containing several white oval spots; hindwing underside bright chrome yellow with thick black veins; hindwing outer margin black with a single row of large red oval spots between the veins; wing fringe black-and-white checked; slender black body with pale hairs; antennae black with pale tips.
-Difference from the most similar species (must be shown): hindwing underside has one neat marginal row of red spots on a yellow ground, with no large red basal patch or red spots spreading far inward
+This butterfly: Common Jezebel, Delias eucharis. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium white pierid with rounded wings; upperside mainly white with heavy black vein ends and borders; forewing white with black costa, black cell-end streak, and a broad black apical patch containing several oval white subapical spots; forewing outer margin black with white wedges between the veins; hindwing white with a broad black scalloped outer border enclosing a row of large white oval spots; no yellow or red visible on the upper surface; body black with white hairs; antennae black with clubbed tips.
+Difference from the most similar species (must be shown): hindwing upperside is white with a black border and white spots, not yellowish; forewing black apical patch is heavier and more strongly spotted
 (most similar: Painted Jezebel, Delias hyparete).
 ```
 

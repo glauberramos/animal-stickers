@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Peck's Skipper, Polites peckius. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small compact grass skipper; underside of hindwing golden yellow to orange with a broad dark brown outer margin and a large dark brown squarish patch in the centre, leaving two bright yellow window-like patches on either side; underside of forewing orange near the base with a dark brown tip and a few small pale spots; wings short and rounded; fringes pale tan; body fuzzy brown-orange; antennae dark with pale rings and hooked clubs.
-Difference from the most similar species (must be shown): hindwing underside has a bold central dark brown patch making a two-window pattern, not a plain yellow-orange underside
-(most similar: Tawny-edged Skipper, Polites themistocles).
+This butterfly: Peck's Skipper, Polites peckius. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small stout skipper with triangular pointed forewings and rounded hindwings; dark brown ground colour with bright tawny-orange patches; forewing has an orange central field cut by dark veins, a row of four small squarish pale-orange spots from the costa toward the middle, and a narrow black oblique scent stigma below the cell; hindwing dark brown with one broad rounded rectangular orange patch across the centre, not reaching the outer margin; fringes pale tan; body stocky brown with orange hairs; antennae dark with hooked clubs.
+Difference from the most similar species (must be shown): hindwing has a shorter blocky central orange patch rather than a long dash-like patch, and the forewing looks browner with smaller pale spots
+(most similar: Polites mystic).
 ```
 
 ## References

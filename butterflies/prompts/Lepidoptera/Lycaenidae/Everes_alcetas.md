@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Provençal short-tailed blue, Everes alcetas. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: very small blue with rounded wings and one short thread-like tail on each hindwing; underside pale ash grey with a bluish tint; forewing has a curved row of six small round black spots ringed white and one black cell-end spot; hindwing has many small black white-ringed spots, the postdiscal row broken and irregular; hindwing outer margin has one small orange crescent and black spot just above the tail, with little or no orange elsewhere; thin black marginal line and clean white fringe; body grey-blue above and pale grey below; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): orange on the hindwing underside is reduced to a single small tornal crescent, not a row of two or three bright orange spots beside the tail
+This butterfly: Provençal short-tailed blue, Everes alcetas. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small short-tailed blue with one fine white-tipped tail on each hindwing; upperside clear violet-blue with a silky sheen; forewing has a very narrow black outer line and a thin dark costa, with no black discal spot; hindwing blue with a narrow black marginal line, a tiny black spot at the tail base, and no orange lunules on the upper surface; fringes white, finely checked with dark at the vein ends; body dark grey with blue hairs; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): upper hindwing lacks the obvious orange submarginal lunules usually visible in Cupido argiades; tail is short and the blue surface looks plainer
 (most similar: Cupido argiades).
 ```
 
 ## References
 
-- [Federico Del Barba](https://www.inaturalist.org/observations/112023378), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/189185373/large.jpeg)
-- [Pavel Borodin](https://www.inaturalist.org/observations/166196332), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/287779382/large.jpeg)
-- [Bart](https://www.inaturalist.org/observations/4631234), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/5603122/large.jpg)
-- [Oleg Kosterin](https://www.inaturalist.org/observations/126981762), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/215519884/large.jpg)
+- [Tommy Andriollo](https://www.inaturalist.org/observations/236919223), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/421565797/large.jpeg)
+- [Dimitǎr Boevski](https://www.inaturalist.org/observations/395547146), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/725271764/large.jpg)
+- [Eric Toro Delgado](https://www.inaturalist.org/observations/358991741), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/654941504/large.jpg)
+- [Julia Moning](https://www.inaturalist.org/observations/37923966), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60195459/large.jpeg)
 
 ## Review
 

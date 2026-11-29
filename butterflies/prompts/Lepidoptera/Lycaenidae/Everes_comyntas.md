@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Eastern Tailed-Blue, Everes comyntas. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny blue with delicate rounded wings held closed; underside pale silvery grey; forewing underside has a curved row of small round black spots, each narrowly edged white, plus a few smaller basal black dots; hindwing underside has scattered black dots, a row of black submarginal spots, and one short hairlike tail at the outer hindwing corner; beside the tail are one or two bright orange crescent spots surrounding a black spot capped with metallic blue-green scales; fringe white and fine; body pale grey-blue; antennae black and white ringed with small dark clubs.
-Difference from the most similar species (must be shown): has a distinct tiny tail and orange-and-metallic-blue spots at the hindwing corner; the spring azure has no tail and no orange spot
-(most similar: Spring Azure, Celastrina ladon).
+This butterfly: Eastern Tailed-Blue, Everes comyntas. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small blue with rounded wings; bright violet-blue ground colour with narrow black borders; forewing has a plain blue center, black terminal line, and white fringe; hindwing outer third slightly dusky with one short thin tail on each hindwing; beside each tail are one or two small black tornal spots capped by orange crescents; body blue-gray with white hairs; antennae black-and-white ringed with black clubs.
+Difference from the most similar species (must be shown): much smaller and has hindwing tails plus orange tornal crescents; male Common Blue has no tails and no orange marks on the upperside
+(most similar: Common Blue, Polyommatus icarus).
 ```
 
 ## References
 
 - [Katja Schulz](https://www.inaturalist.org/photos/2644352), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/2644352/large.jpg)
+- [John Hibbard](https://www.inaturalist.org/observations/85157908), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/140067103/large.jpeg)
 - [Ryan Donnelly](https://www.inaturalist.org/observations/94052303), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/155967021/large.jpg)
 - [hr_dragonfly](https://www.inaturalist.org/observations/112658375), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/190304232/large.jpg)
-- [Daniel McClosky](https://www.inaturalist.org/observations/55321900), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/88082635/large.jpg)
 
 ## Review
 

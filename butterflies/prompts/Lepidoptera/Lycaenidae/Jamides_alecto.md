@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Metallic Cerulean, Jamides alecto. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small cerulean with delicate rounded wings; underside silvery pale grey; forewing has several straight narrow brown bands edged in white, nearly parallel from the leading edge to the inner edge; hindwing has broken angled brown bands edged white and a wavy submarginal line; one fine tail on each hindwing; tail corner bears a large black tornal spot and a smaller inner black spot, both capped orange and dusted with bright metallic blue-green scales; body pale grey with bluish hairs; antennae black and white ringed.
-Difference from the most similar species (must be shown): underside bands are straighter and the metallic blue-green scaling at the tornal eyespots is larger and brighter
+This butterfly: Metallic Cerulean, Jamides alecto. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small cerulean with one delicate hindwing tail on each side; upperside brilliant metallic pale blue to silvery cyan; forewing has a narrow black outer border and a slightly wider black apical cap, with the blue reaching close to the inner margin; hindwing mostly metallic blue with a very thin black outer line, a small black tornal spot at the base of the tail, and a second tiny black marginal spot above it; fringes clean white with fine dark checks at the vein ends; body blue above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): more metallic silvery-blue above with narrower black borders; Jamides celeno is duller violet-blue and usually has a broader dark forewing margin
 (most similar: Common Cerulean, Jamides celeno).
 ```
 
 ## References
 
+- [Tejas M](https://www.inaturalist.org/observations/202273034), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/357211866/large.jpeg)
 - [Cheongweei Gan](https://www.inaturalist.org/observations/249291763), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/445605166/large.jpg)
 - [Rainer Breitling](https://www.inaturalist.org/observations/383788223), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/702397972/large.jpg)
 - [Praveen J](https://www.inaturalist.org/observations/182899160), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/318987883/large.jpg)
-- [Pranav Chandra Bose](https://www.inaturalist.org/observations/184721937), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/322480184/large.jpeg)
 
 ## Review
 

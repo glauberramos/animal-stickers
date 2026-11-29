@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Forest Hopper, Astictopterus jama. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small forest skipper with compact body and narrow pointed forewings; underside dark olive-brown; forewing underside has a short oblique row of three pale yellow translucent spots near the apex and two larger yellow spots in the middle of the wing; hindwing underside has a curved row of four small yellow spots across the centre and a larger yellow spot near the inner margin; outer margins even and brown, without tails; body olive-brown with pale underside; antennae dark with hooked clubs.
-Difference from the most similar species (must be shown): underside spots are fewer and arranged in one curved central row on the hindwing; the look-alike has a more starry pattern with more numerous pale hindwing spots
+This butterfly: Forest Hopper, Astictopterus jama. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small robust skipper with pointed forewings and rounded hindwings; dark black-brown ground colour; forewing has three tiny pale yellow subapical spots in a short diagonal row, two larger squarish yellow spots beyond the cell, and a small yellow cell spot; hindwing has a broad ochre-yellow central patch made of three joined spots, not reaching the dark border; veins dark through the yellow patches; fringes brown with paler checks; body thick, dark brown above with ochre hairs on the thorax; antennae dark with hooked clubs.
+Difference from the most similar species (must be shown): has a large ochre-yellow patch on the upperside hindwing plus several yellow forewing spots; Astictopterus stellata is more evenly dark with smaller, star-like pale spotting
 (most similar: Astictopterus stellata).
 ```
 

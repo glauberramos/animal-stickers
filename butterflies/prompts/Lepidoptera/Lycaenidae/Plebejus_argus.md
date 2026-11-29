@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Silver-studded Blue, Plebejus argus. Draw the adult male, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue butterfly with wings closed; underside pale grey with a slight blue wash near the body; forewing underside has neat round black spots, each ringed white, including a row across the middle and a row before the edge; hindwing underside has many black white-ringed spots, a blue-green basal dusting, and a row of orange submarginal crescents; inside the orange crescents is a row of black spots each containing a bright metallic silver-blue stud; outer margin has small black dots and a white fringe; body grey-blue and hairy; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): hindwing underside has metallic silver-blue studs in the black submarginal spots; Polyommatus icarus lacks those bright silver studs and usually looks less green-blue at the hindwing base
+This butterfly: Silver-studded Blue, Plebejus argus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue with rounded wings; deep violet-blue ground colour with a silky sheen; forewing has a fairly broad black outer border, widest at the apex, and a fine black line along the costa; hindwing has a dark outer border with small black marginal dots set into it; no orange crescents on the male upperside; fringe white, cut by dark vein tips into a checked edge; body blue-grey above with a dark abdomen line; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): smaller and darker violet-blue, with broader black borders and more checked fringes; lacks the cleaner bright sky-blue look of male Polyommatus icarus
 (most similar: Common Blue, Polyommatus icarus).
 ```
 

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -30,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small metalmark with very long hindwing tails; velvety black ground colour; forewing crossed by a vivid metallic blue-green diagonal band from near the costa to the inner margin, with a smaller blue-green basal patch; hindwing has a large metallic blue-green central patch bordered by black; outer hindwing carries a bright red-orange band or row of red-orange patches before the black edge; hindwing margin scalloped and extended into two threadlike tails, one very long and one shorter, tipped pale; slim black body with metallic blue-green sheen; antennae black and white ringed with clubbed tips.
 Difference from the most similar species (must be shown): has conspicuously longer hindwing tails and a stronger red-orange band along the hindwing outer margin
 (most similar: Periander Metalmark, Rhetus periander).
+
+Corrections (these win over anything above):
+- Black forewing crossed by two bold white diagonal bands and a turquoise-blue band near the base; hindwing black with a turquoise-blue band, a row of small red marks near the edge, and a very long thin black tail; the white forewing bands are the key mark.
 ```
 
 ## References

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Pointed Ciliate Blue, Anthene lycaenina. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue with delicate rounded wings; underside pale silvery gray to gray-brown; forewing has several narrow dark brown transverse bars edged with white, including short bars in the cell and a straighter postmedian bar beyond it; hindwing underside crowded with fine white-edged brown wavy bands from base to margin; hindwing outer edge drawn to a slight point with one short fine tail and a tiny adjacent tooth; tornal area has two black eyespots capped with orange and dusted with metallic blue-green scales; fringe white with dark checks; body gray; antennae black-and-white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): underside bands are finer and paler, and the hindwing tornal point and short tail are more delicate; amarah shows broader darker striping
-(most similar: Leaden Hairtail, Anthene amarah).
+This butterfly: Pointed Ciliate Blue, Anthene lycaenina. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small lycaenid with slightly pointed forewings and a pointed hindwing tornus; upperside pale violet-blue to lilac-blue over most of both wings; forewing has a narrow dark brown costa and a broader dark brown outer border, widest at the apex; hindwing has a dark brown costa and outer border, with one short fine tail and a sharp tornal tooth; a small black tornal spot and a tiny orange cap sit beside the tail on the hindwing; fringes white, visibly dark-checkered and ciliate; body bluish and hairy above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): hindwing tornus is more pointed and the upperside is paler violet-blue with a finer, more ciliate checked fringe
+(most similar: Common Ciliate Blue, Anthene emolus).
 ```
 
 ## References
 
+- [Firos AK](https://www.inaturalist.org/observations/25536424), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/39565710/large.jpeg)
 - [Raja bandi](https://www.inaturalist.org/observations/61470257), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/98369355/large.jpeg)
 - [Prakarsha Pilla](https://www.inaturalist.org/observations/256727020), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/460368340/large.jpeg)
 - [Rajeesh](https://www.inaturalist.org/observations/247430813), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/441914703/large.jpeg)
-- [Alen Alex Pathisseril](https://www.inaturalist.org/observations/282672938), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/507870032/large.jpg)
 
 ## Review
 

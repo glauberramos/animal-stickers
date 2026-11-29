@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -30,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium heliconiine with long narrow rounded forewings and small rounded hindwings; smoky black-brown ground colour; forewing crossed by a broad translucent lamplight-orange band made of connected rectangular spots from costa through the discal cell to the inner margin; forewing apex and outer border solid dark brown-black, with black veins cutting the orange band; hindwing mostly translucent glowing orange-yellow, crossed by black veins, with a broad smoky black outer border; wing edges rounded, no tails; slender dark body with orange-brown sides; antennae black with small clubs.
 Difference from the most similar species (must be shown): orange forewing band and glowing orange-yellow hindwing panel are warmer and more continuous; not the cleaner lemon-yellow, more separated banding of Actinote anteas
 (most similar: Actinote anteas).
+
+Corrections (these win over anything above):
+- As in the reference photos: wings dark blue-black with a soft steely blue sheen, not orange; a large pale whitish to cream translucent patch on the forewing and paler areas on the hindwing; rounded, thinly scaled wings; slender black body.
 ```
 
 ## References

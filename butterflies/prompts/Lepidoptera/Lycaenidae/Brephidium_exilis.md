@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Western Pygmy-Blue, Brephidium exilis. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: extremely tiny blue; underside warm coppery brown on the forewing and grey-brown on the hindwing; forewing with a pale whitish outer margin and a curved row of small black dots near the edge; hindwing with a row of six small black marginal dots, the two near the tail corner touched with metallic blue-green scales and a little orange; no tails, hindwing corner rounded; fringe mostly white; body grey-brown above, pale below; antennae black and white ringed with small dark clubs.
-Difference from the most similar species (must be shown): much smaller and tail-less; underside is coppery-grey with small marginal dots, not boldly zebra-striped brown and white and not tailed
+This butterfly: Western Pygmy-Blue, Brephidium exilis. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: extremely tiny butterfly with short rounded wings and no tails; upperside dark gray-brown with violet-blue sheen over the basal half of all wings; forewing outer half smoky brown with a narrow copper-orange submarginal band before a black terminal line; hindwing with a row of six to eight copper-orange crescents along the outer margin, each enclosing or touching a tiny black dot, strongest near the tornus; white fringes; slim gray-brown body; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): much smaller and tailless, with copper-orange marginal crescents; Leptotes marina is larger, bluer, and has hindwing tails and bold tornal eyespots
 (most similar: Marine Blue, Leptotes marina).
 ```
 

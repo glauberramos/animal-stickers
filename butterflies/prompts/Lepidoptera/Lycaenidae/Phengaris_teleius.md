@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Scarce Large Blue, Phengaris teleius. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium-large blue with rounded wings and no tails; underside pale grey-brown; forewing underside with one black discal spot and a curved row of six round black spots, each sharply ringed white; hindwing underside with several basal black spots, a curved postmedian row of round black white-ringed spots, and a row of small dark marginal dots; orange submarginal crescents absent or only faint grey shadows; fringe white, lightly chequered with dark at the veins; body grey and furry; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside is much paler grey with many clear black white-ringed spots on both wings; not dark chocolate-brown with reduced forewing spotting
+This butterfly: Scarce Large Blue, Phengaris teleius. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-sized blue with broad rounded wings; upperside pale silvery cornflower-blue; forewing has a black discal spot and a curved row of five to seven oval black postdiscal spots across the outer half; hindwing has a matching row of five or six round black postdiscal spots; all wings have broad smoky black-brown borders, darker at the forewing apex, and thin white fringes; veins slightly darkened near the margins; body blackish with blue hairing on thorax; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): much paler and bluer above, with obvious rows of black spots on both forewing and hindwing; Phengaris nausithous is darker smoky blue-brown with fewer, weaker spots
 (most similar: Dusky Large Blue, Phengaris nausithous).
 ```
 
 ## References
 
 - [Christoph Moning](https://www.inaturalist.org/photos/60476930), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/60476930/large.jpeg)
+- [Simone Bocca](https://www.inaturalist.org/observations/90919856), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/150314002/large.jpeg)
+- [Евгений Рыбальченко](https://www.inaturalist.org/observations/301598708), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/543485505/large.jpg)
 - [Daniel Buczkiewicz](https://www.inaturalist.org/observations/387507723), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/709600056/large.jpg)
-- [Sylvain Montagner](https://www.inaturalist.org/observations/183988767), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/321091076/large.jpeg)
-- [Oleg Kosterin](https://www.inaturalist.org/observations/63237423), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/101457674/large.jpg)
 
 ## Review
 

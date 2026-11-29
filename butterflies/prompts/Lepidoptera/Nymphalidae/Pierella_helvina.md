@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Red-washed Satyr, Pierella helvina. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium forest satyr with long oval wings and no tails; underside warm cinnamon brown with a strong reddish wash over the hindwing and basal forewing; forewing outer third gray-brown, crossed by a dark vertical band near the middle and a second darker band before the outer margin; hindwing underside reddish brown with two dark brown transverse bands and a pale wavy submarginal line; near the hindwing outer edge is a row of three black eyespots ringed yellow, each with a tiny white pupil, the lowest eyespot largest; wing margins smooth and rounded; body slim brown; antennae thin brown with small clubs.
-Difference from the most similar species (must be shown): underside is more strongly red-washed, with a large lower hindwing eyespot and bold dark transverse bands; Pierella luna is grayer brown and less suffused with red
+This butterfly: Red-washed Satyr, Pierella helvina. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium satyr with long oval forewings and rounded hindwings; forewing translucent smoky brown with a darker brown apex and outer margin, and a muted reddish wash near the inner margin; hindwing warm brick-red to reddish brown over most of the disc, bordered broadly with dark brown along the outer edge; hindwing has a submarginal row of four black eyespots with pale pupils and thin yellowish rings, the tornal eyespot largest; forewing usually without a bold white band; wing edges rounded and smooth; body slender and brown; antennae brown, thin, with small clubs.
+Difference from the most similar species (must be shown): hindwing upperside is strongly red-washed, and the forewing lacks the bold pale diagonal band often shown by Pierella luna
 (most similar: Pierella luna).
 ```
 

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Marine Blue, Leptotes marina. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny blue with narrow delicate wings and a short threadlike tail on the hindwing; underside pale gray-brown; both wings covered with many fine wavy white bands and darker brown zigzag lines running across the wing; hindwing has two black eyespots at the tail corner, each capped with orange, with a few metallic blue scales beside them; outer margins thinly white and brown checkered; body slim and gray; antennae black and white ringed with small dark clubs.
-Difference from the most similar species (must be shown): underside is grayer and more strongly striped with continuous wavy brown-and-white bands; Cassius Blue is paler and cleaner with less heavy banding
-(most similar: Cassius Blue, Leptotes cassius).
+This butterfly: Marine Blue, Leptotes marina. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small narrow blue with pointed forewings and slightly scalloped hindwings; pale lilac-blue ground colour washed with gray-brown; forewing costa, apex and outer margin broadly smoky brown; dark veins and faint dusky transverse bars show through the blue; each hindwing has one short hairlike tail, a black tornal spot capped by a narrow orange crescent, and a dark terminal line; white fringe strongly checkered with brown at the veins; slim blue-gray body; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): smaller, grayer and more heavily brown-bordered above, with a shorter tail and only one small orange-capped tornal spot
+(most similar: Pea Blue, Lampides boeticus).
 ```
 
 ## References
 
 - [Bill Bouton](https://www.inaturalist.org/photos/1969271), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1969271/large.jpg)
+- [John Hibbard](https://www.inaturalist.org/observations/265495095), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/476895214/large.jpeg)
+- [Robbie Hannawacker](https://www.inaturalist.org/observations/1434485), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1775083/large.JPG)
 - [Dan Vickers](https://www.inaturalist.org/observations/241445860), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/430318521/large.jpg)
-- [Alina Martin](https://www.inaturalist.org/observations/168438199), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/291910478/large.jpg)
-- [Tom and T Herman](https://www.inaturalist.org/observations/285477529), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/513132674/large.jpg)
 
 ## Review
 

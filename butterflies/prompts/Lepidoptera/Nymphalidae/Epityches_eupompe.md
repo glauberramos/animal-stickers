@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -30,6 +34,9 @@ Pose: perched with the wings closed together above the back, seen exactly from t
 Key points: small rounded satyr; underside warm brown with a slightly paler grey-brown median wash; forewing underside crossed by two thin dark wavy lines and with one small black eyespot near the apex, ringed yellow and white-pupilled; hindwing underside crossed by three fine wavy dark lines and a submarginal row of five black eyespots, the apical and tornal eyespots largest, all with yellow rings and white pupils; outer margins softly scalloped with a thin dark marginal line; brown furry body; antennae brown with pale rings and small clubs.
 Difference from the most similar species (must be shown): has a clearer row of five hindwing eyespots with two enlarged end eyespots, rather than the plainer, smaller, more even eyespots of Hermeuptychia hermes
 (most similar: Hermes Satyr, Hermeuptychia hermes).
+
+Corrections (these win over anything above):
+- A tiger glasswing (Ithomiini), not a satyr: long narrow forewings with large transparent clear panels (the grey background shows through), bordered and crossed by black bands; a yellow-orange band across the forewing tip area; hindwing clear with a black border and an orange-brown inner patch; slender black body; long thin antennae.
 ```
 
 ## References

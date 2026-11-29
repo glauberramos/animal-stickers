@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Chequered Blue, Scolitantides orion. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue with short rounded wings and no tails; underside pale grey-white; forewing underside has large round black spots in the cell and a curved postmedian row, all sharply edged white; hindwing underside densely spotted with large black basal and median spots, including a bold black spot close to the wing base; hindwing outer edge has a continuous row of bright orange-red crescents, each bordered inward by a black wedge and outward by a thin black marginal line; forewing often has a shorter row of orange crescents near the tornus; fringe strongly black-and-white chequered; body grey and furry; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside spots are larger and bolder, and the hindwing has a stronger continuous row of orange-red crescents with a very chequered fringe; Pseudophilotes baton is smaller and more finely spotted
-(most similar: Baton Blue, Pseudophilotes baton).
+This butterfly: Chequered Blue, Scolitantides orion. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small compact blue; upperside deep violet-blue with dark scaling along the veins; broad black border around both wings, widest at the forewing apex and outer edge; small black discal dash in the middle of each forewing; hindwing with a narrow row of dark submarginal spots just inside the black edge; fringes boldly chequered black and white on all wings; wings rounded, without tails; body dark grey-blue and fuzzy; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): darker violet-blue with much broader black borders and strongly chequered fringes; not the clean bright blue, narrow-bordered male of Polyommatus icarus
+(most similar: Common Blue, Polyommatus icarus).
 ```
 
 ## References
 
 - [Christoph Moning](https://www.inaturalist.org/photos/125267251), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/125267251/large.jpeg)
 - [SteveM4560](https://www.inaturalist.org/observations/288711718), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/519234739/large.jpg)
-- [Julia Moning](https://www.inaturalist.org/observations/101697671), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/169858564/large.jpg)
-- [Matteo Negro](https://www.inaturalist.org/observations/268967807), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/483529759/large.jpeg)
+- [Julien Renoult](https://www.inaturalist.org/observations/30896854), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/48298917/large.jpg)
+- [carnifex](https://www.inaturalist.org/observations/12554326), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/18136031/large.jpeg)
 
 ## Review
 

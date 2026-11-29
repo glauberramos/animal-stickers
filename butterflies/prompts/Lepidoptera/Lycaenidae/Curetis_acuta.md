@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Angled Sunbeam, Curetis acuta. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small sunbeam lycaenid with sharply pointed triangular forewing and angular hindwing; underside satin white to silvery grey with a faint warm buff tint near the forewing apex; both wings crossed by thin reddish-brown wavy postmedian lines and a finer scalloped submarginal line; forewing apex edged light brown, outer margin nearly straight below the sharp tip; hindwing outer margin angled, with a very short pointed tail or tooth near the tornus; fringe white with brown checks; body white below and grey-brown above; antennae black-and-white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): wing shape is sharper, with a more pointed forewing apex and more angular hindwing, and the underside is paler silvery white with narrower reddish-brown lines
+This butterfly: Angled Sunbeam, Curetis acuta. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-sized tailless sunbeam lycaenid; wings angular, with a pointed forewing apex and an angled hindwing tornus; upperside brilliant coppery orange to orange-red; forewing has a broad black costa, black pointed apex, and black outer border framing a large triangular orange field; hindwing mostly orange with a narrower black outer border and black costal edge, no blue, no tails, and no eyespots above; fringes dark along the borders; body blackish brown with orange hairs; antennae black with pale rings and dark clubs.
+Difference from the most similar species (must be shown): forewing apex and hindwing tornal angle are sharper, and the black apical border is broader around a more angular orange field
 (most similar: Curetis bulis).
 ```
 
 ## References
 
 - [Nishant Purushottam Berde](https://www.inaturalist.org/photos/337786818), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337786818/large.jpeg)
-- [pavlaki1968](https://www.inaturalist.org/observations/309203236), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/557941777/large.jpg)
-- [Norio Nomura](https://www.inaturalist.org/observations/192503730), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337949342/large.jpg)
-- [renshuchu](https://www.inaturalist.org/observations/343101276), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/624918699/large.jpg)
+- [Chao 江星辰](https://www.inaturalist.org/observations/239108356), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/425797174/large.jpeg)
+- [WATANABE Hitoshi 渡辺仁](https://www.inaturalist.org/observations/319361688), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/577284065/large.jpg)
+- [renshuchu](https://www.inaturalist.org/observations/317173480), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/573106755/large.jpg)
 
 ## Review
 

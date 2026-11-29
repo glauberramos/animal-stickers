@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Dark Green Fritillary, Argynnis aglaja. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large fritillary with rounded wings; forewing underside orange with black round spots and black bars, becoming greenish near the tip; hindwing underside dark olive-green to grey-green; many large bright silver-white spots on the hindwing underside, including a basal cluster, a central row of oval spots, and a submarginal row of round silver pearls; no reddish ring around the submarginal silver spots; wing edge gently scalloped with a pale fringe; body hairy brown; antennae black and white ringed with orange-brown clubs.
-Difference from the most similar species (must be shown): hindwing underside is darker green and lacks the row of red-brown-ringed, pale-centred postdiscal spots shown by Argynnis adippe
+This butterfly: Dark Green Fritillary, Argynnis aglaja. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large fritillary with broad rounded wings; rich orange ground colour; forewing with three short black bars at the base and cell, a curved row of five round black spots across the middle, and a submarginal row of seven black crescent marks before a black-and-orange chequered outer border; hindwing orange with black basal shading, a row of four round black postmedian spots, a row of six black submarginal crescents, and a black scalloped outer border; fringes pale with dark checks; orange-brown hairy body; antennae black with pale-tipped clubs.
+Difference from the most similar species (must be shown): rounder, less pointed wings; upper side usually paler orange with smaller, more even black spots and less heavy dark bordering
 (most similar: High Brown Fritillary, Argynnis adippe).
 ```
 
 ## References
 
 - [uusijani](https://www.inaturalist.org/photos/299138364), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/299138364/large.jpeg)
-- [SteveM4560](https://www.inaturalist.org/observations/230257684), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/408826454/large.jpg)
 - [Vanessa Nardini](https://www.inaturalist.org/observations/54250995), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/86316414/large.jpg)
-- [Oleg Kosterin](https://www.inaturalist.org/observations/50796035), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/80680922/large.jpg)
+- [Julia Moning](https://www.inaturalist.org/observations/99526142), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/165931233/large.jpg)
+- [Julien Renoult](https://www.inaturalist.org/observations/192089783), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/337135197/large.jpeg)
 
 ## Review
 

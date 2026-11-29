@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Evening Brown, Melanitis leda. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large satyr with a dry-leaf profile; forewing apex strongly pointed and hooked; hindwing outer edge wavy with an angled tornus; underside mottled tan, grey and dark brown like dead leaves; a dark diagonal leaf-vein line runs from the forewing tip across both wings; forewing underside has one large black eyespot near the apex with a pale blue-white pupil and one or two smaller ocelli below it; hindwing underside has a curved row of five or six black eyespots ringed yellow-brown, largest near the tornus; body brown and hairy; antennae brown with small clubs.
-Difference from the most similar species (must be shown): shows a larger white-pupilled apical forewing eyespot and a fuller row of several hindwing eyespots; the underside is more leaf-mottled rather than uniformly dark
-(most similar: Dark Evening Brown, Melanitis phedima).
+This butterfly: Common Evening Brown, Melanitis leda. Draw the adult wet-season form, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large evening brown with broad wings and no tails; dark chocolate-brown ground colour; forewing apex pointed and slightly hooked, outer margins wavy; each forewing has a tawny-orange subapical patch containing two black eyespots with bright white pupils, the upper eyespot larger; hindwing mostly dark brown with one small black white-pupilled eyespot near the tornal corner and a faint row of darker submarginal spots; body dark brown and hairy; antennae slender brown with small clubs.
+Difference from the most similar species (must be shown): larger, with a more falcate hooked forewing apex and a broader tawny patch around the forewing eyespots
+(most similar: Dingy Bushbrown, Mycalesis perseus).
 ```
 
 ## References

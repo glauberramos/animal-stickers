@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Eastern Comma, Polygonia comma. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium anglewing with ragged leaf-shaped wings; forewing outer edge strongly notched and hindwing with short angular tail-like points; underside mottled bark brown with darker veins and fine wavy lines; hindwing underside bears a bright silver comma mark, a short curved hook with no separate dot; margins dark and scalloped with a thin pale fringe; body brown and furry; antennae dark with pale rings and orange-brown clubs.
-Difference from the most similar species (must be shown): silver mark is a single comma only, lacking the separate silver dot that makes a question mark
+This butterfly: Eastern Comma, Polygonia comma. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium anglewing with very ragged scalloped wing edges; bright orange forewings with black spotting, including three main black spots along the leading half, two larger round black spots in the middle, and black marks near the base; no separate black dash near the forewing outer margin; hindwings orange on the inner half with a broad dark brown outer half and dark scalloped border; one very short tail-like point on each hindwing near the inner angle; brown body; antennae dark with pale-tipped clubs.
+Difference from the most similar species (must be shown): smaller, with a shorter hindwing tail and lacking the extra small black dash near the forewing outer margin
 (most similar: Question Mark, Polygonia interrogationis).
 ```
 

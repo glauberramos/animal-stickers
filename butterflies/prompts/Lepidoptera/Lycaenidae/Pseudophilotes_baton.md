@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Baton Blue, Pseudophilotes baton. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny blue butterfly; underside pale grey-beige; forewing underside has large round black spots sharply ringed in white, including a cell-end spot and a curved postmedian row; hindwing underside crowded with black white-ringed spots, with a dusting of blue-green scales near the base; hindwing outer edge has a short row of orange lunules near the tornus, each bordered inward by black marks and outward by dark marginal dots; no tails; fringe white with dark checks; body grey and slightly hairy; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): black underside spots are bolder and larger, while the orange lunules are shorter and mainly on the hindwing tornal half rather than forming a longer, brighter marginal row
+This butterfly: Baton Blue, Pseudophilotes baton. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: tiny blue with short rounded wings; upperside dull violet-blue; forewing with a narrow to moderate dark grey-brown outer border, darkest at the apex, and a small dark discoidal dash in the cell; hindwing blue with a thin dark border and a row of small black marginal dots, sometimes with very small orange lunules near the tornus; fine black marginal line; fringes white and strongly checkered with dark vein ends; body blue-grey and hairy; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): usually a deeper violet-blue male with a less extensive black forewing border and weaker orange lunules on the hindwing
 (most similar: Eastern Baton Blue, Pseudophilotes vicrama).
 ```
 

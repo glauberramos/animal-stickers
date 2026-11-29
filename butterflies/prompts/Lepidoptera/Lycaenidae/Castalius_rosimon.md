@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Pierrot, Castalius rosimon. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny pierrot with delicate rounded wings and a short tail on each hindwing; underside ground colour white to very pale grey; forewing underside with separate black spots and short black dashes, including a cell-end dash, a curved median row and a submarginal row; hindwing underside white with many separate round and oval black spots, not continuous stripes; hindwing tornus with one black eyespot capped by bright orange and edged with metallic blue scales; fine black-and-white checked fringe; slim grey-white body; antennae black and white ringed with black clubs.
-Difference from the most similar species (must be shown): underside has isolated round spots and dashes rather than zebra-like continuous black stripes; hindwing has a single orange-capped tornal eyespot
+This butterfly: Common Pierrot, Castalius rosimon. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small tailed lycaenid; clean chalk-white ground colour; forewing triangular with a narrow black costa and a broad black apical cap curving down the outer margin; one round black discal spot at the end of the forewing cell and a smaller black spot below it; hindwing white with a fine black marginal line and a row of small black marginal dots; hindwing tornus with two larger black spots capped with orange; one slender tail on each hindwing; body blackish above with pale hairs; antennae black with white rings and clubbed tips.
+Difference from the most similar species (must be shown): cleaner white upperside with a single bold black forewing cell spot and a solid black apical cap, not a series of broken grey-black streaks and checks
 (most similar: Tarucus nara).
 ```
 

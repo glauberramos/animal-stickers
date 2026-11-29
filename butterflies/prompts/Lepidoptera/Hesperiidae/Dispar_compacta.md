@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Barred Skipper, Dispar compacta. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small robust skipper with pointed forewing and rounded hindwing; underside dark chocolate brown; forewing underside has three small yellow apical spots, a short yellow bar in the cell, and a larger rectangular yellow patch below the cell; hindwing underside crossed by two broad pale ochre bars from costa toward inner margin, the outer bar broken into four square blocks; a small pale basal spot may be present; no tails; fringes brown with pale checks; body furry dark brown below paler; antennae black and white ringed with hooked clubs.
-Difference from the most similar species (must be shown): has two bold pale bars across the hindwing underside; the look-alike has a greener underside with scattered spots rather than strong bars
+This butterfly: Barred Skipper, Dispar compacta. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small robust skipper with pointed forewings and rounded hindwings; dark umber-brown ground colour; forewing crossed by a broad orange-yellow median band broken by dark veins into three rectangular bars; two small square pale cream spots near the forewing apex; costa, apex, and outer margin dark brown; hindwing dark brown with a straight orange-yellow band across the middle divided into four blocky bars; fringes buff and brown checkered; stout brown body; antennae brown with pale rings and hooked clubs.
+Difference from the most similar species (must be shown): shows straight barred orange bands on both wings; Ocybadistes walkeri is usually more uniformly orange above with narrower dark borders and no strong barred hindwing band
 (most similar: Yellow-banded Dart, Ocybadistes walkeri).
 ```
 
 ## References
 
-- [brandon_hewitt](https://www.inaturalist.org/observations/264741315), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/475409732/large.jpg)
 - [John Cull](https://www.inaturalist.org/observations/107007584), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/179887767/large.jpg)
 - [Peter Crowcroft](https://www.inaturalist.org/observations/265475968), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/476853492/large.jpeg)
 - [Tony Eales](https://www.inaturalist.org/observations/199935445), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/352655411/large.jpg)
+- [FGK](https://www.inaturalist.org/observations/196607047), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/346084331/large.jpg)
 
 ## Review
 

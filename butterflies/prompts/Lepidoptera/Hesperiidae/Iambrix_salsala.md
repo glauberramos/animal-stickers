@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Chestnut Bob, Iambrix salsala. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small compact skipper; underside warm chestnut to reddish brown; forewing underside darker at the base with several pale yellow-white translucent spots, including two small cell spots, two square spots below the cell, and two or three tiny preapical dots; hindwing underside mostly plain chestnut with only a short weak row of small pale yellow spots in the middle; wing fringes pale buff; body chestnut-brown and stout; antennae brown with pale rings and hooked clubs.
-Difference from the most similar species (must be shown): hindwing underside is mostly plain chestnut and lacks the many bright white star-like spots of Iambrix stellifer
-(most similar: Iambrix stellifer).
+This butterfly: Chestnut Bob, Iambrix salsala. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small bob skipper with compact rounded wings; rich chestnut-brown ground colour, warmer on the basal and central areas; broad dark brown outer border on both wings; forewing with one elongated yellowish translucent spot in the cell, two square yellowish spots below and beyond the cell, and three minute yellow apical dots; hindwing mostly plain chestnut-brown with a dark outer border and no white band; body stout, chestnut-brown above; antennae brown with hooked dark clubs.
+Difference from the most similar species (must be shown): warmer chestnut ground colour with yellowish spots and a broad dark border; Suastus gremius is uniformly sooty-brown with clearer whitish hyaline spots and an unmarked dark hindwing
+(most similar: Indian Palm Bob, Suastus gremius).
 ```
 
 ## References

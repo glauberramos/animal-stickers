@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Ciliate Blue, Anthene emolus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small hairstreak-like blue; underside pale grey-brown; forewing with a dark cell-end bar and three narrow brown transverse lines edged whitish; hindwing crowded with short brown bars and broken white-edged bands, giving a striped look; hindwing tornus with two black eyespots, the lower one larger, both capped by orange and metallic blue-green scales; two thin tails on each hindwing, one long tail at vein 2 and a shorter tail below it; fringes white and brown chequered; body grey-brown; antennae black and white ringed with clubbed tips.
-Difference from the most similar species (must be shown): has two obvious ciliate tails and a busier set of broken brown bands on the hindwing underside; the tornal eyespots are larger and more brightly capped with orange and metallic scales
+This butterfly: Common Ciliate Blue, Anthene emolus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small ciliate blue; upperside pale shining lilac-blue, slightly brighter at the wing bases; forewing with a thin black costa and a black outer border that broadens into a dark triangular apex; hindwing with a narrow black outer border, a row of tiny dark marginal dots, and a larger black tornal spot capped with a little orange; hindwing edge hairy-ciliate with a very short tail at the tornal area; wings rounded and delicate; body blue-grey above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): rounder-winged and paler lilac-blue, with a short ciliate hindwing edge rather than a more pointed, darker blue appearance
 (most similar: Pointed Ciliate Blue, Anthene lycaenina).
 ```
 

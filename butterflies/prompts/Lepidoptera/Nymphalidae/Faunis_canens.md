@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Faun, Faunis canens. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large forest butterfly with broad rounded wings and scalloped hindwing edge; underside ash-grey to fawn-brown with fine darker brown striations like dry leaf veins; forewing crossed by a straight dark brown diagonal line from the leading edge near the tip to the inner margin, with a paler grey-lilac band outside it and one small black eyespot near the apex; hindwing with two wavy dark transverse lines and a curved row of five black eyespots ringed yellow-brown, the lower two largest; short rounded hindwing tail-lobe but no true tail; stout grey-brown body; antennae brown with small pale clubs.
-Difference from the most similar species (must be shown): underside is greyer and duller, with smaller separated eyespots; not rich orange-brown with a broader pale band
+This butterfly: Common Faun, Faunis canens. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large broad-winged satyr with rounded forewings and scalloped hindwings; upperside dull smoky brown to grey-brown, darkest on the forewing apex and outer margins; forewing has a broad but low-contrast darker oblique shade from the costa toward the tornus and no bright band; hindwing plain grey-brown with a darker scalloped outer border and no obvious eyespots above; wings held as a wide rounded oval; body thick, furry, and dark brown; antennae brown with pale-tipped clubs.
+Difference from the most similar species (must be shown): greyer and plainer above, without the stronger warm orange-brown ground colour and more contrasting bands shown by Faunis eumeus
 (most similar: Large Faun, Faunis eumeus).
 ```
 

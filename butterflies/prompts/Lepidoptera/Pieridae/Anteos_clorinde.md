@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: White Angled-Sulphur, Anteos clorinde. Draw the adult male, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large sulphur with sharply angular leaf-shaped wings; underside pearly white to very pale greenish yellow; forewing triangular with a slightly hooked pointed apex, fine greenish veins, a tiny brown-ringed silver cell spot, and a faint lemon wash near the base and costa; hindwing strongly angled with a pointed outer corner, matching pale underside, one tiny brown-ringed silver cell spot, and no orange band; body white to pale green; antennae pinkish brown with pale clubs.
-Difference from the most similar species (must be shown): underside is mostly white or pale green-white, not bright lemon yellow; dark cell spots are small and the wings look cleaner and paler
+This butterfly: White Angled-Sulphur, Anteos clorinde. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large sulphur with long sharply pointed forewings and an angled hindwing outer margin; ground colour creamy white to greenish white, not bright yellow; forewing with a small dark cell spot, a narrow smoky-brown apical patch at the pointed tip, and a faint yellow wash near the base; hindwing mostly plain creamy white with a small orange-yellow discal spot and a pale yellow basal wash; outer borders very narrow and dark only at the forewing apex; body pale whitish with yellow hairs; antennae reddish brown with darker clubs.
+Difference from the most similar species (must be shown): upperside is mostly white with only a pale yellow wash; Anteos maerula is bright lemon-yellow over most of the upper surface
 (most similar: Yellow Angled-Sulphur, Anteos maerula).
 ```
 

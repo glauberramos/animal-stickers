@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Arctic Blue, Agriades glandon. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small arctic blue with compact rounded wings and no tails; underside cold pale grey to chalky grey-brown; forewing underside has a neat row of large round black spots, each sharply ringed white, plus a black cell-end dash; hindwing underside has many black spots of mixed sizes ringed white, including basal spots close to the body; outer edge of hindwing has a row of small separate orange crescents capped inward by black marks, strongest near the anal angle; thin white marginal line and white fringe checked with dark vein ends; body grey and furry; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside is colder grey with large white-ringed black spots and only small orange hindwing crescents; it lacks the bright metallic blue-green scales inside the orange hindwing spots of Plebejus argus
-(most similar: Silver-studded Blue, Plebejus argus).
+This butterfly: Arctic Blue, Agriades glandon. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small arctic blue with compact rounded wings; upperside pale silvery lilac-blue with a cold gray cast; forewing with a narrow even black outer border, thin black vein ends, and a small black discal dash; hindwing the same pale blue with a narrow dark border and a row of tiny dark marginal dots, without orange crescents in the male; fringes bright white, lightly checkered at vein ends; body blue-gray and hairy; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): larger and paler silvery blue above, with cleaner narrow borders; Agriades aquilo is usually smaller, darker violet-blue and more heavily dark-margined
+(most similar: Agriades aquilo).
 ```
 
 ## References
 
 - [Jérôme Albre](https://www.inaturalist.org/photos/1758755), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1758755/large.jpg)
 - [leppyone](https://www.inaturalist.org/photos/1758756), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1758756/large.jpg)
+- [Eric Toro Delgado](https://www.inaturalist.org/observations/299579813), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/539721529/large.jpg)
 - [Laura Gaudette](https://www.inaturalist.org/observations/86365205), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/142267391/large.jpeg)
-- [Nigel Voaden](https://www.inaturalist.org/observations/16621083), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/25049377/large.jpg)
 
 ## Review
 

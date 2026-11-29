@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Northern Azure, Celastrina lucia. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small delicate blue with wings closed; underside pale silvery grey with a bluish cast; forewing underside has a curved postmedian row of small black dots and a few tiny basal dots; hindwing underside has scattered black dots plus a prominent smudged dark grey-brown patch in the middle and darker grey shading along the outer margin; no tails; wing fringe white with fine dark checks; slender pale grey body; antennae black-and-white ringed with small dark clubs.
-Difference from the most similar species (must be shown): hindwing underside shows larger smudged grey-brown patches, especially the central blotch and outer shading, rather than mostly small crisp black dots on a clean pale ground
+This butterfly: Northern Azure, Celastrina lucia. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small azure with rounded wings; pale violet-blue ground colour; forewing with a thin black costa, a narrow charcoal outer border, and no orange or black spots in the blue field; hindwing rounded, the same pale blue, with a fine dark marginal line and a faint row of tiny dark dots close to the edge; fringes white with fine grey checks; slim blue-grey body; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): upper side is usually duller violet-blue with slightly broader grey-black edging, not the cleaner bright sky-blue look of Celastrina ladon
 (most similar: Spring Azure, Celastrina ladon).
 ```
 
 ## References
 
+- [Robbie Hannawacker](https://www.inaturalist.org/observations/45435866), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/72047100/large.jpg)
 - [Carter Dorscht](https://www.inaturalist.org/observations/174525501), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/303205249/large.jpeg)
 - [Jimmy Dee](https://www.inaturalist.org/observations/117812572), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/198998522/large.jpg)
 - [Ben Armstrong](https://www.inaturalist.org/observations/360199920), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/657251771/large.jpg)
-- [Mark Eanes](https://www.inaturalist.org/observations/155551146), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/268890080/large.jpg)
 
 ## Review
 

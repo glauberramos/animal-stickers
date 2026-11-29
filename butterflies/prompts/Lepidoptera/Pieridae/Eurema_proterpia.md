@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Tailed Orange, Eurema proterpia. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small orange sulphur with a sharply pointed forewing apex; underside forewing bright orange-yellow with a small dark cell spot, a dark brown apical patch, and a thin dark outer edge; underside hindwing mottled orange, yellow and rusty brown like a dry leaf, with a short pointed tail at the outer hindwing angle and a slightly angular outer margin; small dark speckles and faint wavy lines across the hindwing; body yellow-brown; antennae pinkish brown with darker clubs.
-Difference from the most similar species (must be shown): has a distinct short hindwing tail and more angular leaf-shaped wings; Sleepy Orange is rounder and tailless
-(most similar: Abaeis nicippe).
+This butterfly: Tailed Orange, Eurema proterpia. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium-small sulphur with a distinctly pointed tailed hindwing; upperside rich deep orange on all wings; forewing long and triangular with a broad black apical and outer border, the black edging widest at the tip and tapering toward the inner angle; hindwing orange with a narrow black terminal line and one sharp short tail-like point on each hindwing; no eyespots or white spots; body orange-yellow with dark dorsal stripe; antennae reddish brown with darker clubs.
+Difference from the most similar species (must be shown): hindwing has a clear sharp tail-like point; Eurema nicippe has a rounded hindwing and usually a smoother black border
+(most similar: Sleepy Orange, Eurema nicippe).
 ```
 
 ## References

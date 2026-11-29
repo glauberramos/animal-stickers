@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Plain Hedge Blue, Celastrina lavendularis. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small delicate blue; underside very pale lavender-grey to whitish grey; forewing underside with a tiny dark cell-end dash and a loose curved row of small black postdiscal dots, all thinly white-ringed; hindwing underside very plain, with scattered tiny black dots and short dark dashes rather than bold bands; no orange tornal spots and no metallic blue scales; wings rounded, with no tails; body pale grey-blue; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside is plainer and more lavender-grey, with smaller, weaker dots and no strong marginal chevrons
+This butterfly: Plain Hedge Blue, Celastrina lavendularis. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small delicate blue with rounded wings; ground colour very pale lavender-blue on all four wings; forewing costa narrowly grey-brown and outer edge with a thin black line, slightly wider at the apex; hindwing with the same thin dark outer line and no orange tornal patch; fringes clean white and only faintly checkered; no tails; body slim and blue-grey with pale hairs; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): paler lavender and plainer above, with very narrow dark borders and no obvious dark forewing apex
 (most similar: Holly Blue, Celastrina argiolus).
 ```
 
 ## References
 
+- [Praveen J](https://www.inaturalist.org/observations/105785078), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/177568285/large.jpg)
+- [Ashok Sengupta](https://www.inaturalist.org/observations/333985894), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/606417366/large.jpg)
 - [Haneesh K M](https://www.inaturalist.org/observations/107708380), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/181204591/large.jpeg)
 - [Cheongweei Gan](https://www.inaturalist.org/observations/105760107), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/177523697/large.jpg)
-- [Alen Alex Pathisseril](https://www.inaturalist.org/observations/368424237), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/672901745/large.jpg)
-- [Navaneeth Sini George](https://www.inaturalist.org/observations/203716349), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/359972768/large.jpeg)
 
 ## Review
 

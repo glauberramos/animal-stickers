@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Lime Blue, Chilades lajus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: very small lycaenid with delicate rounded wings; underside pale silvery grey-white; forewing underside has several small round black spots with fine white rings, including a curved postmedian row and a spot at the end of the cell; hindwing underside has many separate small black spots, a curved row of postmedian spots, and one large black tornal eyespot capped with orange; a fine threadlike tail projects from the hindwing near the tornal eyespot; wing fringe white with dark checks; body pale grey above and white below; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside spots are fewer and more separated, with one main orange-capped tornal eyespot; not the denser, banded underside with two strong orange-capped tornal spots of Chilades pandava
+This butterfly: Lime Blue, Chilades lajus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small tailed blue; pale shining lilac-blue ground colour on all wings; forewing has a narrow black costa and a thin black outer border that widens slightly at the apex; hindwing has a fine black outer line, a row of tiny black marginal dots, and one larger round black tornal spot capped with a small orange crescent; one short threadlike tail on each hindwing near the tornal corner; white fringe, slightly darkened at vein ends; body bluish grey above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): paler and cleaner above, usually with a single obvious black tornal spot and one short tail rather than heavier dark tornal markings
 (most similar: Chilades pandava).
 ```
 

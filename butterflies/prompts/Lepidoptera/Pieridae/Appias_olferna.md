@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Eastern Striped Albatross, Appias olferna. Draw the adult male, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium white albatross with narrow, pointed forewings; underside mainly chalk white; forewing underside white on the inner half, with the apex washed pale yellow and crossed by dark olive-brown vein streaks; hindwing underside pale sulphur yellow to creamy white with every vein narrowly lined dark olive-brown, making many lengthwise stripes from base to margin; outer margin marked by short dark vein ends rather than a solid border; body white with grey sides; antennae black above, pale below, with dark clubs.
-Difference from the most similar species (must be shown): underside hindwing is strongly striped along nearly every vein; the look-alike is much plainer below, with weaker or fewer dark vein streaks
+This butterfly: Eastern Striped Albatross, Appias olferna. Draw the adult female, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium white pierid with rounded triangular forewings; white ground colour with strong black vein-streaks; forewing has a black costa, a black bar at the end of the cell, and a broad black apical and outer border cut by several white wedge-shaped spots; hindwing white with black veins near the margin and a saw-toothed black outer border enclosing white triangular spots; no tails; body black above with pale hairs; antennae black with pale tips.
+Difference from the most similar species (must be shown): female has much heavier black striping on the veins and a broader saw-toothed black border, not a mostly plain white upperside
 (most similar: White Albatross, Appias albina).
 ```
 
 ## References
 
-- [雲一百香果](https://www.inaturalist.org/observations/56115544), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/89399965/large.jpeg)
-- [Oleg Kosterin](https://www.inaturalist.org/observations/38951668), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/61882007/large.jpg)
-- [林正文](https://www.inaturalist.org/observations/141052644), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/241551975/large.jpeg)
-- [Cheryl Stinchcomb](https://www.inaturalist.org/observations/58492136), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/93390541/large.jpeg)
+- [Rahulbiswas29](https://commons.wikimedia.org/wiki/File:Close_wing_Basking_of_Appias_olferna_Swinhoe,_1890_%E2%80%93_Eastern_Striped_Albatross_(Female)_DSC_1154.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Close_wing_Basking_of_Appias_olferna_Swinhoe%2C_1890_%E2%80%93_Eastern_Striped_Albatross_%28Female%29_DSC_1154.jpg/1280px-Close_wing_Basking_of_Appias_olferna_Swinhoe%2C_1890_%E2%80%93_Eastern_Striped_Albatross_%28Female%29_DSC_1154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [TAPAN1412](https://commons.wikimedia.org/wiki/File:Close_Wing_Basking_of_Appias_olferna_Swinhoe,_1890_-_Eastern_Striped_Albatross_WLB_DSC_3197.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Close_Wing_Basking_of_Appias_olferna_Swinhoe%2C_1890_-_Eastern_Striped_Albatross_WLB_DSC_3197.jpg/1280px-Close_Wing_Basking_of_Appias_olferna_Swinhoe%2C_1890_-_Eastern_Striped_Albatross_WLB_DSC_3197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Atanu Bose Photography](https://commons.wikimedia.org/wiki/File:Close_wing_basking_position_of_Appias_olferna_(Swinhoe,_1890)_-_Eastern_Striped_Albatross_Female.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Close_wing_basking_position_of_Appias_olferna_%28Swinhoe%2C_1890%29_-_Eastern_Striped_Albatross_Female.jpg/1280px-Close_wing_basking_position_of_Appias_olferna_%28Swinhoe%2C_1890%29_-_Eastern_Striped_Albatross_Female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Anitava Roy](https://commons.wikimedia.org/wiki/File:Close_wing_moisture_sucking_of_Appias_olferna_(Swinhoe,_1890)_-_Eastern_Striped_Albatross_(Male)_WLB.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Close_wing_moisture_sucking_of_Appias_olferna_%28Swinhoe%2C_1890%29_-_Eastern_Striped_Albatross_%28Male%29_WLB.jpg/1280px-Close_wing_moisture_sucking_of_Appias_olferna_%28Swinhoe%2C_1890%29_-_Eastern_Striped_Albatross_%28Male%29_WLB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ## Review
 

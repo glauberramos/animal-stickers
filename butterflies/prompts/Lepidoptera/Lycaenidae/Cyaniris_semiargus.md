@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Mazarine Blue, Cyaniris semiargus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue butterfly; underside plain cool grey-brown with a slight bluish cast near the body; forewing underside has a curved row of six round black spots, each cleanly ringed white, plus a few basal black spots; hindwing underside has many small black white-ringed spots scattered in basal and median rows; no orange crescents, no metallic blue-green spots, and no dark marginal line of spots; fringe white with fine dark checks; body grey and slightly hairy; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside lacks the orange submarginal crescents and metallic spots, and the forewing lacks the isolated black cell spot
+This butterfly: Mazarine Blue, Cyaniris semiargus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue with rounded wings; upperside deep violet-blue rather than pale sky-blue; forewing with a narrow black costa and a broad dusky dark outer border, widest at the apex; no orange marginal lunules and no black discal spot on the blue field; hindwing violet-blue with a dark outer border and a very fine black marginal line; fringes white with slight dark checking; body dark with blue hairs above; antennae black with white rings and dark clubs.
+Difference from the most similar species (must be shown): duller violet-blue with broader dark borders and no orange marginal lunules, unlike the brighter sky-blue male Polyommatus icarus
 (most similar: Common Blue, Polyommatus icarus).
 ```
 

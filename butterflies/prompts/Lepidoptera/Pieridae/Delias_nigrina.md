@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Black Jezebel, Delias nigrina. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium black-and-white jezebel with rounded wings; forewing underside mostly black, with a large creamy white oval patch across the middle, a smaller white patch near the inner margin, and three small white subapical spots near the tip; hindwing underside bright chrome yellow, divided by black veins and surrounded by a broad black outer border; black hindwing border contains a row of six separate red-orange wedge-shaped spots; wing fringes black and white; body black with pale hairs; antennae black with pale-tipped clubs.
-Difference from the most similar species (must be shown): forewing underside is darker with less white, and the hindwing has smaller separate red-orange wedges in a black border rather than the larger scarlet marginal patches of Delias argenthona
-(most similar: Scarlet Jezebel, Delias argenthona).
+This butterfly: Black Jezebel, Delias nigrina. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium pierid with rounded wings; forewing mostly black to sooty brown with a large clean white triangular patch from the wing base through the cell to near the inner margin, leaving a broad black costa, apex, and outer border; one or two small white subapical spots set in the black forewing tip; hindwing white in the basal and central area with a very broad black outer border, the inner edge of the border scalloped between the veins; no tails; abdomen dark above, thorax black with pale hairs; antennae black with pale tips.
+Difference from the most similar species (must be shown): much blacker above, with the forewing white reduced to a central triangular patch and a broader black hindwing border
+(most similar: Imperial Jezebel, Delias harpalyce).
 ```
 
 ## References

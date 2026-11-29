@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Cranberry Blue, Agriades optilete. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue with rounded wings and no tails; underside pale cold grey to grey-brown; forewing has a neat row of black white-ringed spots across the outer half and a smaller black cell spot; hindwing has blue-green dusting at the base, many small black white-ringed spots, and a row of orange submarginal crescents near the outer edge, each edged inward by black and outward by tiny metallic blue scales; fringe white with fine dark checks; body grey and furry; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside is colder grey with orange crescents mainly on the hindwing and blue-green basal dusting; P. argus has stronger orange on both wings and bolder black marginal spots
-(most similar: Silver-studded Blue, Plebejus argus).
+This butterfly: Cranberry Blue, Agriades optilete. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue with rounded wings; upperside soft violet-blue to lilac-blue on all wings; narrow black line along the outer edge of each wing, slightly wider at the forewing tip; no orange marginal crescents on the upperside; forewing usually with a tiny dark discal dash; hindwing plain blue with a dusky outer edge and sometimes a few faint dark marginal dots; fringes white and finely checkered with dark at the vein ends; body bluish gray and hairy; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): plainer violet-blue above, with no orange upperside lunules and a narrower, cleaner dark border
+(most similar: Northern Blue, Plebejus idas).
 ```
 
 ## References
 
 - [Fyodor Pudovikov](https://www.inaturalist.org/photos/294367623), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/294367623/large.jpeg)
-- [Cheongweei Gan](https://www.inaturalist.org/observations/296178631), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/533277694/large.jpg)
-- [Matt Muir](https://www.inaturalist.org/observations/295248076), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/531497128/large.jpg)
-- [Patrick Meurin](https://www.inaturalist.org/observations/123720031), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/209618174/large.jpeg)
+- [uusijani](https://www.inaturalist.org/observations/377430282), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/690194094/large.jpg)
+- [Ilkka Tuunainen](https://www.inaturalist.org/observations/106137829), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/178242589/large.jpeg)
+- [Valentin Kosterin](https://www.inaturalist.org/observations/196217224), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/345394906/large.jpg)
 
 ## Review
 

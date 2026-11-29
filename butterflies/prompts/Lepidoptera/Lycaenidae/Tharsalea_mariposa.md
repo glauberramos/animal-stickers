@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Mariposa Copper, Tharsalea mariposa. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small copper butterfly with rounded wings; forewing underside warm orange with a grey-brown outer border, one black cell-end dash, and two curved rows of round black spots; hindwing underside dark smoky grey-brown with many small black spots edged in pale whitish rings; a complete orange submarginal band of six to seven connected crescents runs just inside the hindwing edge; thin black marginal line and pale checkered fringe; no tails; body grey-brown; antennae black-and-white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): hindwing underside is darker smoky grey with a cleaner, narrower orange submarginal crescent band, not pale grey with a broader purplish-copper look
-(most similar: Lycaena helloides).
+This butterfly: Mariposa Copper, Tharsalea mariposa. Draw the adult female, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small tailless copper with rounded wings; forewing dull copper-orange with a dark brown basal wash, a black bar at the end of the cell, and a curved postmedian row of six round black spots; forewing costa, apex and outer margin broadly dark brown; hindwing mostly dark gray-brown with faint black spots and a complete submarginal row of five to six narrow orange crescents before the dark edge; fringes pale gray-white; body dark brown with orange-brown hairs; antennae black-and-white ringed with orange-brown clubs.
+Difference from the most similar species (must be shown): colder and darker above, with a mostly gray-brown hindwing and a narrow, even row of orange crescents rather than broader orange hindwing patches
+(most similar: Purplish Copper, Tharsalea helloides).
 ```
 
 ## References

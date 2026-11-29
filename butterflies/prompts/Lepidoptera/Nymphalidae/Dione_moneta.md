@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Mexican Silverspot, Dione moneta. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium orange silverspot with long forewings and rounded hindwings; forewing underside bright orange at the base with black spots and short black bars, outer third paler tan with black-edged pale patches; hindwing underside reddish brown to tan, covered with many large oval metallic silver spots, each narrowly edged dark, including a row of silver ovals near the outer margin and several larger silver spots through the middle; outer margins thinly black and slightly scalloped; body orange-brown with pale underside; antennae dark with pale tips.
-Difference from the most similar species (must be shown): hindwing underside has many neat oval silver spots on a tan-brown ground, not long smeared silver streaks on a mottled brown ground; forewing is less elongated and less sharply pointed
+This butterfly: Mexican Silverspot, Dione moneta. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large orange fritillary with long but rounded forewings; rich tawny-orange ground colour; forewing with black basal streaks, three short black bars across the cell, a row of rounded black spots across the middle, and a second row of smaller black spots near the outer edge; forewing border thin black with orange scallops inside it; hindwing orange with black basal streaks, a curved middle row of five to seven round black spots, and a broad dark scalloped outer border enclosing orange crescents; body orange-brown above; antennae dark with pale clubs.
+Difference from the most similar species (must be shown): wings are rounder and the forewing lacks the long narrow shape and dark apical patch with pale spots typical of Agraulis vanillae
 (most similar: Agraulis vanillae).
 ```
 

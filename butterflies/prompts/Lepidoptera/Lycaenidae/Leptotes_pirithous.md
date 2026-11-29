@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,17 +29,17 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Lang's Short-tailed Blue, Leptotes pirithous. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny blue with narrow wings; underside pale grey-brown covered by many thin, broken, wavy white bands and darker brown streaks, giving a netted zebra pattern; forewing underside has a dark discal dash and four broken postmedian bands; hindwing underside has one fine short tail at vein 2 and a tiny tooth at vein 1; tornal corner has two black eyespots, the larger outer one capped with orange and metallic turquoise-blue scales; fringe white, lightly checkered at vein ends; body grey-blue above and pale grey below; antennae black and white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): tail is much shorter and the underside is finely netted with wavy broken lines, not broad straight white bands
+This butterfly: Lang's Short-tailed Blue, Leptotes pirithous. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small short-tailed blue with narrow pointed forewings; central wing areas lilac-violet blue; forewing has a broad smoky brown border along costa, apex, and outer margin, widest at the apex; hindwing has a brown outer border with two black tornal spots, the upper spot capped by a small orange crescent; one very short fine tail on each hindwing near the tornus; fringe white and strongly checked with dark marks at the vein ends; body grey-blue above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): smaller, with a much shorter tail and only compact tornal spots; Lampides boeticus is longer-winged and has longer tails with a broader dark border
 (most similar: Pea Blue, Lampides boeticus).
 ```
 
 ## References
 
 - [Yves Bas](https://www.inaturalist.org/photos/58685452), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/58685452/large.jpg)
-- [delilah88](https://www.inaturalist.org/observations/139269539), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/240246508/large.jpg)
+- [dhfischer](https://www.inaturalist.org/observations/66174782), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/106623311/large.jpg)
 - [SteveM4560](https://www.inaturalist.org/observations/189224341), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/331417850/large.jpg)
 - [Gianni Del Bufalo bygdb](https://www.inaturalist.org/observations/403251049), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/740370941/large.jpg)
 

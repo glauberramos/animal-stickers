@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Bog Copper, Tharsalea epixanthe. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: very small copper with rounded wings and no tails; forewing underside orange with a pale gray outer edge and several round black spots, including a black cell-end spot; hindwing underside cool pale gray to whitish, not brown; hindwing has scattered small round black spots in basal and median rows; orange submarginal band on hindwing absent or reduced to a few tiny dull orange flecks near the outer edge; outer margin thin gray with a pale fringe; body gray-brown above and pale below; antennae black and white ringed with orange-brown club tips.
-Difference from the most similar species (must be shown): hindwing underside is paler whitish gray and lacks the continuous bright orange submarginal band of dorcas
+This butterfly: Bog Copper, Tharsalea epixanthe. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small copper with rounded tailless wings; forewing ground dark bronzy brown with a muted purplish sheen and a subdued orange-copper wash near the centre; forewing has a small black discal spot and a short row of small black postmedian spots; hindwing dark brown to purplish brown with a narrow row of orange-red crescents along the outer margin, strongest near the tornus; thin dark borders and pale grey fringe; body dark brown and slightly hairy; antennae black-and-white ringed with orange-brown clubs.
+Difference from the most similar species (must be shown): much darker and duller above, with the forewing mostly bronzy brown rather than bright copper-orange; Tharsalea dorcas has a more vivid orange forewing
 (most similar: Dorcas Copper, Tharsalea dorcas).
 ```
 
 ## References
 
 - [maureen_c-m](https://www.inaturalist.org/photos/22966362), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/22966362/large.jpg)
+- [Aidan Hamilton](https://www.inaturalist.org/observations/359002652), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/654947845/large.jpg)
+- [Allan Harris](https://www.inaturalist.org/observations/383089180), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/701118036/large.jpg)
 - [Alexis Godin](https://www.inaturalist.org/observations/226046959), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/400842323/large.jpeg)
-- [Mary Krieger](https://www.inaturalist.org/observations/174497253), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/303140072/large.jpg)
-- [Jimmy Dee](https://www.inaturalist.org/observations/28575085), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/44547914/large.jpg)
 
 ## Review
 

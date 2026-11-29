@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Reverdin's Blue, Plebejus argyrognomon. Draw the adult male, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue butterfly; underside pale grey on the forewing and greyer brown on the hindwing; forewing underside with a black cell-end spot, a curved row of six black white-ringed postdiscal spots, and a complete row of orange submarginal crescents above black marginal dots; hindwing underside crowded with black white-ringed basal and postdiscal spots, a row of orange crescents near the outer edge, and tiny metallic blue-green scales on the black marginal spots near the tail corner; wings rounded and tailless with a white fringe; body grey and slightly blue at the base; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): forewing underside has a stronger, more complete orange submarginal row and larger black spots; male usually shows a broader dark border if any upperside is visible
-(most similar: Northern Blue, Plebejus idas).
+This butterfly: Reverdin's Blue, Plebejus argyrognomon. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small tailless blue; upperside clear violet-blue on all four wings with a silky sheen; very narrow black marginal line and thin dark edging, widest at the forewing tip; forewing broad and rounded with no spots or bands above; hindwing rounded with faint dark marginal dots but no orange crescents above; fringes clean white and lightly checkered at vein ends; body blue-grey and fuzzy above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): male is brighter violet-blue with a finer, more even black border and usually less dark suffusion along the outer margins
+(most similar: Silver-studded Blue, Plebejus argus).
 ```
 
 ## References

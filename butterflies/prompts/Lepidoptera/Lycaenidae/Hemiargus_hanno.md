@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Hanno Blue, Hemiargus hanno. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny tail-less blue; underside light grey to grey-brown; forewing has a black cell-end spot and a curved row of small round black spots, each ringed white; hindwing has two dark basal spots, a large black spot near the middle of the wing, and a row of smaller white-ringed black spots outside it; outer hindwing edge has a row of faint dark crescents with only a tiny orange mark near the tornal corner; no tails; fringe white with fine dark checks; body grey with bluish hairs; antennae black and white ringed.
-Difference from the most similar species (must be shown): lacks tails and zebra-like underside striping; the underside marks are separate round black spots rather than long wavy bands
+This butterfly: Hanno Blue, Hemiargus hanno. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small tailless blue; upperside clear violet-blue to lilac-blue on all four wings; forewing triangular with a very thin black outer border and black costa; hindwing rounded with the same narrow black terminal line, no orange lunules and no tails; fringes clean white; body slender and blue-gray above with pale hairs; antennae black-and-white ringed with small dark clubs.
+Difference from the most similar species (must be shown): no hindwing tails and no dark marginal spots above; upper surface is a plainer violet-blue with much narrower borders
 (most similar: Cassius Blue, Leptotes cassius).
 ```
 
 ## References
 
 - [Giovanna Roque de Castro](https://www.inaturalist.org/photos/438074191), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/438074191/large.jpeg)
-- [Wallace Carneiro Almeida](https://www.inaturalist.org/observations/394716532), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/723655834/large.jpg)
-- [B. Phalan](https://www.inaturalist.org/observations/5805645), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/7467888/large.jpeg)
-- [Sidnei Dantas](https://www.inaturalist.org/observations/61893723), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/99096805/large.jpg)
+- [alessandradalia](https://www.inaturalist.org/observations/20348011), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/31419721/large.jpg)
+- [Dr. Guido Bohne](https://www.inaturalist.org/observations/26673645), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/41432332/large.jpg)
+- [Rafael Silva](https://www.inaturalist.org/observations/196627015), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/346107163/large.jpeg)
 
 ## Review
 

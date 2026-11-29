@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Holly Blue, Celastrina argiolus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small delicate blue with no tails; underside very pale silvery blue-white; forewing underside with a curved row of small black dots beyond the middle and a tiny black cell mark; hindwing underside with scattered small black dots, including a few near the base and a curved row near the outer half; no orange crescents and no metallic blue-green spots along the margin; fine white fringe; slim pale blue-grey body; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside is much paler and lacks the orange submarginal crescents and bold white-ringed black spots of Common Blue
+This butterfly: Holly Blue, Celastrina argiolus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue with rounded forewings and rounded tailless hindwings; upper surface uniform pale sky-blue to lilac-blue; very narrow dark grey-brown line along the outer margins, slightly broader at the forewing tip; no orange crescents, no black upperside spots, and no tails; fine white fringes on all wing edges; slender dark body dusted blue above; antennae black and white ringed with dark clubs.
+Difference from the most similar species (must be shown): plain pale blue above, with no orange marginal crescents and no black forewing cell spot
 (most similar: Common Blue, Polyommatus icarus).
 ```
 

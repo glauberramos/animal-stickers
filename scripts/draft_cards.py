@@ -54,14 +54,11 @@ tails ("a single row of six orange crescents along the hindwing edge", not "oran
 one typical adult; say which sex where they differ, and pick the one most often photographed.
 
 For each species return an object with:
-- "pose": one of {poses}. Use "open-dorsal" when the species is usually seen and identified with its wings
-  open (most swallowtails, whites, admirals, fritillaries, most skippers that bask), and "closed-lateral" when
-  it usually rests with its wings closed and the underside carries the field marks (most hairstreaks,
-  many blues, ringlets and satyrs, leafwings, owl butterflies, some skippers).
-- "draw": what to draw, including which side of the wings shows, e.g. "adult male, upperside" or
-  "adult, underside (wings closed)".
-- "marks": the key field marks of the side that is drawn, plus body and antennae, as one line of short
-  clauses separated by semicolons.
+- "pose": always "open-dorsal": every butterfly is drawn with its wings open, seen from above.
+- "draw": what to draw, e.g. "adult male, upperside".
+- "marks": the key field marks of the UPPERSIDE (wings open), plus body and antennae, as one line of short
+  clauses separated by semicolons. For species usually photographed with closed wings, still describe the
+  upperside as it really looks; never describe the underside.
 - "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
 - "difference": how it differs from that look-alike, on the side that is drawn, briefly.
 
@@ -127,9 +124,14 @@ def main():
     ap.add_argument("--top", type=int, default=500)
     ap.add_argument("--model", default="gpt-5.5")
     ap.add_argument("--batch", type=int, default=10)
+    ap.add_argument("--repose", metavar="POSE",
+                    help="draft cards again for species whose card uses another pose than POSE (corrections are dropped)")
     a = ap.parse_args()
 
     cards = json.loads(CARDS.read_text())
+    if a.repose:
+        redo = {k for k, v in cards.items() if isinstance(v, dict) and v.get("pose") != a.repose}
+        cards = {k: v for k, v in cards.items() if k not in redo}
     todo = [s for s in top_species(a.top) if s[0] not in cards]
     print(f"{len(todo)} species need cards", flush=True)
     batches = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]
@@ -151,7 +153,10 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX)
         current = json.loads(CARDS.read_text())
         for name, card in cards.items():
-            current.setdefault(name, card)
+            if a.repose and isinstance(current.get(name), dict) and current[name].get("pose") != a.repose:
+                current[name] = card
+            else:
+                current.setdefault(name, card)
         tmp = CARDS.with_suffix(".tmp")
         tmp.write_text(json.dumps(current, ensure_ascii=False, indent=1) + "\n")
         os.replace(tmp, CARDS)

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Gray Comma, Polygonia progne. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium anglewing with deeply notched, ragged wing edges; forewing apex strongly hooked and hindwing with short angular points, no true tails; underside cold gray-brown with fine bark-like dark striations; forewing has a darker brown median band and pale gray outer area; hindwing mottled gray with a darker basal half, a paler outer half, and a small thin silvery-white comma mark near the center shaped like a narrow hooked L; body gray-brown and hairy; antennae dark with pale rings and clubbed tips.
-Difference from the most similar species (must be shown): underside is grayer and less warm brown, and the silver comma mark is thinner and more L-shaped; Polygonia comma has a heavier, more curved comma on a browner underside
+This butterfly: Gray Comma, Polygonia progne. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium comma with deeply scalloped, ragged wing edges and no tails; forewing orange-brown with a dark brown basal area, three dark costal bars, a black discal spot, and several round black spots across the middle and outer half; forewing outer margin broadly dark brown with small pale orange spots near the edge; hindwing orange-brown at the base and middle but with the outer half broadly dark chocolate-brown to blackish; hindwing dark border contains a single row of small yellow-orange submarginal spots; body dark brown and hairy; antennae dark with pale-tipped clubs.
+Difference from the most similar species (must be shown): darker and grayer-looking above, with a broader dark outer half on the hindwing and smaller yellow-orange submarginal spots than Polygonia comma
 (most similar: Eastern Comma, Polygonia comma).
 ```
 

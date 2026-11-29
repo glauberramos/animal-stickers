@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Blurry-striped Longtail, Chioides catillus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: large dark longtail skipper; underside warm chocolate-brown; forewing underside with three small translucent cream spots in a slanting subapical row and two larger glassy spots near the middle; hindwing underside crossed by two broad smoky tan bands, one before the middle and one beyond the middle, both blurred and not clean white; hindwing outer margin scalloped with one very long thin tail and a shorter pointed tooth above it; head and thorax brown with pale speckling; antennae brown with hooked clubs.
-Difference from the most similar species (must be shown): hindwing bands are blurred tan rather than sharp silver-white, and the body lacks the strong green-blue sheen of Urbanus proteus
+This butterfly: Blurry-striped Longtail, Chioides catillus. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: large long-tailed skipper; dark chocolate-brown ground colour; forewing long and pointed, with three tiny translucent white apical dots, two small clear spots in the cell, and a short staggered row of pale rectangular spots across the outer middle; hindwing dark brown with one long narrow tail from each hindwing and a small pale smudge near the inner margin; no bright green or blue gloss; body stout, dark brown, with paler shoulder hairs; antennae brown with hooked clubs.
+Difference from the most similar species (must be shown): lacks the strong blue-green sheen on the body and wing bases; forewing spots are fewer and blurrier, and the hindwing tails look broader and darker
 (most similar: Long-tailed Skipper, Urbanus proteus).
 ```
 

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -30,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: large transparent amberwing with long narrow forewings and rounded hindwings; wing membranes clear honey-amber, divided into large glassy panels by thick black veins; forewing has a broad black costa, black apex, and black outer border, with two small white spots near the apical edge; hindwing has a black outer border and black vein network enclosing amber panes; no tails; abdomen long and dark with pale yellow side marks; thorax black with small white spots; antennae long, black, and clubbed.
 Difference from the most similar species (must be shown): amber panels are warmer orange-brown and the black borders are broader, especially on the forewing apex; white apical spots are fewer and smaller
 (most similar: Confusa Tigerwing, Methona confusa).
+
+Corrections (these win over anything above):
+- Glasswing: the wing membrane is transparent and colourless (the grey background shows through it), divided by black veins and three broad black bands across the forewing; black borders with small white dots; only a faint amber tint near the wing bases; not opaque orange.
 ```
 
 ## References

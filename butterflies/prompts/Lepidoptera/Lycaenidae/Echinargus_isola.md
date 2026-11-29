@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Reakirt's Blue, Echinargus isola. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small blue with rounded tail-less wings; underside pale grey to grey-white; forewing has a black discal spot and a curved row of six separate black postmedian spots, with a fine row of small dark marginal dots; hindwing has many small black spots scattered across the basal and median areas, a curved postmedian row, and a submarginal row of black dots; two tornal black dots on the hindwing are capped with orange and touched by metallic blue scales; no tails; fringe white; body pale grey-blue; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): underside has a busier scatter of small black hindwing spots and only two modest orange-capped tornal spots, not the bolder twin tornal eyespots of Ceraunus Blue
-(most similar: Ceraunus Blue, Hemiargus ceraunus).
+This butterfly: Reakirt's Blue, Echinargus isola. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small blue butterfly with rounded hindwings and no tails; upperside bright violet-blue with a smooth satin sheen; forewing triangular with a narrow black outer border and black terminal line, the apex slightly darker; hindwing with a narrow black edge and a row of five to seven small black marginal dots, the tornal dot sometimes capped by a tiny orange crescent; white fringes; blue-gray body; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): tailless and evenly violet-blue, with only small hindwing marginal dots; Leptotes marina has hindwing tails, broader brown borders, and stronger tornal eyespots
+(most similar: Marine Blue, Leptotes marina).
 ```
 
 ## References

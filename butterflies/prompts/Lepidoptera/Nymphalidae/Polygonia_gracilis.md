@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Hoary Comma, Polygonia gracilis. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: medium angular comma butterfly; underside mottled hoary grey, tan, and bark brown, not orange; forewing apex strongly hooked; hindwing deeply scalloped with a short tail-like angle; dark brown basal and outer patches broken by frosty grey scaling; small pale chevrons just inside the wing margins; middle of hindwing has a small bright silver comma mark, thick and hooked at one end; body grey-brown; antennae dark with pale rings and clubbed tips.
-Difference from the most similar species (must be shown): underside is much paler and frostier grey, with a shorter thicker silver comma; Polygonia progne is darker bark-brown with a longer thinner comma and less hoary frosting
+This butterfly: Hoary Comma, Polygonia gracilis. Draw the adult, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: medium comma butterfly with very jagged wing margins; orange ground colour; forewing has three black costal spots, a black cell spot, two black spots in the middle of the wing, and a dark brown outer border with small pale yellow-orange submarginal crescents; hindwing orange with a dark brown basal patch, two to three black discal spots, and a broad dark brown outer border containing a row of separated yellow-orange crescent spots; hindwing has short angular tails rather than threadlike tails; body dark brown and hairy; antennae dark with pale-ringed clubs.
+Difference from the most similar species (must be shown): larger and brighter orange above, with broader dark outer borders and larger separated yellow-orange crescents in the hindwing border
 (most similar: Gray Comma, Polygonia progne).
 ```
 

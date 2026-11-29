@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,19 +29,19 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Orange-tipped Pea-blue, Lacturnea lacturnus. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: tiny pea-blue with delicate rounded wings and a very short hindwing tail; underside pale grey-brown; forewing underside has a conspicuous orange wash at the apex and outer tip, a small dark discal dash, and several fine white-edged brown transverse lines; hindwing underside has narrow wavy white cross-lines, a row of small orange submarginal crescents, and two black tornal spots dusted with metallic blue-green scales; one short filament tail projects from the hindwing near the tornus; fringe white and brown checkered; body grey-white; antennae black and white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): has an orange forewing tip and only a very short tail; the look-alike has a longer tail and a zebra-striped underside without the orange apical patch
+This butterfly: Orange-tipped Pea-blue, Lacturnea lacturnus. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small pea-blue with narrow rounded wings; upperside bright violet-blue; forewing costa thin black, with a broad dark brown-black apex and outer border; forewing tip carries a distinct triangular orange patch at the apex; hindwing blue with a narrow dark border; one slender white-tipped tail and a shorter tornal tooth on each hindwing; tornal corner marked by a small black spot capped with orange; fringes white and finely checkered; body blue-grey above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): has a clear orange patch at the forewing tip; Lampides boeticus lacks an orange forewing apex and shows a plainer violet-blue upperside
 (most similar: Pea Blue, Lampides boeticus).
 ```
 
 ## References
 
 - [Firos AK](https://www.inaturalist.org/photos/6144463), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/6144463/large.jpg)
+- [Gerard Chartier](https://www.inaturalist.org/observations/60924245), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/97435499/large.jpg)
 - [Aparna Shyam](https://www.inaturalist.org/observations/338439535), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/615480620/large.jpg)
 - [Hugo Innes](https://www.inaturalist.org/observations/110079091), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/185638530/large.jpg)
-- [Pranav Chandra Bose](https://www.inaturalist.org/observations/74593019), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/121930963/large.jpeg)
 
 ## Review
 

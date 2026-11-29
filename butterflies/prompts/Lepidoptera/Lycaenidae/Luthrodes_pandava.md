@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Plains Cupid, Luthrodes pandava. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: very small cupid blue; underside light silvery grey; forewing has separate round black spots, including one discal spot, two subapical spots, and a curved postmedian row of about six black dots, each narrowly pale-ringed; hindwing has many distinct round black basal and median spots plus a curved submarginal row of black dots; tornal corner has a larger black eyespot edged with orange and metallic blue-green scales; one fine short tail on each hindwing at vein 2; fringe white with black checks at the veins; body pale grey; antennae black and white ringed with orange-tipped clubs.
-Difference from the most similar species (must be shown): underside has discrete round black spots on a silvery grey ground, not a brown net of wavy white lines
-(most similar: Lang's Short-tailed Blue, Leptotes pirithous).
+This butterfly: Plains Cupid, Luthrodes pandava. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small tailed cupid; pale lavender-blue ground colour with a silky sheen; forewing has a blackish-brown costa and a broad dark outer border, widest at the apex; hindwing has a narrower dark outer border with a row of small dark marginal dots; tornal corner has two black spots, the inner one capped by an orange crescent; one fine tail projects from each hindwing near the tornus, with a small dark tornal lobe below it; fringe white, lightly checked at the vein tips; body blue-grey above; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): paler lavender above with a neater single tail and compact orange-capped tornal spots; Chilades lajus is usually brighter blue and has a different, less sharply tailed hindwing outline
+(most similar: Lime Blue, Chilades lajus).
 ```
 
 ## References

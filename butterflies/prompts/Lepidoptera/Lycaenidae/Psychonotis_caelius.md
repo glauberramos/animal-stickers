@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Small Green Banded Blue, Psychonotis caelius. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small delicate blue, tailless, with rounded forewings and a smoothly rounded hindwing; underside pale fawn-grey; both wings crossed by a broad metallic emerald-green median band edged narrowly with dark brown, the band broken into connected rectangular patches by the veins; a second narrower green submarginal line runs close to the outer edge; hindwing has two small black tornal spots touched with green scales; fringe white and finely chequered; body pale grey-brown; antennae black and white ringed with dark clubs.
-Difference from the most similar species (must be shown): smaller, with narrower green bands and a rounded tailless hindwing; P. marginalis is larger with broader green markings
+This butterfly: Small Green Banded Blue, Psychonotis caelius. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small tailless blue with broad rounded wings; dark brown to blackish ground colour; a bright metallic green-blue band runs through the middle of each wing, broadest across the forewing cell and narrowing toward the outer edge; forewing apex and outer margin remain broadly dark; hindwing has a matching green-blue central patch with a dark costa and dark outer border; no orange marks, eyespots, or tails; fringes mostly white with dark checks at the veins; body dark above with blue-green scaling; antennae black-and-white ringed with dark clubs.
+Difference from the most similar species (must be shown): smaller, with a narrower green-blue band and broader dark margins, especially at the forewing tip
 (most similar: Psychonotis marginalis).
 ```
 
@@ -37,7 +41,7 @@ Difference from the most similar species (must be shown): smaller, with narrower
 - [Cheongweei Gan](https://www.inaturalist.org/photos/334770032), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/334770032/large.jpg)
 - [garywwilson](https://www.inaturalist.org/photos/118383844), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/118383844/large.jpg)
 - [Steve Kerr](https://www.inaturalist.org/photos/1729691), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/1729691/large.jpg)
-- [Kai Squires](https://www.inaturalist.org/observations/226305187), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/401326945/large.jpeg)
+- [Mark Clarke](https://www.inaturalist.org/observations/376754496), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/688882408/large.jpg)
 
 ## Review
 

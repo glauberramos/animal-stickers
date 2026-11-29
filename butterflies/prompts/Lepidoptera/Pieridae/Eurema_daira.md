@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,10 +29,10 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Barred Yellow, Eurema daira. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: small sulphur butterfly with rounded wings; underside pale lemon yellow to creamy yellow; forewing underside crossed by two dark reddish-brown diagonal bars, one through the cell and one beyond it; hindwing underside with matching brown bars and fine brown speckling; outer margins edged by a thin brown line; forewing apex and hindwing often dusted pinkish brown in the dry-season form; body pale yellow; antennae pinkish brown with darker clubs.
-Difference from the most similar species (must be shown): has bold reddish-brown bars across the underside of both wings; Eurema lisa is mostly plain yellow below with only small spots and no strong cross-bars
+This butterfly: Barred Yellow, Eurema daira. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: small sulphur with rounded wings; bright lemon-yellow ground colour; forewing has a broad black border along the costa, apex and outer margin, widest at the tip and narrowing toward the hind margin; a short black bar at the end of the forewing cell; hindwing yellow with a narrow black outer border and fine dark terminal line; fringes pale yellow-white; body yellow with dark upperside; antennae dark with small clubs.
+Difference from the most similar species (must be shown): has a distinct black cell-end bar on the forewing and a heavier black forewing apex; Little Yellow is plainer yellow above and usually smaller
 (most similar: Little Yellow, Eurema lisa).
 ```
 

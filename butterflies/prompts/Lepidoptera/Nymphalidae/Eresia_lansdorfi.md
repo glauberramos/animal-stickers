@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -30,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small nymphalid with rounded forewings and scalloped hindwings; dark brown to black ground colour; forewing crossed by a broad brick-orange band from the inner margin toward the costa, with a separate orange basal patch and two to four small white subapical spots in the black tip; hindwing mostly brick-orange in the centre with black veins, a black basal area, and a broad black outer border containing a row of small orange lunules; fringes narrowly black and white; slim dark body; antennae black with pale tips.
 Difference from the most similar species (must be shown): has a broad solid brick-orange central field and black forewing tip with white dots, rather than an all-over orange-and-black checkered crescent pattern
 (most similar: Eresia eunice).
+
+Corrections (these win over anything above):
+- Black wings with a red-orange patch at the base of each wing, and a bold pale yellow to cream band crossing the forewing beyond the middle; white dots near the forewing tip; it mimics a Heliconius longwing.
 ```
 
 ## References

@@ -9,10 +9,14 @@ WINGS: draw all four wings complete, at their true shape for this species, with 
 hindwing tails, lobes or scalloped edges. The canvas has room on purpose: never crop,
 shorten or fold the wings, tails or antennae to make them fit.
 
-Image 1: reference photos of this species (several may be combined). Use them only
-to check the wing pattern and colours (upperside and underside), wing shape, tails,
-body and antennae; pose and angle follow the written rules, don't copy the photos;
-don't draw flowers, leaves, fingers, pins, labels or text from the photos.
+Image 1: reference photos of this species (several may be combined). They are the
+authority on how this butterfly looks: copy the upperside wing pattern and colours from
+the photos that show the wings open, faithfully (ground colour, every band, spot,
+eyespot and border, wing shape and tails). Where the written description below
+disagrees with the photos, follow the photos. If a photo shows only the closed wings,
+use it for body, antennae and wing shape, not for the upperside pattern. Pose and
+angle follow the written rules, don't copy the photos; don't draw flowers, leaves,
+fingers, pins, labels or text from the photos.
 
 1536x1024 landscape canvas. Draw only one butterfly, complete and centred, with space all
 around; wing tips, hindwing tails and antenna tips inside the frame. The whole
@@ -25,11 +29,11 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Lesser Grass Blue, Zizina otis. Draw the adult, underside (wings closed).
-Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
-Key points: very small blue with rounded wings and no tails; underside pale grey-brown; forewing underside with a dark cell spot and a curved postdiscal row of five to six small black spots ringed white; hindwing underside crowded with small black white-ringed spots, including basal spots and an uneven postdiscal row; narrow row of brown submarginal crescents and tiny black marginal dots on the hindwing; white wing fringe; body grey and hairy; antennae black-and-white ringed with dark clubs.
-Difference from the most similar species (must be shown): larger, with a fuller row of stronger black spots on the forewing underside and more obvious brown submarginal crescents on the hindwing
-(most similar: Tiny Grass Blue, Zizula hylax).
+This butterfly: Lesser Grass Blue, Zizina otis. Draw the adult male, upperside.
+Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+Key points: very small grass blue with short rounded forewings and rounded tailless hindwings; upperside pale violet-blue to lilac-blue; narrow dark brown border on the forewing outer edge and a thinner dark line on the hindwing; no orange crescents, no tails, and usually no visible upperside spots; delicate white fringes; slim dark body dusted blue; antennae black and white ringed with orange-brown club tips.
+Difference from the most similar species (must be shown): paler violet-blue above with narrower dark borders, not broadly dusky brown on the wing edges
+(most similar: Dark Grass Blue, Zizeeria karsandra).
 ```
 
 ## References
