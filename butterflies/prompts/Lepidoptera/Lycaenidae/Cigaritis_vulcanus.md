@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Silverline, Cigaritis vulcanus. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Common Silverline, Cigaritis vulcanus. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: small tailed lycaenid with rounded wings; dark chocolate-brown ground colour with a slight violet gloss; forewing has one broad oval orange-red patch in the centre, not reaching the base, costa, or outer margin; hindwing has an orange-red patch mainly on the lower inner half and tornal area, with a wide dark brown outer border; tornus has two black spots set in orange-red; hindwing bears two fine tails, the lower tail longer; fringes white and checkered; body dark brown with reddish-brown hairs; antennae black-and-white ringed with dark clubs.
 Difference from the most similar species (must be shown): forewing orange is a shorter rounded central patch rather than a long band; hindwing dark border is broader and the orange is less extensive
 (most similar: Long-banded Silverline, Cigaritis lohita).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: pale cream wings crossed by many orange-brown bands edged with silver lines; an orange patch with black spots near the two thin hindwing tails.
 ```
 
 ## References

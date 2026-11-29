@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium biblidine with rounded forewings and scalloped hindwings; upperside vivid mandarin orange; forewing has a broad dark brown to black outer border, black costa, and a black apical patch containing three small white subapical spots; orange forewing field has a short dark bar at the end of the cell; hindwing mostly orange with a broad dark brown outer border and a dark brown inner margin; a row of small pale orange crescents sits just inside the hindwing border; body dark brown above; antennae dark with small clubs.
 Difference from the most similar species (must be shown): forewing apex is blackish with distinct small white spots, and the orange field is bordered by broader dark margins; Temenis laothoe is cleaner orange with a more open, less blackened apex
 (most similar: Orange Banner, Temenis laothoe).
+
+Corrections (these win over anything above):
+- As in the reference photos: upperside dark brown to black with a broad orange band crossing the middle of the forewing and a broad orange patch on the hindwing; not mostly orange.
 ```
 
 ## References

@@ -29,14 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Branded Imperial, Eooxylides tharis. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Branded Imperial, Eooxylides tharis. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: small imperial lycaenid with angular forewings and tailed hindwings; upperside bright shining sky blue; forewing costa and outer margin broadly dark brown to black; a distinct oval black scent brand sits in the middle of each forewing just below the cell; hindwing mostly blue with a narrow black outer border; hindwing tornus has a black eyespot capped with orange scaling; two fine hindwing tails, one long and one shorter, dark with pale tips; body blue above with dark head and thorax; antennae black and white ringed with clubbed tips.
 Difference from the most similar species (must be shown): male shows a clear black oval brand on the forewing upperside and a brighter blue ground colour
 (most similar: Eooxylides meduana).
 
 Corrections (these win over anything above):
-- Not blue: draw the wings closed (underside) as in the reference photos: forewing and front of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae.
+- Underside as in the reference photos: forewing and front half of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae.
 ```
 
 ## References

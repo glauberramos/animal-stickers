@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium nymphalid with rounded hindwings and slightly pointed forewing tips; warm tawny orange ground colour; forewing has a dark brown costa and blackish apical corner with three small white spots near the tip and one white spot below them; black wavy lines and short black bars cross the orange forewing; hindwing orange with a broad dark brown outer border, a row of six dark submarginal crescents and pale orange lunules along the edge; wing edges scalloped; no tails; body brown-orange; antennae dark with pale-tipped clubs.
 Difference from the most similar species (must be shown): forewing apex shows clearer white spots and the upperside is brighter tawny orange with a more even dark hindwing border
 (most similar: Bordered Rustic, Cupha prosope).
+
+Corrections (these win over anything above):
+- As in the reference photos: orange-tawny upperside with a broad pale yellow to cream band crossing the middle of the forewing, a dark brown forewing tip and outer border, and a row of small dark spots on the hindwing.
 ```
 
 ## References

@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Palm King, Amathusia phidippus. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Palm King, Amathusia phidippus. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: very large palm butterfly with heavy body and broad wings; forewing long triangular with a blunt slightly hooked apex; hindwing broad, rounded and scalloped, without tails; upperside rich dark chocolate-brown; each forewing crossed by one broad tawny-orange diagonal band from the leading edge beyond the cell to the inner margin near the tornus, the band divided by dark veins; forewing apex and outer border remain dark; hindwing mostly plain dark brown with a subdued violet-brown sheen and a narrow darker outer edge; no large eyespots visible above; body thick and brown; antennae short and dark.
 Difference from the most similar species (must be shown): lacks metallic blue patches and hindwing tails; shows a single tawny oblique forewing band with plain rounded dark hindwings
 (most similar: Amathuxidia amythaon).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: pale brown to buff wings crossed by many fine darker brown parallel lines, with two eyespots on the hindwing near the edge.
 ```
 
 ## References

@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: very small metalmark with rounded wings held flat; dark chocolate-brown to black ground colour; forewing with a narrow orange-red band across the middle from the leading edge toward the inner edge, plus two tiny white spots near the tip; hindwing with a matching orange-red central patch and a row of minute pale metallic specks just inside the outer margin; outer margins thinly black and slightly scalloped; body slim and dark with a few pale rings; antennae black-and-white ringed with clubbed tips.
 Difference from the most similar species (must be shown): smaller and darker, with a narrow red-orange band and only tiny white apical spots; Riodina lysippus shows larger pale patches and a broader, more conspicuous forewing band
 (most similar: Riodina lysippus).
+
+Corrections (these win over anything above):
+- As in the reference photos: dark brown wings crossed by a narrow pale yellow band on each wing, the band edged with a thin red line; the bands are yellow, not orange.
 ```
 
 ## References

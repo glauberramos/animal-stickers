@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: large robust nymphalid; upperside velvety black with metallic blue frosting over the basal half, strongest on the hindwings; each forewing has one broad orange-yellow diagonal band running from the middle of the costa across the outer cell to the inner margin before the tornus, divided by black veins; each hindwing has a broad orange-yellow transverse band across the middle from the inner margin almost to the costa, leaving a black base and a wide black outer border; wing edges slightly scalloped; body black with a bluish sheen; antennae black with clubbed tips.
 Difference from the most similar species (must be shown): has blue-frosted basal scaling and a broader continuous orange band on the hindwing; Catonephele acontius is plainer black with more separated orange patches
 (most similar: Catonephele acontius).
+
+Corrections (these win over anything above):
+- Male as in the reference photos: velvety black wings; one large rounded orange patch in the middle of each forewing and one orange patch in the middle of each hindwing (six orange patches visible in total when open), with a faint blue sheen near the wing bases; no orange band along the forewing tip.
 ```
 
 ## References

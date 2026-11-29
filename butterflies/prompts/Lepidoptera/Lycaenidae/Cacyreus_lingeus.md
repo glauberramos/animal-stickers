@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Bush Bronze, Cacyreus lingeus. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Bush Bronze, Cacyreus lingeus. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: small bronze hairstreak; upperside warm dark brown with a coppery bronze sheen; basal half of both wings dusted with violet-blue scales, strongest on the hindwing; forewing has a plain dark outer border and no white spots; hindwing outer edge scalloped, with one slender tail and a shorter tooth beside it on each side; tornal area has two small black spots, the inner one lightly edged with orange; fringes pale brown and checkered; body dark brown and hairy; antennae black-and-white ringed with dark clubs.
 Difference from the most similar species (must be shown): upperside is more bronze-brown with a smaller violet-blue basal wash and clearer paired tornal spots; Cacyreus marshalli tends to look greyer brown above with a more diffuse purplish sheen
 (most similar: Geranium Bronze, Cacyreus marshalli).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: white wings boldly marbled and banded with dark brown and grey; a small orange-ringed black spot near the short hindwing tail.
 ```
 
 ## References

@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Large Marble, Euchloe ausonides. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Large Marble, Euchloe ausonides. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium white pierid; creamy white ground colour; forewing with one narrow black comma-shaped discal bar near the cell end, black scaling along the costa, and a black checkered apical patch made of dark triangular wedges around several white subapical spots; hindwing white with grey-green marbling showing through as dark olive-grey patches along the veins and outer half; margins lightly scalloped; body grey with white hairs; antennae black-and-white ringed with dark clubs.
 Difference from the most similar species (must be shown): larger, with a stronger black checkered forewing apex and a more obvious dark discal bar on the upperside
 (most similar: Euchloe olympia).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: hindwing white heavily marbled with yellowish-green to olive patches; forewing white with a small black bar and a greenish-marbled tip.
 ```
 
 ## References

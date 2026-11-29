@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small yellow pierid with rounded wings; bright lemon-yellow ground colour; forewing has a broad black apical patch covering the tip and outer edge, tapering down the termen, plus a short dark bar at the end of the forewing cell; basal half of forewing clean yellow; hindwing yellow with a narrow dark outer border, darkest at the apex and fading toward the tornus; fringes pale yellow to white; body yellowish with dark upper thorax; antennae dark with pale clubs.
 Difference from the most similar species (must be shown): forewing shows a distinct dark cell-end bar and a cleaner yellow field, not the broader orange-and-black barred pattern of Eurema daira
 (most similar: Barred Yellow, Eurema daira).
+
+Corrections (these win over anything above):
+- Hindwing pure white, not yellow; only the forewing is yellow, with a broad black bar along its inner (trailing) edge and a black tip.
 ```
 
 ## References

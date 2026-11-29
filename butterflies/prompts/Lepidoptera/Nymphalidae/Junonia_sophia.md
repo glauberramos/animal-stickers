@@ -37,6 +37,7 @@ Difference from the most similar species (must be shown): smaller, with much sma
 
 Corrections (these win over anything above):
 - As in the reference photos: dark brown wings with a broad white to cream band across the middle of both wings, orange-red bands near the wing bases, and a row of small orange marks near the outer edge; not an all-orange pansy.
+- Little Pansy as in the reference photos: dark brown wings with a broad pale cream to white band crossing the middle of both wings, a narrow orange-red zone at the wing bases, and a row of small dark eyespots near the outer edges; mostly brown and cream, with only a little orange.
 ```
 
 ## References

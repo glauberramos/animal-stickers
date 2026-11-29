@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium-large gliding butterfly with long forewings and rounded hindwings; ground colour black to very dark brown; forewing with a broad white band made of large rectangular spots crossing the middle from the leading edge to the inner margin, plus three small white subapical spots near the tip; hindwing with a broad continuous white median band from costa to inner margin, a dark outer border, and a fine row of small pale marginal dots; wing margins slightly scalloped; body black above with pale side streaks; antennae black with small clubs.
 Difference from the most similar species (must be shown): white band is broader and more continuous across both wings, with fewer thin separated stripes; overall wing shape is larger and more aeroplane-like
 (most similar: Common Sailer, Neptis hylas).
+
+Corrections (these win over anything above):
+- As in the reference photos: dark brown upperside with three cream to pale yellow bands, the classic sailer pattern (a broad pale band across the middle of the forewing, a streak below it, and two narrow pale bands across the hindwing); the bands cream-yellow, not bright white.
 ```
 
 ## References

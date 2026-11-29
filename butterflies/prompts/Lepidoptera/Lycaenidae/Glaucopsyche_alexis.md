@@ -38,10 +38,10 @@ Difference from the most similar species (must be shown): lacks the orange margi
 
 ## References
 
-- [Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)](https://commons.wikimedia.org/wiki/File:Bolboreta_Mandaio_(Galicia)_07-05-2006_1.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg/500px-Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg)
-- [Peter Mühleck](https://commons.wikimedia.org/wiki/File:Alexis-Bl%C3%A4uling_(Glaucopsyche_alexis)_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_(cropped).jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg/1280px-Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Zeynel Cebeci](https://commons.wikimedia.org/wiki/File:Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg/1280px-Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Thomas Shahan](https://commons.wikimedia.org/wiki/File:Butterfly_atop_Vesuvius_(5948972279).jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Butterfly_atop_Vesuvius_%285948972279%29.jpg/1280px-Butterfly_atop_Vesuvius_%285948972279%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [xulescu_g](https://www.inaturalist.org/photos/75382952), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/75382952/large.jpg)
+- [Kostas Zontanos](https://www.inaturalist.org/photos/12047803), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/12047803/large.jpg)
+- [Roman](https://www.inaturalist.org/observations/23003125), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/35659935/large.jpg)
+- [Liubov Ilminska](https://www.inaturalist.org/observations/287395217), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/516729225/large.jpg)
 
 ## Review
 

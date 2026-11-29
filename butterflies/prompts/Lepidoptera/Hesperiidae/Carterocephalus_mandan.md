@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small stout skipper with short triangular forewings and rounded hindwings; rich tawny-orange ground colour; forewing has a dark brown costa, apex, outer border, dark veins, and a short dark dash in the cell, but the central orange area is broad and mostly connected; hindwing mostly tawny-orange with a dusky brown basal cloud and a broad dark brown outer border; no white spots and no transparent spots; fringes lightly checkered brown and tan; body furry brown with orange hairs; antennae short with dark hooked clubs.
 Difference from the most similar species (must be shown): orange areas are larger and fused into broad fields; not a dark wing broken into many separate yellow-orange checkerboard spots
 (most similar: Chequered Skipper, Carterocephalus palaemon).
+
+Corrections (these win over anything above):
+- As in the reference photos: dark brown upperside checkered with many squarish orange spots on both wings (a chequered skipper), not plain orange.
 ```
 
 ## References

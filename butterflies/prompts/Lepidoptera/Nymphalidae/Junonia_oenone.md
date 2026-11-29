@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium pansy with broad rounded wings; forewing dark brown to black with a large violet-blue patch over the basal and inner half, a warm orange-red diagonal band across the outer half, two small white subapical spots near the tip, and small black eyespots ringed orange; hindwing mostly iridescent violet-blue with a broad black outer border, two black eyespots ringed orange in the outer half, and a thin pale fringe; body dark brown with blue sheen; antennae black with pale tips.
 Difference from the most similar species (must be shown): forewing has a conspicuous orange-red diagonal band and a large blue inner patch; Junonia orithya male has a stronger white subapical band and a darker, plainer forewing
 (most similar: Blue Pansy, Junonia orithya).
+
+Corrections (these win over anything above):
+- As in the reference photos: velvety black upperside; a single bright blue spot on each hindwing; white spots and a white band across the forewing tip area; no large blue or purple areas on the forewing and no orange bar.
 ```
 
 ## References

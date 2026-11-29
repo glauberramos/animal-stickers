@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Tongeia filicaudis, Tongeia filicaudis. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Tongeia filicaudis, Tongeia filicaudis. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: very small lycaenid with rounded forewings and delicate tailed hindwings; dull violet-blue basal area on each wing over a dark brown ground; forewing with a broad dark brown outer half, dark costa, and dark apex, without pale spots; hindwing mostly dark brown with violet-blue at the base and inner half, a fine dark marginal line, and one extremely long threadlike tail at vein CuA2; a short dark tooth at the tornus; fringes narrow white with dark checks; body dark gray with bluish hairs; antennae black-and-white ringed with small orange-tipped clubs.
 Difference from the most similar species (must be shown): has a much longer, hairlike hindwing tail and a darker, more restricted violet-blue upperside
 (most similar: Tongeia fischeri).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: pale grey-white wings with many black spots, a row of orange marks near the hindwing edge, and a thin white-tipped tail.
 ```
 
 ## References

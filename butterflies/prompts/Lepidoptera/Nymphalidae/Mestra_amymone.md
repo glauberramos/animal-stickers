@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium-sized nymphalid with rounded forewings and scalloped hindwings; forewing warm tawny orange over most of the wing, with a dark brown to black apex and outer border; forewing apex has three small white subapical spots; a short dark bar crosses the forewing cell and a few small dark spots sit beyond it; hindwing mostly creamy white to very pale yellow, with a broad orange band along the outer half and a thin dark brown outer edge; hindwing has a row of small dark marginal dots in the orange band; body slim and brown above; antennae dark with pale-tipped clubs.
 Difference from the most similar species (must be shown): hindwing is mostly pale creamy white with a simple orange outer band, not orange-brown and checkered with many black crescent bands
 (most similar: Texan Crescent, Anthanassa texana).
+
+Corrections (these win over anything above):
+- As in the reference photos: upperside pale grey-white to cream on both wings, with a broad orange to apricot band along the outer edge of the hindwing and a few dark spots near the forewing tip; the forewing is not orange.
 ```
 
 ## References

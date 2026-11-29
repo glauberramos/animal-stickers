@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium daggerwing with angular wings and a long pointed tail on each hindwing plus a shorter tornal point; ground colour bright orange; forewing has a black costa, black apex, and five or six narrow black transverse bands crossing from the costa toward the inner margin, with the outer bands broken into dark bars between veins; hindwing orange with four narrow black bands crossing the wing, a black outer border, and small pale orange spots inside the border; tails black-edged and sharply dagger-like; body dark brown above with orange hairs; antennae black with small clubs.
 Difference from the most similar species (must be shown): has many narrow black bands across both wings; Marpesia petreus is more uniform ruddy orange with fewer, broader dark markings
 (most similar: Ruddy Daggerwing, Marpesia petreus).
+
+Corrections (these win over anything above):
+- Upperside dark chocolate-brown crossed by three or four narrow paler tawny stripes running parallel across both wings; small white spots near the forewing tip; one long thin tail on each hindwing; not bright orange.
 ```
 
 ## References

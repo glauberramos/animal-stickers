@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: very tiny sulphur with narrow pointed forewings and rounded hindwings; bright lemon-yellow ground colour with a slight orange flush near the forewing base; forewing has a dark gray-black leading edge and a broad black apical patch wrapping around the pointed tip, with two small yellow spots inside the black near the outer edge; hindwing yellow with a narrow black outer border and dark dusting at the base; fringes pale; body slender and yellow-gray; antennae dark with pale clubs.
 Difference from the most similar species (must be shown): much smaller, with a sharper pointed forewing and a more solid black apical patch instead of broader rounded yellow wings with lighter black edging
 (most similar: Pyrisitia lisa).
+
+Corrections (these win over anything above):
+- Lemon-yellow upperside with a black forewing tip, a broad black bar along the trailing (inner) edge of the forewing, and black along the front edge of the hindwing, as in the reference photos.
 ```
 
 ## References

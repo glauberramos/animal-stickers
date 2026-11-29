@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Double-banded Judy, Abisara bifasciata. Draw the adult, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Double-banded Judy, Abisara bifasciata. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: small riodinid with broad rounded forewings and scalloped hindwings; dark chocolate-brown ground colour; each forewing crossed by two narrow pale buff-white bands, one across the middle of the wing and one just outside it, both slanting from the costa toward the inner margin; forewing outer border plain dark brown; hindwing dark brown with a reddish-orange tornal patch containing two small black spots; hindwing edge wavy with two short fine tails near the tornus; body dark brown and stout; antennae black-and-white ringed with clubbed tips.
 Difference from the most similar species (must be shown): has two distinct pale bands across the forewing above; Abisara echerius is plainer dark above and lacks the clear double forewing bands
 (most similar: Plum Judy, Abisara echerius).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: orange-tawny wings crossed by two pale cream bands, with black spots near the hindwing lobe.
 ```
 
 ## References

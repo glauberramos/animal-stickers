@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium longwing with long narrow rounded forewings; forewing black on the outer half and along the costa, with an orange basal half crossed by black veins; a broad oblique lemon-yellow band of three connected spots crosses the outer forewing, with two smaller yellow spots nearer the apex; hindwing bright orange with black veins, a black scalloped band just inside the outer edge, and a broad black outer border; wing margins rounded and tail-less; body slender black with yellowish side stripes; antennae long, thin, and black.
 Difference from the most similar species (must be shown): forewing outer half is mostly black with a separate oblique yellow band, while Eueides isabella is more continuously orange with heavier black striping and less isolated yellow patching
 (most similar: Isabella's Longwing, Eueides isabella).
+
+Corrections (these win over anything above):
+- As in the reference photos: bright orange wings with a narrow black border and a thin black forewing tip; no yellow spots; slender long forewings.
 ```
 
 ## References

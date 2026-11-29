@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Forest Pierrot, Taraka hamada. Draw the adult, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Forest Pierrot, Taraka hamada. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: tiny tailless pierrot with rounded wings; forewing sooty black-brown with a large oval white patch in the middle of the wing and three small white subapical dots; hindwing mostly white through the basal and median area with a broad dark brown outer border and dark vein ends; margins rounded, without tails or tornal lobes; no orange tornal spot; fringes white with dark checks; body blackish brown with pale hairs; antennae black-and-white ringed with dark clubs.
 Difference from the most similar species (must be shown): lacks the hindwing tail and orange-and-black tornal eyespot; upperside is simpler, with a bold white patch and rounded tailless hindwing
 (most similar: Common Pierrot, Castalius rosimon).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: white wings covered with many small round black spots, and a black-and-white chequered fringe.
 ```
 
 ## References

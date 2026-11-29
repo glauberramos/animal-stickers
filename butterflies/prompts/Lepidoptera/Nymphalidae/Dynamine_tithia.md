@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small nymphalid with short rounded hindwings and pointed forewing tips; upperside dark chocolate-brown to black; forewing has a shining blue-green basal field filling the inner half and ending in a scalloped edge before the dark outer half, plus two tiny white subapical dots near the tip; hindwing has a broad metallic blue-green central patch from the base to beyond the middle, enclosed by a wide black-brown costa and outer border; outer margins smooth, without tails; body dark with blue-green hairs on thorax; antennae black with small clubs.
 Difference from the most similar species (must be shown): blue-green area is broader and more solid, with only two tiny forewing apical dots instead of larger white bands or patches
 (most similar: Four-spotted Sailor, Dynamine postverta).
+
+Corrections (these win over anything above):
+- As in the reference photos: male upperside with a deep blue-green iridescent sheen over most of both wings and a dark brown to black forewing tip with a few small white spots; the blue covers the wings more fully and has a green tint.
 ```
 
 ## References

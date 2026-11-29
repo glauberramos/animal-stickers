@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Scarlet Jezebel, Delias argenthona. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Scarlet Jezebel, Delias argenthona. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium white jezebel with rounded wings; forewing clean white with a black costa, black apical triangle, and black outer border; black forewing tip contains a curved row of four to five white subapical spots; hindwing white with a broad black outer border enclosing a row of scarlet-red to orange-red wedge-shaped spots along the termen; inner edge of the hindwing border scalloped against the white centre; body black above with pale hairs on the thorax; antennae black.
 Difference from the most similar species (must be shown): has scarlet-red spots in the black hindwing border above; Delias nigrina lacks the strong red hindwing row and appears more simply black-and-white above
 (most similar: Black Jezebel, Delias nigrina).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing white and black; hindwing bright yellow at the base with a broad black border holding a row of large red spots.
 ```
 
 ## References

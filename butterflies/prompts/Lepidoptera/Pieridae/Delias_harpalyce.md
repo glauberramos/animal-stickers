@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Imperial Jezebel, Delias harpalyce. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Imperial Jezebel, Delias harpalyce. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium white jezebel with rounded pierid wings; upperside predominantly white; forewing white from base through the cell with black costa, black apical cap, and a black outer border, the border cut by several small white subapical spots; black vein-streaks extend inward from the outer border but do not fill the whole wing; hindwing white with a neat black outer border that is shallowly scalloped inward between the veins; no tails; thorax black with white hairs, abdomen pale with dark top line; antennae black with pale tips.
 Difference from the most similar species (must be shown): much whiter above, with a smaller black apical area and narrower black hindwing border; Delias nigrina has a sooty-black forewing with only a white central patch
 (most similar: Black Jezebel, Delias nigrina).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing black with a row of yellow-white spots near the tip; hindwing black with a broad red band across the middle and yellow at the base.
 ```
 
 ## References

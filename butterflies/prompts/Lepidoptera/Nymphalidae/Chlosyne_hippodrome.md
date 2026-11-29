@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small to medium checkerspot with rounded wings; black-brown ground colour; forewing has a large simple orange patch filling the basal and middle area, cut by black veins, with a curved row of small cream-white spots near the black apex; outer forewing border black with tiny pale marginal dots; hindwing black-brown with a broad orange median band made of rectangular blocks and a single row of small orange crescents along the outer edge; wing fringes checkered pale and dark; body blackish with orange-brown hairs; antennae black with pale-ringed clubs.
 Difference from the most similar species (must be shown): dorsal pattern is simpler, with one broad orange hindwing band and fewer cream checks; Bordered Patch has more numerous pale and orange spots in several rows
 (most similar: Bordered Patch, Chlosyne lacinia).
+
+Corrections (these win over anything above):
+- As in the reference photos: black upperside with a row of small white spots near the forewing tip and a short creamy-white band across the hindwing; no broad orange bands.
 ```
 
 ## References

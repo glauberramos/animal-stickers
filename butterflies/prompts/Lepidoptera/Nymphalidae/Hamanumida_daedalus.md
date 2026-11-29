@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium-sized nymphalid with rounded, slightly scalloped wings; warm tawny orange-brown ground colour; every wing covered with many evenly spaced round white spots, each spot encircled by a black ring, giving a guineafowl pattern; forewing has three loose rows of these black-ringed white spots plus smaller spots in the cell; hindwing has four curved rows of black-ringed white spots from base to outer edge; outer margins dark brown with pale scalloped fringe; slender brown body with pale speckling; antennae dark with small clubs.
 Difference from the most similar species (must be shown): covered evenly with many small black-ringed white spots, not broad orange-red patches or a few large eyespots
 (most similar: Gaudy Commodore, Precis octavia).
+
+Corrections (these win over anything above):
+- As in the reference photos: the ground colour is cool slate grey to grey-brown, not warm tan; covered evenly with many small white dots each ringed in black, in rows across both wings.
 ```
 
 ## References

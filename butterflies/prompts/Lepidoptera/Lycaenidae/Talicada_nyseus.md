@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Red Pierrot, Talicada nyseus. Draw the adult, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Red Pierrot, Talicada nyseus. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: very small rounded pierrot; forewing dark brown to black with a large crimson-red to orange triangular patch filling the basal half along the inner margin, leaving the apex and outer edge black; hindwing mostly crimson-red to orange with a broad black costal and outer border; outer edge carries a neat row of small black marginal dots set in the red area just inside the black rim; wings rounded and tailless; fringes white with dark checks; body blackish-brown above; antennae black with pale rings and dark clubs.
 Difference from the most similar species (must be shown): upperside has extensive crimson-red on both wings, especially the hindwing; Castalius rosimon is chiefly white and black above with no large red hindwing field
 (most similar: Common Pierrot, Castalius rosimon).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: white wings with bold black spots, and a broad orange-red band along the outer edge of the hindwing; black-and-white banded antennae.
 ```
 
 ## References

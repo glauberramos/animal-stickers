@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: large spread-wing skipper; dark chocolate-brown wings; forewing long and pointed with a curved row of three tiny translucent white subapical spots and two or three larger glassy white spots in the middle; hindwing dark brown with two very long, narrow tails projecting from each hindwing; basal half of wings and thorax washed with iridescent blue-green; abdomen stout and dark with bluish green hairs; antennae dark with pale rings and strongly hooked clubs.
 Difference from the most similar species (must be shown): tails are much longer and thinner; upperside has a stronger blue-green basal sheen and larger glassy forewing spots
 (most similar: Urbanus dorantes).
+
+Corrections (these win over anything above):
+- Upperside: brown wings with the bases of both wings and the body shining iridescent blue-green; a band of square translucent white spots across the forewing; long brown hindwing tails.
 ```
 
 ## References

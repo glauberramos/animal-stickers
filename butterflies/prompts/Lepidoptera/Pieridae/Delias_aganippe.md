@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Red-spotted Jezebel, Delias aganippe. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Red-spotted Jezebel, Delias aganippe. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium-large pierid with broad rounded wings; clean white ground colour; forewing with black costa, black triangular apex, and a black outer border that is widest at the tip; outer forewing veins edged black, making short black fingers into the white area; hindwing white with a broad black outer border divided by black vein ends; a single row of about seven round crimson-red spots set inside the black hindwing border; no tails; black thorax with pale hairs, slim dark abdomen; antennae black with small clubs.
 Difference from the most similar species (must be shown): red on the upperside is a row of separate round hindwing spots, not a large scarlet patch or extensive red-and-yellow pattern
 (most similar: Scarlet Jezebel, Delias argenthona).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing black with white spots and a white patch; hindwing pale yellow with black veins, a black border, and a row of bright red spots near the outer edge.
 ```
 
 ## References

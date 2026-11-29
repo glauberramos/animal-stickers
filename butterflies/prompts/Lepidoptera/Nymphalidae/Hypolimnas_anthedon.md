@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium-large diadem with rounded wings; velvety black-brown ground colour; forewing with a broad oblique white band running from the leading edge near the middle to the lower outer wing, plus two or three small white spots near the apex; hindwing with a broad white median band across the centre and a row of small white submarginal dots inside the dark border; outer margins dark and slightly scalloped; body black-brown with a few pale dots on the thorax; antennae black with pale-tipped clubs.
 Difference from the most similar species (must be shown): has plain white bands across both wings and lacks the male bolina's large blue-violet iridescent patches
 (most similar: Great Eggfly, Hypolimnas bolina).
+
+Corrections (these win over anything above):
+- As in the reference photos: black-brown upperside with a large white patch on the hindwing and a white band of large spots crossing the forewing, plus rows of small white dots near the edges; the hindwing patch is white, edged softly, and the forewing has a clear diagonal white band.
 ```
 
 ## References

@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium-large brush-foot with broad angular forewings and scalloped hindwings; deep chocolate-brown to blackish ground colour; each forewing has a wide oblique pale bluish-white band crossing from the leading edge near the tip to the inner margin, narrowing toward the lower edge; forewing apex and outer margin remain dark brown; each hindwing has a broad pale blue-grey median band across the centre, bordered by dark brown at the base and by a wide dark outer border; outer hindwing border contains a faint row of darker submarginal chevrons; body dark brown; antennae black with pale-tipped clubs.
 Difference from the most similar species (must be shown): the pale bands are cleaner bluish white and broader, especially on the hindwing, while Tanaecia lepidea is greyer and more evenly brown with less sharply contrasting bands
 (most similar: Grey Count, Tanaecia lepidea).
+
+Corrections (these win over anything above):
+- As in the reference photos: warm orange-brown to tawny upperside with fine darker brown wavy lines and V-marks across both wings, and a narrow pale blue to whitish border along the outer edge of the hindwing; no broad white or blue bands across the wings.
 ```
 
 ## References

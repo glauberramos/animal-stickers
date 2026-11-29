@@ -1513,11 +1513,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_icarus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -1605,11 +1608,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Epargyreus_clarus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -2245,11 +2251,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_c-album.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -2361,11 +2370,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Pieris_napi.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -3073,11 +3085,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Everes_comyntas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -3596,11 +3611,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Colias_eurytheme.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -3713,11 +3731,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Gonepteryx_rhamni.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -3996,11 +4017,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_interrogationis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -4428,11 +4452,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Phoebis_sennae.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -4545,11 +4572,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_argiolus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -5193,11 +5223,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Libytheana_carinenta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -5489,11 +5522,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Polites_peckius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -5910,11 +5946,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Zizina_otis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -6000,11 +6039,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_comma.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -6355,11 +6397,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Colias_crocea.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -7399,18 +7444,21 @@
     "marks": "very tiny sulphur with narrow pointed forewings and rounded hindwings; bright lemon-yellow ground colour with a slight orange flush near the forewing base; forewing has a dark gray-black leading edge and a broad black apical patch wrapping around the pointed tip, with two small yellow spots inside the black near the outer edge; hindwing yellow with a narrow black outer border and dark dusting at the base; fringes pale; body slender and yellow-gray; antennae dark with pale clubs",
     "similar": "Pyrisitia lisa",
     "difference": "much smaller, with a sharper pointed forewing and a more solid black apical patch instead of broader rounded yellow wings with lighter black edging",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Lemon-yellow upperside with a black forewing tip, a broad black bar along the trailing (inner) edge of the forewing, and black along the front edge of the hindwing, as in the reference photos."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Nathalis_iole.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -7684,11 +7732,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Hemiargus_ceraunus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -7902,45 +7953,48 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Lampides_boeticus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Open_wing_Mud_puddle_activity_of_Lampides_boeticus_(Linnaeus,_1767)_%E2%80%93_Pea_Blue_(Male)_WLB_DSC_7797.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg/1280px-Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Sandipoutsider",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Sandipoutsider, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/94496622",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/94496622/large.jpg",
+       "author": "Mike Kerry",
+       "license": "CC BY",
+       "attribution": "(c) Mike Kerry, some rights reserved (CC BY), uploaded by Mike Kerry"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Lampides_boeticus_2011-11-03.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Lampides_boeticus_2011-11-03.jpg/960px-Lampides_boeticus_2011-11-03.jpg",
-       "author": "Alpsdake",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Alpsdake, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/265109778",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/476135618/large.jpg",
+       "author": "Arkie V",
+       "license": "CC BY",
+       "attribution": "(c) Arkie V, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Close_wing_nectaring_position_of_Lampides_boeticus_(Linnaeus,_1767)_-_Pea_Blue.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg/1280px-Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "B Savit",
-       "license": "CC BY-SA 4.0",
-       "attribution": "B Savit, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/231014511",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/410246395/large.jpg",
+       "author": "SteveM4560",
+       "license": "CC BY",
+       "attribution": "(c) SteveM4560, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Lampides_boeticus_-_Lampides_01-1.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lampides_boeticus_-_Lampides_01-1.jpg/1280px-Lampides_boeticus_-_Lampides_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Zeynel Cebeci",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/244134013",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/435443924/large.jpeg",
+       "author": "Patrick Le Mao",
+       "license": "CC0",
+       "attribution": "no rights reserved"
       }
      ]
     },
@@ -8080,18 +8134,21 @@
     "marks": "large spread-wing skipper; dark chocolate-brown wings; forewing long and pointed with a curved row of three tiny translucent white subapical spots and two or three larger glassy white spots in the middle; hindwing dark brown with two very long, narrow tails projecting from each hindwing; basal half of wings and thorax washed with iridescent blue-green; abdomen stout and dark with bluish green hairs; antennae dark with pale rings and strongly hooked clubs",
     "similar": "Urbanus dorantes",
     "difference": "tails are much longer and thinner; upperside has a stronger blue-green basal sheen and larger glassy forewing spots",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Upperside: brown wings with the bases of both wings and the body shining iridescent blue-green; a band of square translucent white spots across the forewing; long brown hindwing tails."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Urbanus_proteus.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -9111,11 +9168,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Leptotes_marina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -9389,11 +9449,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Ancyloxypha_numitor.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -9673,11 +9736,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Melanitis_leda.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -10236,11 +10302,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Euphyes_vestris.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -10326,11 +10395,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Glaucopsyche_lygdamus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -10513,11 +10585,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Brephidium_exilis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -10718,11 +10793,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Pseudozizeeria_maha.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -11024,11 +11102,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_neglecta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -11532,11 +11613,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Echinargus_isola.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -11628,11 +11712,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_hecabe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -11719,11 +11806,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_echo.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -13066,11 +13156,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Cecropterus_dorantes.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -13472,11 +13565,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_argus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -13560,11 +13656,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Icaricia_acmon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -14153,11 +14252,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Everes_argiades.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -14889,11 +14991,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Leptotes_pirithous.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -15371,11 +15476,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Luthrodes_pandava.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -16072,11 +16180,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cacyreus_marshalli.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -16962,11 +17073,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Argynnis_aglaja.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -17424,11 +17538,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Panoquina_ocola.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -17702,11 +17819,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_faunus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -18227,11 +18347,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_lucia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -18412,11 +18535,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Leptotes_cassius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -18699,11 +18825,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Lerodea_eufala.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -19378,11 +19507,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Zizula_hylax.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -19580,11 +19712,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Icaricia_icarioides.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -19886,11 +20021,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Castalius_rosimon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -20705,11 +20843,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Dione_moneta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -21374,20 +21515,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium-sized pierid with rounded wings; black ground colour with sharply cut white and yellow panels; forewing black with a large creamy-white patch filling the inner half of the wing and an oblique row of three white subapical spots near the black tip; base of forewing flushed crimson-red close to the body; hindwing black with a large lemon-yellow central field, black veins, a red basal patch, and a broad black outer border containing separate yellow wedge-shaped spots; body black with pale hairs; antennae black with pale speckling",
     "similar": "Delias hyparete",
     "difference": "upperside shows red basal patches and a yellow central hindwing field, whereas Delias hyparete is mostly white above with black veins and a less red wing base",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing black with white streaks; hindwing bright yellow with black veins and a black border, and a large red patch at the base near the body."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_pasithoe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -21689,11 +21836,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Leptosia_nina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -21880,11 +22030,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_satyrus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -22102,11 +22255,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cyaniris_semiargus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -22676,11 +22832,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Jamides_celeno.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -22763,18 +22922,21 @@
     "marks": "medium nymphalid with rounded hindwings and slightly pointed forewing tips; warm tawny orange ground colour; forewing has a dark brown costa and blackish apical corner with three small white spots near the tip and one white spot below them; black wavy lines and short black bars cross the orange forewing; hindwing orange with a broad dark brown outer border, a row of six dark submarginal crescents and pale orange lunules along the edge; wing edges scalloped; no tails; body brown-orange; antennae dark with pale-tipped clubs",
     "similar": "Cupha prosope",
     "difference": "forewing apex shows clearer white spots and the upperside is brighter tawny orange with a more even dark hindwing border",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: orange-tawny upperside with a broad pale yellow to cream band crossing the middle of the forewing, a dark brown forewing tip and outer border, and a row of small dark spots on the hindwing."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Cupha_erymanthis.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -22861,11 +23023,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Acytolepis_puspa.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -23555,11 +23720,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_daira.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -24648,11 +24816,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_gracilis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -24833,11 +25004,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Zizeeria_knysna.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -24925,11 +25099,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Leptotes_plinius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -25226,11 +25403,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Boloria_selene.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -25424,18 +25604,21 @@
     "marks": "medium-sized nymphalid with rounded forewings and scalloped hindwings; forewing warm tawny orange over most of the wing, with a dark brown to black apex and outer border; forewing apex has three small white subapical spots; a short dark bar crosses the forewing cell and a few small dark spots sit beyond it; hindwing mostly creamy white to very pale yellow, with a broad orange band along the outer half and a thin dark brown outer edge; hindwing has a row of small dark marginal dots in the orange band; body slim and brown above; antennae dark with pale-tipped clubs",
     "similar": "Anthanassa texana",
     "difference": "hindwing is mostly pale creamy white with a simple orange outer band, not orange-brown and checkered with many black crescent bands",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: upperside pale grey-white to cream on both wings, with a broad orange to apricot band along the outer edge of the hindwing and a few dark spots near the forewing tip; the forewing is not orange."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Mestra_amymone.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -25809,11 +25992,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Euchrysops_cnejus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -26104,11 +26290,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Catopsilia_pyranthe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -26379,11 +26568,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Riodinidae/Zemeros_flegyas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -26859,18 +27051,21 @@
     "marks": "medium sulphur with pointed forewings and rounded hindwings; upperside pale lemon yellow to creamy white; forewing has a broad black-brown triangular apical patch with a jagged inner edge, a black outer margin, and one round black cell spot; hindwing paler yellow-white with only a thin dark line along the outer edge, strongest near the apex; no tails; body yellow-white and slender; antennae reddish brown with darker clubs",
     "similar": "Phoebis sennae",
     "difference": "smaller and paler, with a sharply jagged black forewing apex and almost unmarked hindwing instead of the larger solid yellow Cloudless Sulphur pattern",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: whitish to very pale greenish-white wings with a soft yellow flush at the base of the forewing; no black forewing tip and no black spot; at most a short black bar on the front edge of the hindwing."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Kricogonia_lyside.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -27052,11 +27247,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Suastus_gremius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -27254,11 +27452,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Pieris_marginalis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -27436,11 +27637,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Chioides_albofasciatus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -27726,11 +27930,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Iambrix_salsala.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -28943,11 +29150,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cupido_minimus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -30182,11 +30392,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Icaricia_saepiolus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -30366,11 +30579,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Chilades_lajus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -30640,11 +30856,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_blanda.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -31014,11 +31233,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Colobura_dirce.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -31101,18 +31323,21 @@
     "marks": "medium daggerwing with angular wings and a long pointed tail on each hindwing plus a shorter tornal point; ground colour bright orange; forewing has a black costa, black apex, and five or six narrow black transverse bands crossing from the costa toward the inner margin, with the outer bands broken into dark bars between veins; hindwing orange with four narrow black bands crossing the wing, a black outer border, and small pale orange spots inside the border; tails black-edged and sharply dagger-like; body dark brown above with orange hairs; antennae black with small clubs",
     "similar": "Marpesia petreus",
     "difference": "has many narrow black bands across both wings; Marpesia petreus is more uniform ruddy orange with fewer, broader dark markings",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Upperside dark chocolate-brown crossed by three or four narrow paler tawny stripes running parallel across both wings; small white spots near the forewing tip; one long thin tail on each hindwing; not bright orange."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Marpesia_chiron.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -31215,11 +31440,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_idas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -31306,11 +31534,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Prosotas_dubiosa.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -31962,11 +32193,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Appias_olferna.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -32237,18 +32471,21 @@
     "marks": "medium pansy with broad rounded wings; forewing dark brown to black with a large violet-blue patch over the basal and inner half, a warm orange-red diagonal band across the outer half, two small white subapical spots near the tip, and small black eyespots ringed orange; hindwing mostly iridescent violet-blue with a broad black outer border, two black eyespots ringed orange in the outer half, and a thin pale fringe; body dark brown with blue sheen; antennae black with pale tips",
     "similar": "Junonia orithya",
     "difference": "forewing has a conspicuous orange-red diagonal band and a large blue inner patch; Junonia orithya male has a stronger white subapical band and a darker, plainer forewing",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: velvety black upperside; a single bright blue spot on each hindwing; white spots and a white band across the forewing tip area; no large blue or purple areas on the forewing and no orange bar."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Junonia_oenone.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -32333,11 +32570,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Everes_amyntula.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -32723,11 +32963,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Oarisma_minima.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -32817,11 +33060,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Doleschallia_bisaltide.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -32994,20 +33240,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium white jezebel; forewing white with black costa, black veins in the outer half, a black discocellular bar, and a broad black apical border containing several white oval spots; hindwing white with a neat black outer border scalloped inward along the veins and containing pale white wedge-spots; inner hindwing mostly clean white, with no red or yellow visible above; body black with pale hairs; antennae black",
     "similar": "Delias eucharis",
     "difference": "cleaner white above with less black veining through the inner hindwing; Delias eucharis is more strongly black-veined and more heavily marked across both wings",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing black and white with white streaks; hindwing bright yellow with black veins and a border of red-orange triangular spots."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_hyparete.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -33394,11 +33646,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Jamides_bochus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -33574,11 +33829,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_melissa.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -33670,11 +33928,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Zizeeria_karsandra.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -33875,45 +34136,48 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Glaucopsyche_alexis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Bolboreta_Mandaio_(Galicia)_07-05-2006_1.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg/500px-Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg",
-       "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia), CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/75382952",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/75382952/large.jpg",
+       "author": "xulescu_g",
+       "license": "CC BY-SA",
+       "attribution": "(c) xulescu_g, some rights reserved (CC BY-SA), uploaded by xulescu_g"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Alexis-Bl%C3%A4uling_(Glaucopsyche_alexis)_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_(cropped).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg/1280px-Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Peter Mühleck",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Peter Mühleck, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/12047803",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/12047803/large.jpg",
+       "author": "Kostas Zontanos",
+       "license": "CC BY",
+       "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg/1280px-Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Zeynel Cebeci",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/23003125",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/35659935/large.jpg",
+       "author": "Roman",
+       "license": "CC BY",
+       "attribution": "(c) Roman, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_atop_Vesuvius_(5948972279).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Butterfly_atop_Vesuvius_%285948972279%29.jpg/1280px-Butterfly_atop_Vesuvius_%285948972279%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Thomas Shahan",
-       "license": "CC BY 2.0",
-       "attribution": "Thomas Shahan, CC BY 2.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/287395217",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/516729225/large.jpg",
+       "author": "Liubov Ilminska",
+       "license": "CC0",
+       "attribution": "no rights reserved"
       }
      ]
     },
@@ -34159,20 +34423,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "very small rounded pierrot; forewing dark brown to black with a large crimson-red to orange triangular patch filling the basal half along the inner margin, leaving the apex and outer edge black; hindwing mostly crimson-red to orange with a broad black costal and outer border; outer edge carries a neat row of small black marginal dots set in the red area just inside the black rim; wings rounded and tailless; fringes white with dark checks; body blackish-brown above; antennae black with pale rings and dark clubs",
     "similar": "Castalius rosimon",
     "difference": "upperside has extensive crimson-red on both wings, especially the hindwing; Castalius rosimon is chiefly white and black above with no large red hindwing field",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: white wings with bold black spots, and a broad orange-red band along the outer edge of the hindwing; black-and-white banded antennae."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Talicada_nyseus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -34629,11 +34899,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Polygonia_progne.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -34906,11 +35179,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Prosotas_nora.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -36445,11 +36721,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Aricia_cramera.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -36536,11 +36815,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Catochrysops_strabo.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -36627,11 +36909,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Jamides_alecto.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -36808,11 +37093,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Hemiargus_hanno.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -37452,11 +37740,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Tharsalea_mariposa.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -37538,11 +37829,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_proterpia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -37802,20 +38096,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium white pierid with rounded wings; upperside mainly white with heavy black vein ends and borders; forewing white with black costa, black cell-end streak, and a broad black apical patch containing several oval white subapical spots; forewing outer margin black with white wedges between the veins; hindwing white with a broad black scalloped outer border enclosing a row of large white oval spots; no yellow or red visible on the upper surface; body black with white hairs; antennae black with clubbed tips",
     "similar": "Delias hyparete",
     "difference": "hindwing upperside is white with a black border and white spots, not yellowish; forewing black apical patch is heavier and more strongly spotted",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing white with black veins and a black border; hindwing bright yellow with black veins and a row of large red-orange spots edged in black along the outer edge."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_eucharis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -37902,11 +38202,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Borbo_cinnara.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -38200,11 +38503,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Parnara_guttata.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -38289,11 +38595,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Feniseca_tarquinius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -38657,11 +38966,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Zeltus_amasa.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -38768,11 +39080,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_amandus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -39514,11 +39829,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Riodinidae/Abisara_echerius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -39596,15 +39914,21 @@
     "marks": "small stout skipper with short triangular forewings and rounded hindwings; rich tawny-orange ground colour; forewing has a dark brown costa, apex, outer border, dark veins, and a short dark dash in the cell, but the central orange area is broad and mostly connected; hindwing mostly tawny-orange with a dusky brown basal cloud and a broad dark brown outer border; no white spots and no transparent spots; fringes lightly checkered brown and tan; body furry brown with orange hairs; antennae short with dark hooked clubs",
     "similar": "Carterocephalus palaemon",
     "difference": "orange areas are larger and fused into broad fields; not a dark wing broken into many separate yellow-orange checkerboard spots",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: dark brown upperside checkered with many squarish orange spots on both wings (a chequered skipper), not plain orange."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Carterocephalus_mandan.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -40343,11 +40667,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Hypolycaena_erylus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -41301,11 +41628,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Oarisma_aurantiaca.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -41485,11 +41815,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Melanitis_phedima.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -42237,11 +42570,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Nacaduba_berenice.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -43005,11 +43341,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Nacaduba_kurava.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -43959,11 +44298,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Megisba_malaya.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -45641,18 +45983,21 @@
     "marks": "very small metalmark with rounded wings held flat; dark chocolate-brown to black ground colour; forewing with a narrow orange-red band across the middle from the leading edge toward the inner edge, plus two tiny white spots near the tip; hindwing with a matching orange-red central patch and a row of minute pale metallic specks just inside the outer margin; outer margins thinly black and slightly scalloped; body slim and dark with a few pale rings; antennae black-and-white ringed with clubbed tips",
     "similar": "Riodina lysippus",
     "difference": "smaller and darker, with a narrow red-orange band and only tiny white apical spots; Riodina lysippus shows larger pale patches and a broader, more conspicuous forewing band",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: dark brown wings crossed by a narrow pale yellow band on each wing, the band edged with a thin red line; the bands are yellow, not orange."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Riodinidae/Riodina_lysippoides.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -45831,11 +46176,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Icaricia_lupini.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -46302,16 +46650,19 @@
     "difference": "has a clearer row of five hindwing eyespots with two enlarged end eyespots, rather than the plainer, smaller, more even eyespots of Hermeuptychia hermes",
     "drafted": "gpt-5.5",
     "corrections": [
-     "A tiger glasswing (Ithomiini), not a satyr: long narrow forewings with large transparent clear panels (the grey background shows through), bordered and crossed by black bands; a yellow-orange band across the forewing tip area; hindwing clear with a black border and an orange-brown inner patch; slender black body; long thin antennae."
+     "A tiger glasswing (Ithomiini), not a satyr: long narrow forewings with large transparent clear panels (the grey background shows through), crossed by black bands, a yellow-orange band near the forewing tip; hindwing clear with a black border and an orange-brown inner patch; slender black body; long thin antennae."
     ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Epityches_eupompe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 3",
     "reference": {
      "type": "board",
      "items": [
@@ -46419,11 +46770,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Heteropterus_morpheus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -46598,11 +46952,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Cecropterus_lyciades.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -46784,11 +47141,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_anna.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -47180,11 +47540,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Spialia_sertorius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -47543,11 +47906,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Anteos_clorinde.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -48600,11 +48966,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Agriades_glandon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -48986,11 +49355,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Scolitantides_orion.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -49444,18 +49816,21 @@
     "marks": "small dark tropical skipper with compact body and pointed forewings; upperside deep chocolate brown; forewing with a diagonal band of semi-transparent white spots, made of two rectangular central spots, one smaller spot below them, and three tiny apical dots near the tip; hindwing plain dark brown with only a faint paler oval patch near the middle and no orange; outer margins smooth, fringes pale buff and lightly checkered; body dark brown and hairy; antennae brown with pale rings and hooked clubs",
     "similar": "Urbanus proteus",
     "difference": "much shorter and rounder, with no long hindwing tails and no greenish body; the forewing has only small glassy white spots instead of the larger spotted long-tailed skipper pattern",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: male upperside bright golden-orange with a dark brown border and a dark brown stigma on the forewing; not plain dark brown."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Lon_taxiles.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -49622,20 +49997,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium pierid with rounded wings; forewing mostly black to sooty brown with a large clean white triangular patch from the wing base through the cell to near the inner margin, leaving a broad black costa, apex, and outer border; one or two small white subapical spots set in the black forewing tip; hindwing white in the basal and central area with a very broad black outer border, the inner edge of the border scalloped between the veins; no tails; abdomen dark above, thorax black with pale hairs; antennae black with pale tips",
     "similar": "Delias harpalyce",
     "difference": "much blacker above, with the forewing white reduced to a central triangular patch and a broader black hindwing border",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing black with white streaks toward the tip; hindwing black with a bright yellow patch at the base and a curved row of red spots near the outer edge."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_nigrina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -50176,11 +50557,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Anthene_emolus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -51092,20 +51476,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium white jezebel with rounded pierid wings; upperside predominantly white; forewing white from base through the cell with black costa, black apical cap, and a black outer border, the border cut by several small white subapical spots; black vein-streaks extend inward from the outer border but do not fill the whole wing; hindwing white with a neat black outer border that is shallowly scalloped inward between the veins; no tails; thorax black with white hairs, abdomen pale with dark top line; antennae black with pale tips",
     "similar": "Delias nigrina",
     "difference": "much whiter above, with a smaller black apical area and narrower black hindwing border; Delias nigrina has a sooty-black forewing with only a white central patch",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing black with a row of yellow-white spots near the tip; hindwing black with a broad red band across the middle and yellow at the base."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_harpalyce.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -51857,11 +52247,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Faunis_eumeus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -51965,11 +52358,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_argyrognomon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -52056,11 +52452,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Neopithecops_zalmora.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -52143,11 +52542,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Theclinesthes_serpentatus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -52526,11 +52928,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Leptidea_sinapis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -52702,18 +53107,21 @@
     "marks": "large robust nymphalid; upperside velvety black with metallic blue frosting over the basal half, strongest on the hindwings; each forewing has one broad orange-yellow diagonal band running from the middle of the costa across the outer cell to the inner margin before the tornus, divided by black veins; each hindwing has a broad orange-yellow transverse band across the middle from the inner margin almost to the costa, leaving a black base and a wide black outer border; wing edges slightly scalloped; body black with a bluish sheen; antennae black with clubbed tips",
     "similar": "Catonephele acontius",
     "difference": "has blue-frosted basal scaling and a broader continuous orange band on the hindwing; Catonephele acontius is plainer black with more separated orange patches",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Male as in the reference photos: velvety black wings; one large rounded orange patch in the middle of each forewing and one orange patch in the middle of each hindwing (six orange patches visible in total when open), with a faint blue sheen near the wing bases; no orange band along the forewing tip."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Catonephele_numilia.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -53176,11 +53584,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Ampittia_dioscorides.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -53542,11 +53953,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Amblyscirtes_vialis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -54185,11 +54599,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Curetis_acuta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -54470,11 +54887,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_nise.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -54930,11 +55350,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Hasora_chromus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -55113,11 +55536,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Spalgis_epius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -55193,20 +55619,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium white pierid; creamy white ground colour; forewing with one narrow black comma-shaped discal bar near the cell end, black scaling along the costa, and a black checkered apical patch made of dark triangular wedges around several white subapical spots; hindwing white with grey-green marbling showing through as dark olive-grey patches along the veins and outer half; margins lightly scalloped; body grey with white hairs; antennae black-and-white ringed with dark clubs",
     "similar": "Euchloe olympia",
     "difference": "larger, with a stronger black checkered forewing apex and a more obvious dark discal bar on the upperside",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: hindwing white heavily marbled with yellowish-green to olive patches; forewing white with a small black bar and a greenish-marbled tip."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Euchloe_ausonides.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -55495,11 +55927,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Freyeria_putli.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -55674,11 +56109,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_ladon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -55853,11 +56291,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Oligoria_maculata.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -56118,20 +56559,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small tailed lycaenid with rounded triangular forewings; dark chocolate-brown ground colour with a violet sheen near the wing bases; forewing has one long orange-red band through the middle, starting near the base and running almost to the outer margin without touching the edges; hindwing has a broad orange-red inner and tornal patch, a dark brown outer border, and two black tornal spots edged with orange; hindwing bears two fine tails, the lower tail longer; fringes white and slightly checkered; body dark brown with some bluish scaling; antennae black-and-white ringed with dark clubs",
     "similar": "Cigaritis vulcanus",
     "difference": "orange on the forewing forms a long band reaching much farther toward the base and outer margin; Cigaritis vulcanus has a shorter, rounder central orange patch",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: pale yellow to cream wings crossed by many bold red-brown bands edged with silver lines; an orange patch with black spots near the two thin hindwing tails."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cigaritis_lohita.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -56214,11 +56661,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Plebejus_samuelis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -56569,18 +57019,21 @@
     "marks": "medium-sized nymphalid with rounded, slightly scalloped wings; warm tawny orange-brown ground colour; every wing covered with many evenly spaced round white spots, each spot encircled by a black ring, giving a guineafowl pattern; forewing has three loose rows of these black-ringed white spots plus smaller spots in the cell; hindwing has four curved rows of black-ringed white spots from base to outer edge; outer margins dark brown with pale scalloped fringe; slender brown body with pale speckling; antennae dark with small clubs",
     "similar": "Precis octavia",
     "difference": "covered evenly with many small black-ringed white spots, not broad orange-red patches or a few large eyespots",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: the ground colour is cool slate grey to grey-brown, not warm tan; covered evenly with many small white dots each ringed in black, in rows across both wings."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Hamanumida_daedalus.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -57517,11 +57970,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Amblyscirtes_celia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -57798,11 +58254,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Phengaris_nausithous.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -57877,20 +58336,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small tailed lycaenid with rounded wings; dark chocolate-brown ground colour with a slight violet gloss; forewing has one broad oval orange-red patch in the centre, not reaching the base, costa, or outer margin; hindwing has an orange-red patch mainly on the lower inner half and tornal area, with a wide dark brown outer border; tornus has two black spots set in orange-red; hindwing bears two fine tails, the lower tail longer; fringes white and checkered; body dark brown with reddish-brown hairs; antennae black-and-white ringed with dark clubs",
     "similar": "Cigaritis lohita",
     "difference": "forewing orange is a shorter rounded central patch rather than a long band; hindwing dark border is broader and the orange is less extensive",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: pale cream wings crossed by many orange-brown bands edged with silver lines; an orange patch with black spots near the two thin hindwing tails."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cigaritis_vulcanus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -59225,11 +59690,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Discophora_sondaica.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -59680,11 +60148,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Euphilotes_bernardino.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -60631,11 +61102,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Panoquina_panoquin.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -60811,11 +61285,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Nacaduba_biocellata.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -61649,11 +62126,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Azanus_jesous.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -62298,11 +62778,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Nastra_lherminier.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -62398,11 +62881,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_damon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -62571,14 +63057,14 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small imperial lycaenid with angular forewings and tailed hindwings; upperside bright shining sky blue; forewing costa and outer margin broadly dark brown to black; a distinct oval black scent brand sits in the middle of each forewing just below the cell; hindwing mostly blue with a narrow black outer border; hindwing tornus has a black eyespot capped with orange scaling; two fine hindwing tails, one long and one shorter, dark with pale tips; body blue above with dark head and thorax; antennae black and white ringed with clubbed tips",
     "similar": "Eooxylides meduana",
     "difference": "male shows a clear black oval brand on the forewing upperside and a brighter blue ground colour",
     "drafted": "gpt-5.5",
     "corrections": [
-     "Not blue: draw the wings closed (underside) as in the reference photos: forewing and front of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae."
+     "Underside as in the reference photos: forewing and front half of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae."
     ]
    },
    "sticker": {
@@ -63735,11 +64221,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Agriades_optilete.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -63824,11 +64313,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Psychonotis_caelius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -64362,11 +64854,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Libythea_lepita.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -64634,11 +65129,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Colias_interior.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -65202,11 +65700,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Glaucopsyche_melanops.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -65474,11 +65975,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Dira_clytus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -65767,11 +66271,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Hasora_badra.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -66044,11 +66551,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Caleta_decidia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -66332,11 +66842,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Eumedonia_eumedon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -66982,11 +67495,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Catopyrops_florinda.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -67539,11 +68055,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Pseudophilotes_baton.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -68108,11 +68627,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_celina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -68481,11 +69003,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_daphnis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -68862,11 +69387,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Remelana_jangala.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -69984,11 +70512,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_drona.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -70909,11 +71440,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Caleta_elna.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -71579,11 +72113,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_dorylas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -71950,11 +72487,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Matapa_aria.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -73608,11 +74148,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Amblyscirtes_aesculapius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -73790,11 +74333,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Catochrysops_panormus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -73898,11 +74444,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Phengaris_alcon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -74067,20 +74616,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium-large pierid with broad rounded wings; clean white ground colour; forewing with black costa, black triangular apex, and a black outer border that is widest at the tip; outer forewing veins edged black, making short black fingers into the white area; hindwing white with a broad black outer border divided by black vein ends; a single row of about seven round crimson-red spots set inside the black hindwing border; no tails; black thorax with pale hairs, slim dark abdomen; antennae black with small clubs",
     "similar": "Delias argenthona",
     "difference": "red on the upperside is a row of separate round hindwing spots, not a large scarlet patch or extensive red-and-yellow pattern",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing black with white spots and a white patch; hindwing pale yellow with black veins, a black border, and a row of bright red spots near the outer edge."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_aganippe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -74947,11 +75502,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Aricia_artaxerxes.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -75034,11 +75592,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Dispar_compacta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -75137,11 +75698,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Colias_alfacariensis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -75226,11 +75790,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Lacturnea_lacturnus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -76161,11 +76728,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Freyeria_trochylus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -76795,18 +77365,21 @@
     "marks": "medium sister butterfly with velvety black-brown wings; forewing has a curved orange-red band on the outer half from costa toward the middle, three white spots forming a short broken band across the central wing, and two small pale apical spots; hindwing has one broad creamy-white band crossing the middle, nearly straight and widest near the inner margin; outer borders dark with a thin row of pale brown submarginal marks; body dark brown; antennae black with pale clubs",
     "similar": "Adelpha iphiclus",
     "difference": "white hindwing band is broader and straighter, and the orange on the forewing is a compact outer band rather than a more extensive orange patching",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "No tails: hindwing edge rounded and only gently scalloped; dark brown wings with a broad orange patch near the forewing tip and a white band crossing both wings as in the reference photos."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Adelpha_iphicleola.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -77077,11 +77650,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Astictopterus_jama.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -77562,11 +78138,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_thersites.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -78293,11 +78872,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Tharsalea_epixanthe.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -78379,11 +78961,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Tharsalea_dorcas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -78746,11 +79331,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_smilax.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -78835,11 +79423,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Anthene_lycaenina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -79029,11 +79620,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Phengaris_teleius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -79665,11 +80259,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Poanes_massasoit.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -79754,11 +80351,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Curetis_thetis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -79849,11 +80449,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Polyommatus_escheri.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -80227,11 +80830,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Erina_erina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -80873,11 +81479,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Chioides_catillus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -81416,18 +82025,21 @@
     "marks": "medium admiral-like butterfly with angular forewings; ground colour blackish brown; forewing with a broad orange bar through the cell, a row of three large orange rectangular spots forming a broken oblique band from the costa to the middle, two small orange subapical spots near the tip, and a thin orange line near the outer margin; hindwing with one broad straight orange band across the middle from the costa almost to the inner margin and a separate row of small orange lunules just inside the black outer border; wing fringes black and white checkered; body black above; antennae black with pale tips",
     "similar": "Athyma nefte",
     "difference": "orange bands are broader and more staff-like, especially the single straight hindwing band; Athyma nefte has paler, more broken banding",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Male as in most reference photos: black-brown wings with a broad white band crossing both wings, an orange spot near the forewing tip, and a thin white line along the hindwing edge; not the orange-banded female."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Athyma_cama.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -81511,11 +82123,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Amblyscirtes_hegon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -81692,11 +82307,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Anthene_amarah.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -81961,18 +82579,21 @@
     "marks": "medium-large brush-foot with broad angular forewings and scalloped hindwings; deep chocolate-brown to blackish ground colour; each forewing has a wide oblique pale bluish-white band crossing from the leading edge near the tip to the inner margin, narrowing toward the lower edge; forewing apex and outer margin remain dark brown; each hindwing has a broad pale blue-grey median band across the centre, bordered by dark brown at the base and by a wide dark outer border; outer hindwing border contains a faint row of darker submarginal chevrons; body dark brown; antennae black with pale-tipped clubs",
     "similar": "Tanaecia lepidea",
     "difference": "the pale bands are cleaner bluish white and broader, especially on the hindwing, while Tanaecia lepidea is greyer and more evenly brown with less sharply contrasting bands",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: warm orange-brown to tawny upperside with fine darker brown wavy lines and V-marks across both wings, and a narrow pale blue to whitish border along the outer edge of the hindwing; no broad white or blue bands across the wings."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Tanaecia_julii.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -82047,20 +82668,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "medium white jezebel with rounded wings; forewing clean white with a black costa, black apical triangle, and black outer border; black forewing tip contains a curved row of four to five white subapical spots; hindwing white with a broad black outer border enclosing a row of scarlet-red to orange-red wedge-shaped spots along the termen; inner edge of the hindwing border scalloped against the white centre; body black above with pale hairs on the thorax; antennae black",
     "similar": "Delias nigrina",
     "difference": "has scarlet-red spots in the black hindwing border above; Delias nigrina lacks the strong red hindwing row and appears more simply black-and-white above",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: forewing white and black; hindwing bright yellow at the base with a broad black border holding a row of large red spots."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Delias_argenthona.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -82330,11 +82957,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_laeta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -82593,20 +83223,26 @@
     "iucn": "LC"
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small bronze hairstreak; upperside warm dark brown with a coppery bronze sheen; basal half of both wings dusted with violet-blue scales, strongest on the hindwing; forewing has a plain dark outer border and no white spots; hindwing outer edge scalloped, with one slender tail and a shorter tooth beside it on each side; tornal area has two small black spots, the inner one lightly edged with orange; fringes pale brown and checkered; body dark brown and hairy; antennae black-and-white ringed with dark clubs",
     "similar": "Cacyreus marshalli",
     "difference": "upperside is more bronze-brown with a smaller violet-blue basal wash and clearer paired tornal spots; Cacyreus marshalli tends to look greyer brown above with a more diffuse purplish sheen",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: white wings boldly marbled and banded with dark brown and grey; a small orange-ringed black spot near the short hindwing tail."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cacyreus_lingeus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -83628,11 +84264,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Pyroneura_latoia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -84098,11 +84737,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Pseudophilotes_vicrama.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -85112,11 +85754,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Hypolycaena_philippus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -85566,11 +86211,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Faunis_canens.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -85651,11 +86299,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_asheri.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -86107,11 +86758,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Lerema_ochrius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -86192,18 +86846,21 @@
     "marks": "medium-large gliding butterfly with long forewings and rounded hindwings; ground colour black to very dark brown; forewing with a broad white band made of large rectangular spots crossing the middle from the leading edge to the inner margin, plus three small white subapical spots near the tip; hindwing with a broad continuous white median band from costa to inner margin, a dark outer border, and a fine row of small pale marginal dots; wing margins slightly scalloped; body black above with pale side streaks; antennae black with small clubs",
     "similar": "Neptis hylas",
     "difference": "white band is broader and more continuous across both wings, with fewer thin separated stripes; overall wing shape is larger and more aeroplane-like",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: dark brown upperside with three cream to pale yellow bands, the classic sailer pattern (a broad pale band across the middle of the forewing, a streak below it, and two narrow pale bands across the hindwing); the bands cream-yellow, not bright white."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Phaedyma_shepherdi.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -86394,11 +87051,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Everes_alcetas.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -87235,20 +87895,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "very small tailless pierrot with rounded wings; upperside glossy pale blue to violet-blue at the bases of all wings; forewing has a broad dark brown to black costa, apex, and outer border, enclosing a wide white band across the middle from the costa toward the inner margin; hindwing has a broad white median band across a blue basal area and a dark brown outer border; outer margins carry a row of small black marginal spots and a black-and-white checkered fringe; body slim, dark above with bluish hairs; antennae black-and-white ringed with black clubs",
     "similar": "Castalius rosimon",
     "difference": "tailless and banded above, with a continuous white band across the wings rather than the more spotted, tailed upperside of Castalius rosimon",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: white wings boldly spotted and banded with black; a black band near the base of the hindwing; a short thin tail."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Discolampa_ethion.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -87427,11 +88093,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Celastrina_lavendularis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -87608,11 +88277,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Chilades_parrhasius.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -87973,11 +88645,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Theclinesthes_onycha.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -88415,18 +89090,21 @@
     "marks": "medium biblidine with rounded forewings and scalloped hindwings; upperside vivid mandarin orange; forewing has a broad dark brown to black outer border, black costa, and a black apical patch containing three small white subapical spots; orange forewing field has a short dark bar at the end of the cell; hindwing mostly orange with a broad dark brown outer border and a dark brown inner margin; a row of small pale orange crescents sits just inside the hindwing border; body dark brown above; antennae dark with small clubs",
     "similar": "Temenis laothoe",
     "difference": "forewing apex is blackish with distinct small white spots, and the orange field is bordered by broader dark margins; Temenis laothoe is cleaner orange with a more open, less blackened apex",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: upperside dark brown to black with a broad orange band crossing the middle of the forewing and a broad orange patch on the hindwing; not mostly orange."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Nica_flavilla.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -88507,18 +89185,21 @@
     "marks": "small to medium checkerspot with rounded wings; black-brown ground colour; forewing has a large simple orange patch filling the basal and middle area, cut by black veins, with a curved row of small cream-white spots near the black apex; outer forewing border black with tiny pale marginal dots; hindwing black-brown with a broad orange median band made of rectangular blocks and a single row of small orange crescents along the outer edge; wing fringes checkered pale and dark; body blackish with orange-brown hairs; antennae black with pale-ringed clubs",
     "similar": "Chlosyne lacinia",
     "difference": "dorsal pattern is simpler, with one broad orange hindwing band and fewer cream checks; Bordered Patch has more numerous pale and orange spots in several rows",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: black upperside with a row of small white spots near the forewing tip and a short creamy-white band across the hindwing; no broad orange bands."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Chlosyne_hippodrome.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -88686,20 +89367,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small silverline hairstreak with strong black-brown borders; forewing dark brown with a broad bright crimson-orange oval band through the centre, leaving the costa, apex and outer margin dark; hindwing mostly crimson-orange over the basal and discal area but with a broad black-brown outer border; hindwing edge scalloped with one long fine black tail at vein 2, a shorter tornal tail, and a black tornal lobe edged white; fringes white with dark checks; body dark brown; antennae black-and-white ringed with dark clubs",
     "similar": "Cigaritis vulcanus",
     "difference": "orange-red areas are more restricted and club-shaped, with broader dark borders, rather than the more extensively red upperside of Cigaritis vulcanus",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: pale cream to yellowish wings crossed by many dark brown bands edged with silver lines; an orange patch with black spots near the two thin hindwing tails."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Cigaritis_syama.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -88879,11 +89566,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Cithaerias_pireta.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -88960,20 +89650,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "very large palm butterfly with heavy body and broad wings; forewing long triangular with a blunt slightly hooked apex; hindwing broad, rounded and scalloped, without tails; upperside rich dark chocolate-brown; each forewing crossed by one broad tawny-orange diagonal band from the leading edge beyond the cell to the inner margin near the tornus, the band divided by dark veins; forewing apex and outer border remain dark; hindwing mostly plain dark brown with a subdued violet-brown sheen and a narrow darker outer edge; no large eyespots visible above; body thick and brown; antennae short and dark",
     "similar": "Amathuxidia amythaon",
     "difference": "lacks metallic blue patches and hindwing tails; shows a single tawny oblique forewing band with plain rounded dark hindwings",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: pale brown to buff wings crossed by many fine darker brown parallel lines, with two eyespots on the hindwing near the edge."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Amathusia_phidippus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -89240,18 +89936,21 @@
     "marks": "medium-large diadem with rounded wings; velvety black-brown ground colour; forewing with a broad oblique white band running from the leading edge near the middle to the lower outer wing, plus two or three small white spots near the apex; hindwing with a broad white median band across the centre and a row of small white submarginal dots inside the dark border; outer margins dark and slightly scalloped; body black-brown with a few pale dots on the thorax; antennae black with pale-tipped clubs",
     "similar": "Hypolimnas bolina",
     "difference": "has plain white bands across both wings and lacks the male bolina's large blue-violet iridescent patches",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: black-brown upperside with a large white patch on the hindwing and a white band of large spots crossing the forewing, plus rows of small white dots near the edges; the hindwing patch is white, edged softly, and the forewing has a clear diagonal white band."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Hypolimnas_anthedon.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -89335,11 +90034,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Atrytonopsis_hianna.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -89514,11 +90216,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Pyrrhogyra_neaerea.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -90049,18 +90754,21 @@
     "marks": "small sulphur with rounded wings; ground colour ghostly chalk-white to very pale lemon; forewing has a dark brown to black apical cap and narrow black outer border, widest at the tip and tapering to the tornus; hindwing nearly plain pale white-yellow with only a very thin dark outer line; no orange patches or dark bars across the middle of the wings; body pale yellow-white with a grey-black thorax; antennae blackish with short clubs",
     "similar": "Eurema daira",
     "difference": "much paler and cleaner, with no orange-yellow basal wash and no strong barred or checkered dark pattern on the hindwing",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: wings pure white to very pale cream with only a narrow black border at the forewing tip; the forewing black tip is small; hindwing white without black edge; not cream-yellow."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_albula.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -90142,16 +90850,20 @@
     "difference": "smaller, with much smaller eyespots and a darker forewing apex; lacks the huge peacock-like hindwing eyespots of Junonia almana",
     "drafted": "gpt-5.5",
     "corrections": [
-     "As in the reference photos: dark brown wings with a broad white to cream band across the middle of both wings, orange-red bands near the wing bases, and a row of small orange marks near the outer edge; not an all-orange pansy."
+     "As in the reference photos: dark brown wings with a broad white to cream band across the middle of both wings, orange-red bands near the wing bases, and a row of small orange marks near the outer edge; not an all-orange pansy.",
+     "Little Pansy as in the reference photos: dark brown wings with a broad pale cream to white band crossing the middle of both wings, a narrow orange-red zone at the wing bases, and a row of small dark eyespots near the outer edges; mostly brown and cream, with only a little orange."
     ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Junonia_sophia.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 3 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -90316,20 +91028,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult male, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "very small lycaenid with rounded forewings and delicate tailed hindwings; dull violet-blue basal area on each wing over a dark brown ground; forewing with a broad dark brown outer half, dark costa, and dark apex, without pale spots; hindwing mostly dark brown with violet-blue at the base and inner half, a fine dark marginal line, and one extremely long threadlike tail at vein CuA2; a short dark tooth at the tornus; fringes narrow white with dark checks; body dark gray with bluish hairs; antennae black-and-white ringed with small orange-tipped clubs",
     "similar": "Tongeia fischeri",
     "difference": "has a much longer, hairlike hindwing tail and a darker, more restricted violet-blue upperside",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: pale grey-white wings with many black spots, a row of orange marks near the hindwing edge, and a thin white-tipped tail."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Tongeia_filicaudis.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -90800,20 +91518,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "tiny tailless pierrot with rounded wings; forewing sooty black-brown with a large oval white patch in the middle of the wing and three small white subapical dots; hindwing mostly white through the basal and median area with a broad dark brown outer border and dark vein ends; margins rounded, without tails or tornal lobes; no orange tornal spot; fringes white with dark checks; body blackish brown with pale hairs; antennae black-and-white ringed with dark clubs",
     "similar": "Castalius rosimon",
     "difference": "lacks the hindwing tail and orange-and-black tornal eyespot; upperside is simpler, with a bold white patch and rounded tailless hindwing",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: white wings covered with many small round black spots, and a black-and-white chequered fringe."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Taraka_hamada.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -91618,20 +92342,26 @@
     "iucn": null
    },
    "fieldMarks": {
-    "pose": "open-dorsal",
-    "draw": "adult, upperside",
+    "pose": "closed-lateral",
+    "draw": "adult, underside (wings closed)",
     "marks": "small riodinid with broad rounded forewings and scalloped hindwings; dark chocolate-brown ground colour; each forewing crossed by two narrow pale buff-white bands, one across the middle of the wing and one just outside it, both slanting from the costa toward the inner margin; forewing outer border plain dark brown; hindwing dark brown with a reddish-orange tornal patch containing two small black spots; hindwing edge wavy with two short fine tails near the tornus; body dark brown and stout; antennae black-and-white ringed with clubbed tips",
     "similar": "Abisara echerius",
     "difference": "has two distinct pale bands across the forewing above; Abisara echerius is plainer dark above and lacks the clear double forewing bands",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Underside as in the reference photos: orange-tawny wings crossed by two pale cream bands, with black spots near the hindwing lobe."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Riodinidae/Abisara_bifasciata.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [
@@ -91720,11 +92450,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Stibochiona_nicea.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card; passed on round 2 (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -91809,11 +92542,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Archaeoprepona_demophon.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -91896,11 +92632,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Amblyscirtes_belli.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -91981,18 +92720,21 @@
     "marks": "medium longwing with long narrow rounded forewings; forewing black on the outer half and along the costa, with an orange basal half crossed by black veins; a broad oblique lemon-yellow band of three connected spots crosses the outer forewing, with two smaller yellow spots nearer the apex; hindwing bright orange with black veins, a black scalloped band just inside the outer edge, and a broad black outer border; wing margins rounded and tail-less; body slender black with yellowish side stripes; antennae long, thin, and black",
     "similar": "Eueides isabella",
     "difference": "forewing outer half is mostly black with a separate oblique yellow band, while Eueides isabella is more continuously orange with heavier black striping and less isolated yellow patching",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: bright orange wings with a narrow black border and a thin black forewing tip; no yellow spots; slender long forewings."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Eueides_aliphera.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -92078,11 +92820,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Hesperiidae/Hedone_praeceps.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card; passed on round 2 (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -92355,11 +93100,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Lycaenidae/Azanus_ubaldus.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -92727,11 +93475,14 @@
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Pierella_helvina.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 90,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -93844,18 +94595,21 @@
     "marks": "small nymphalid with short rounded hindwings and pointed forewing tips; upperside dark chocolate-brown to black; forewing has a shining blue-green basal field filling the inner half and ending in a scalloped edge before the dark outer half, plus two tiny white subapical dots near the tip; hindwing has a broad metallic blue-green central patch from the base to beyond the middle, enclosed by a wide black-brown costa and outer border; outer margins smooth, without tails; body dark with blue-green hairs on thorax; antennae black with small clubs",
     "similar": "Dynamine postverta",
     "difference": "blue-green area is broader and more solid, with only two tiny forewing apical dots instead of larger white bands or patches",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "As in the reference photos: male upperside with a deep blue-green iridescent sheen over most of both wings and a dark brown to black forewing tip with a few small white spots; the blue covers the wings more fully and has a green tint."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Nymphalidae/Dynamine_tithia.webp",
     "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "model": "gpt-image-2.5-flare (medium)",
     "generated": "2026-11-29",
-    "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card",
+    "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)",
     "reference": {
      "type": "board",
      "items": [
@@ -94210,15 +94964,21 @@
     "marks": "small yellow pierid with rounded wings; bright lemon-yellow ground colour; forewing has a broad black apical patch covering the tip and outer edge, tapering down the termen, plus a short dark bar at the end of the forewing cell; basal half of forewing clean yellow; hindwing yellow with a narrow dark outer border, darkest at the apex and fading toward the tornus; fringes pale yellow to white; body yellowish with dark upper thorax; antennae dark with pale clubs",
     "similar": "Eurema daira",
     "difference": "forewing shows a distinct dark cell-end bar and a cleaner yellow field, not the broader orange-and-black barred pattern of Eurema daira",
-    "drafted": "gpt-5.5"
+    "drafted": "gpt-5.5",
+    "corrections": [
+     "Hindwing pure white, not yellow; only the forewing is yellow, with a broad black bar along its inner (trailing) edge and a black tip."
+    ]
    },
    "sticker": {
     "file": "butterflies/stickers/Pieridae/Eurema_elathea.webp",
-    "status": "pending",
+    "status": "approved",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 85,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
+    "model": "gpt-image-2.5-flare (medium)",
+    "generated": "2026-11-29",
+    "note": "reviewed by Claude against the reference photos and card (2026-11-29); passed on round 2",
     "reference": {
      "type": "board",
      "items": [

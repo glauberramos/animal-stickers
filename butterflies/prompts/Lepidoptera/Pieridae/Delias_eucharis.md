@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Common Jezebel, Delias eucharis. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Common Jezebel, Delias eucharis. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium white pierid with rounded wings; upperside mainly white with heavy black vein ends and borders; forewing white with black costa, black cell-end streak, and a broad black apical patch containing several oval white subapical spots; forewing outer margin black with white wedges between the veins; hindwing white with a broad black scalloped outer border enclosing a row of large white oval spots; no yellow or red visible on the upper surface; body black with white hairs; antennae black with clubbed tips.
 Difference from the most similar species (must be shown): hindwing upperside is white with a black border and white spots, not yellowish; forewing black apical patch is heavier and more strongly spotted
 (most similar: Painted Jezebel, Delias hyparete).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing white with black veins and a black border; hindwing bright yellow with black veins and a row of large red-orange spots edged in black along the outer edge.
 ```
 
 ## References

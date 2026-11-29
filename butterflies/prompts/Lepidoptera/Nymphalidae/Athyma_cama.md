@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium admiral-like butterfly with angular forewings; ground colour blackish brown; forewing with a broad orange bar through the cell, a row of three large orange rectangular spots forming a broken oblique band from the costa to the middle, two small orange subapical spots near the tip, and a thin orange line near the outer margin; hindwing with one broad straight orange band across the middle from the costa almost to the inner margin and a separate row of small orange lunules just inside the black outer border; wing fringes black and white checkered; body black above; antennae black with pale tips.
 Difference from the most similar species (must be shown): orange bands are broader and more staff-like, especially the single straight hindwing band; Athyma nefte has paler, more broken banding
 (most similar: Colour Sergeant, Athyma nefte).
+
+Corrections (these win over anything above):
+- Male as in most reference photos: black-brown wings with a broad white band crossing both wings, an orange spot near the forewing tip, and a thin white line along the hindwing edge; not the orange-banded female.
 ```
 
 ## References

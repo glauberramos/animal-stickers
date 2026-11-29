@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Long-banded Silverline, Cigaritis lohita. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Long-banded Silverline, Cigaritis lohita. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: small tailed lycaenid with rounded triangular forewings; dark chocolate-brown ground colour with a violet sheen near the wing bases; forewing has one long orange-red band through the middle, starting near the base and running almost to the outer margin without touching the edges; hindwing has a broad orange-red inner and tornal patch, a dark brown outer border, and two black tornal spots edged with orange; hindwing bears two fine tails, the lower tail longer; fringes white and slightly checkered; body dark brown with some bluish scaling; antennae black-and-white ringed with dark clubs.
 Difference from the most similar species (must be shown): orange on the forewing forms a long band reaching much farther toward the base and outer margin; Cigaritis vulcanus has a shorter, rounder central orange patch
 (most similar: Common Silverline, Cigaritis vulcanus).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: pale yellow to cream wings crossed by many bold red-brown bands edged with silver lines; an orange patch with black spots near the two thin hindwing tails.
 ```
 
 ## References

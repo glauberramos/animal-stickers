@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Painted Jezebel, Delias hyparete. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Painted Jezebel, Delias hyparete. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium white jezebel; forewing white with black costa, black veins in the outer half, a black discocellular bar, and a broad black apical border containing several white oval spots; hindwing white with a neat black outer border scalloped inward along the veins and containing pale white wedge-spots; inner hindwing mostly clean white, with no red or yellow visible above; body black with pale hairs; antennae black.
 Difference from the most similar species (must be shown): cleaner white above with less black veining through the inner hindwing; Delias eucharis is more strongly black-veined and more heavily marked across both wings
 (most similar: Common Jezebel, Delias eucharis).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing black and white with white streaks; hindwing bright yellow with black veins and a border of red-orange triangular spots.
 ```
 
 ## References

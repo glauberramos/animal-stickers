@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small dark tropical skipper with compact body and pointed forewings; upperside deep chocolate brown; forewing with a diagonal band of semi-transparent white spots, made of two rectangular central spots, one smaller spot below them, and three tiny apical dots near the tip; hindwing plain dark brown with only a faint paler oval patch near the middle and no orange; outer margins smooth, fringes pale buff and lightly checkered; body dark brown and hairy; antennae brown with pale rings and hooked clubs.
 Difference from the most similar species (must be shown): much shorter and rounder, with no long hindwing tails and no greenish body; the forewing has only small glassy white spots instead of the larger spotted long-tailed skipper pattern
 (most similar: Long-tailed Skipper, Urbanus proteus).
+
+Corrections (these win over anything above):
+- As in the reference photos: male upperside bright golden-orange with a dark brown border and a dark brown stigma on the forewing; not plain dark brown.
 ```
 
 ## References

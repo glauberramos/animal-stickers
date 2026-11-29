@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium sister butterfly with velvety black-brown wings; forewing has a curved orange-red band on the outer half from costa toward the middle, three white spots forming a short broken band across the central wing, and two small pale apical spots; hindwing has one broad creamy-white band crossing the middle, nearly straight and widest near the inner margin; outer borders dark with a thin row of pale brown submarginal marks; body dark brown; antennae black with pale clubs.
 Difference from the most similar species (must be shown): white hindwing band is broader and straighter, and the orange on the forewing is a compact outer band rather than a more extensive orange patching
 (most similar: Adelpha iphiclus).
+
+Corrections (these win over anything above):
+- No tails: hindwing edge rounded and only gently scalloped; dark brown wings with a broad orange patch near the forewing tip and a white band crossing both wings as in the reference photos.
 ```
 
 ## References

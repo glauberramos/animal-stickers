@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: medium sulphur with pointed forewings and rounded hindwings; upperside pale lemon yellow to creamy white; forewing has a broad black-brown triangular apical patch with a jagged inner edge, a black outer margin, and one round black cell spot; hindwing paler yellow-white with only a thin dark line along the outer edge, strongest near the apex; no tails; body yellow-white and slender; antennae reddish brown with darker clubs.
 Difference from the most similar species (must be shown): smaller and paler, with a sharply jagged black forewing apex and almost unmarked hindwing instead of the larger solid yellow Cloudless Sulphur pattern
 (most similar: Cloudless Sulphur, Phoebis sennae).
+
+Corrections (these win over anything above):
+- As in the reference photos: whitish to very pale greenish-white wings with a soft yellow flush at the base of the forewing; no black forewing tip and no black spot; at most a short black bar on the front edge of the hindwing.
 ```
 
 ## References

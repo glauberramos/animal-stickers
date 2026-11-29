@@ -34,6 +34,9 @@ Pose: wings fully open and flat, seen from directly above (upperside view), like
 Key points: small sulphur with rounded wings; ground colour ghostly chalk-white to very pale lemon; forewing has a dark brown to black apical cap and narrow black outer border, widest at the tip and tapering to the tornus; hindwing nearly plain pale white-yellow with only a very thin dark outer line; no orange patches or dark bars across the middle of the wings; body pale yellow-white with a grey-black thorax; antennae blackish with short clubs.
 Difference from the most similar species (must be shown): much paler and cleaner, with no orange-yellow basal wash and no strong barred or checkered dark pattern on the hindwing
 (most similar: Barred Yellow, Eurema daira).
+
+Corrections (these win over anything above):
+- As in the reference photos: wings pure white to very pale cream with only a narrow black border at the forewing tip; the forewing black tip is small; hindwing white without black edge; not cream-yellow.
 ```
 
 ## References

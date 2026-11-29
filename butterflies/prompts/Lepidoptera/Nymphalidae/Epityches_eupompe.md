@@ -36,7 +36,7 @@ Difference from the most similar species (must be shown): has a clearer row of f
 (most similar: Hermes Satyr, Hermeuptychia hermes).
 
 Corrections (these win over anything above):
-- A tiger glasswing (Ithomiini), not a satyr: long narrow forewings with large transparent clear panels (the grey background shows through), bordered and crossed by black bands; a yellow-orange band across the forewing tip area; hindwing clear with a black border and an orange-brown inner patch; slender black body; long thin antennae.
+- A tiger glasswing (Ithomiini), not a satyr: long narrow forewings with large transparent clear panels (the grey background shows through), crossed by black bands, a yellow-orange band near the forewing tip; hindwing clear with a black border and an orange-brown inner patch; slender black body; long thin antennae.
 ```
 
 ## References

@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Red-based Jezebel, Delias pasithoe. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Red-based Jezebel, Delias pasithoe. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: medium-sized pierid with rounded wings; black ground colour with sharply cut white and yellow panels; forewing black with a large creamy-white patch filling the inner half of the wing and an oblique row of three white subapical spots near the black tip; base of forewing flushed crimson-red close to the body; hindwing black with a large lemon-yellow central field, black veins, a red basal patch, and a broad black outer border containing separate yellow wedge-shaped spots; body black with pale hairs; antennae black with pale speckling.
 Difference from the most similar species (must be shown): upperside shows red basal patches and a yellow central hindwing field, whereas Delias hyparete is mostly white above with black veins and a less red wing base
 (most similar: Painted Jezebel, Delias hyparete).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: forewing black with white streaks; hindwing bright yellow with black veins and a black border, and a large red patch at the base near the body.
 ```
 
 ## References

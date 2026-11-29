@@ -29,11 +29,14 @@ spots, eyespots and veins; never invent eyespots, bands, colours or iridescence 
 species doesn't have, and never draw patterns as neat grids. No text, labels,
 captions, pins, diagrams, comparison panels or insets anywhere.
 
-This butterfly: Banded Blue Pierrot, Discolampa ethion. Draw the adult male, upperside.
-Pose: wings fully open and flat, seen from directly above (upperside view), like a set specimen but alive: body vertical in the centre with the head at the top, the four wings spread symmetrically, the hind edge of each forewing just overlapping the front of the hindwing so no part of either wing is hidden; antennae spread up and outward in a V; legs tucked out of sight; no flower, leaf or ground drawn.
+This butterfly: Banded Blue Pierrot, Discolampa ethion. Draw the adult, underside (wings closed).
+Pose: perched with the wings closed together above the back, seen exactly from the side so the whole underside of the forewing and hindwing is visible, head toward the left; standing on its legs on an invisible horizontal line; antennae raised forward; proboscis coiled; no flower, leaf or ground drawn.
 Key points: very small tailless pierrot with rounded wings; upperside glossy pale blue to violet-blue at the bases of all wings; forewing has a broad dark brown to black costa, apex, and outer border, enclosing a wide white band across the middle from the costa toward the inner margin; hindwing has a broad white median band across a blue basal area and a dark brown outer border; outer margins carry a row of small black marginal spots and a black-and-white checkered fringe; body slim, dark above with bluish hairs; antennae black-and-white ringed with black clubs.
 Difference from the most similar species (must be shown): tailless and banded above, with a continuous white band across the wings rather than the more spotted, tailed upperside of Castalius rosimon
 (most similar: Common Pierrot, Castalius rosimon).
+
+Corrections (these win over anything above):
+- Underside as in the reference photos: white wings boldly spotted and banded with black; a black band near the base of the hindwing; a short thin tail.
 ```
 
 ## References
