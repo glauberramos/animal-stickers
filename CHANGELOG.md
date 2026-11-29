@@ -1,5 +1,13 @@
 # Changelog
 
+## Butterflies 0.1.0-draft (2026-11-29)
+
+- **1,000 butterfly stickers**, one for each of the 1,000 butterfly species (Papilionoidea) with the most research-grade observations on iNaturalist, in `butterflies/`. See [butterflies/README.md](butterflies/README.md).
+- `scripts/groups.py`: the scripts now serve more than one collection. `STICKER_GROUP` picks `mammals` (the default) or `butterflies`. The group sets the taxon, folders, poses, prompt wording, review rubric and which photo annotations rule a reference out. All 4,532 mammal prompts render byte-identical.
+- Two butterfly poses: wings open seen from above (822), and wings closed seen from the side for species identified by the underside (178).
+- The butterfly prompt treats the reference photos as the authority on the wing pattern.
+- `draft_cards.py --repose POSE` redrafts cards that use another pose.
+
 ## 0.10.0-draft (2026-11-28)
 
 - **A sticker for every mammal species with research-grade observations on iNaturalist: 4,532**, up from 2,755 for the top 3,000 (1,777 new).

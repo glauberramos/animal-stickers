@@ -20,14 +20,16 @@ import urllib.parse
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from build import MAMMALIA, POSES, species_counts  # noqa: E402
+from build import POSES, TAXON, species_counts  # noqa: E402
+from groups import GROUP, NAME as GROUP_NAME  # noqa: E402
 from generate import api_key  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CARDS = ROOT / "data" / "field-marks.json"
-EXAMPLES = ["Odocoileus hemionus", "Tamias striatus", "Callithrix penicillata", "Artibeus lituratus"]
+CARDS = GROUP["data"] / "field-marks.json"
+EXAMPLES = {"mammals": ["Odocoileus hemionus", "Tamias striatus", "Callithrix penicillata", "Artibeus lituratus"],
+            "butterflies": ["Danaus plexippus", "Vanessa atalanta", "Callophrys rubi", "Papilio glaucus"]}[GROUP_NAME]
 
-INSTRUCTIONS = """You write field-mark cards for a set of realistic mammal stickers. An image model draws
+INSTRUCTIONS = {"mammals": """You write field-mark cards for a set of realistic mammal stickers. An image model draws
 each species from its card, so the card must say exactly what to draw and how to tell it from the
 species the model is most likely to draw instead. Be concrete about proportions and colours
 ("tail about a third of the body length, held low", not "long tail"); name the obvious parts too.
@@ -43,11 +45,29 @@ For each species return an object with:
 - "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
 - "difference": how it differs from that look-alike, briefly.
 
-Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else."""
+Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else.""",
+"butterflies": """You write field-mark cards for a set of realistic butterfly stickers. An image model draws
+each species from its card, so the card must say exactly what to draw and how to tell it from the
+species the model is most likely to draw instead. Be concrete about the wing pattern: the ground colour,
+the number, shape and position of bands, spots, eyespots and borders on each wing, and the wing shape and
+tails ("a single row of six orange crescents along the hindwing edge", not "orange markings"). Describe
+one typical adult; say which sex where they differ, and pick the one most often photographed.
+
+For each species return an object with:
+- "pose": always "open-dorsal": every butterfly is drawn with its wings open, seen from above.
+- "draw": what to draw, e.g. "adult male, upperside".
+- "marks": the key field marks of the UPPERSIDE (wings open), plus body and antennae, as one line of short
+  clauses separated by semicolons. For species usually photographed with closed wings, still describe the
+  upperside as it really looks; never describe the underside.
+- "similar": the scientific name of the look-alike species the model is most likely to confuse it with (never the species itself).
+- "difference": how it differs from that look-alike, on the side that is drawn, briefly.
+
+Answer with a JSON object {{"cards": {{"<scientific name>": {{...}}, ...}}}} and nothing else.""",
+}[GROUP_NAME]
 
 
 def top_species(n):
-    rows = species_counts({"taxon_id": MAMMALIA, "quality_grade": "research"}, n + 20, False)
+    rows = species_counts({"taxon_id": TAXON, "quality_grade": "research"}, n + 20, False)
     return [(r["taxon"]["name"], r["taxon"].get("preferred_common_name") or "", r["taxon"].get("iconic_taxon_name"))
             for r in rows if r["taxon"]["rank"] == "species"][:n]
 
@@ -104,9 +124,14 @@ def main():
     ap.add_argument("--top", type=int, default=500)
     ap.add_argument("--model", default="gpt-5.5")
     ap.add_argument("--batch", type=int, default=10)
+    ap.add_argument("--repose", metavar="POSE",
+                    help="draft cards again for species whose card uses another pose than POSE (corrections are dropped)")
     a = ap.parse_args()
 
     cards = json.loads(CARDS.read_text())
+    if a.repose:
+        redo = {k for k, v in cards.items() if isinstance(v, dict) and v.get("pose") != a.repose}
+        cards = {k: v for k, v in cards.items() if k not in redo}
     todo = [s for s in top_species(a.top) if s[0] not in cards]
     print(f"{len(todo)} species need cards", flush=True)
     batches = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]
@@ -128,7 +153,10 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX)
         current = json.loads(CARDS.read_text())
         for name, card in cards.items():
-            current.setdefault(name, card)
+            if a.repose and isinstance(current.get(name), dict) and current[name].get("pose") != a.repose:
+                current[name] = card
+            else:
+                current.setdefault(name, card)
         tmp = CARDS.with_suffix(".tmp")
         tmp.write_text(json.dumps(current, ensure_ascii=False, indent=1) + "\n")
         os.replace(tmp, CARDS)
