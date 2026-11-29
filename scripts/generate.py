@@ -28,6 +28,10 @@ import requests
 from PIL import Image, ImageOps
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from groups import GROUP  # noqa: E402  (STICKER_GROUP picks mammals or butterflies)
+
+DATA = GROUP["data"]
 OUT = ROOT / ".cache" / "generated"
 UA = "mammal-stickers/0.9 (https://github.com/glauberramos/mammal-stickers) python-requests"
 STYLE_NOTE = ("Image 2: an approved sticker of a related species. Use it only for pose, foot structure, "
@@ -47,7 +51,7 @@ def api_key():
 
 def save_corrections(sci_name, corrections):
     """Write reviewer corrections back into the species' card, so the next build keeps them."""
-    path = ROOT / "data" / "field-marks.json"
+    path = DATA / "field-marks.json"
     # Several generate.py runs can do this at once: lock, then write a temp file and rename it.
     with open(path.with_suffix(".lock"), "w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
@@ -63,7 +67,7 @@ def save_corrections(sci_name, corrections):
 
 
 def record(name):
-    for s in json.loads((ROOT / "data" / "species.json").read_text())["species"]:
+    for s in json.loads((DATA / "species.json").read_text())["species"]:
         if s["scientificName"].replace(" ", "_") == name:
             return s
     sys.exit(f"{name} not in data/species.json")
@@ -71,7 +75,7 @@ def record(name):
 
 def prompt_text(s):
     t = s["taxonomy"]
-    md = ROOT / "prompts" / t["order"] / t["family"] / (s["scientificName"].replace(" ", "_") + ".md")
+    md = GROUP["prompts"] / t["order"] / t["family"] / (s["scientificName"].replace(" ", "_") + ".md")
     m = re.search(r"```\n(.*?)\n```", md.read_text(), re.S)
     if not m:
         sys.exit(f"No prompt block in {md}")

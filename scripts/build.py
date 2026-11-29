@@ -31,12 +31,18 @@ import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
-PROMPTS = ROOT / "prompts"
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from groups import GROUP  # noqa: E402  (STICKER_GROUP picks mammals or butterflies)
+
+DATA = GROUP["data"]
+PROMPTS = GROUP["prompts"]
 CACHE = ROOT / ".cache"
 REFERENCES = ROOT / "references"  # hand-picked boards, one folder per species
 INAT = "https://api.inaturalist.org/v1"
 MAMMALIA = 40151
+TAXON = GROUP["taxon"]
 ELTON_URL = "https://ndownloader.figshare.com/files/5631084"  # EltonTraits 1.0 MamFuncDat.txt, CC0
 UA = "mammal-stickers/0.9 (https://github.com/glauberramos/mammal-stickers) python-urllib"
 VERSION = "0.10.0-draft"
@@ -74,64 +80,8 @@ ELTON_ALIASES = {
     "Zalophus wollebaeki": "Zalophus californianus",
 }
 
-# Pose rules, the mammal version of the bird repo's standard poses. canvas: width x height.
-POSES = {
-    "standing": {
-        "canvas": "1536x1024 landscape",
-        "text": "standing, side view: all four legs visible, near and far legs slightly apart; all four feet "
-        "flat on an invisible horizontal ground line, soles at the same height; head held at its natural "
-        "height; tail in its natural relaxed carry for this species; no ground, grass, rock or snow drawn.",
-    },
-    "upright-kangaroo": {
-        "canvas": "1024x1536 portrait",
-        "text": "resting upright on its long hind feet, side view: hind feet flat on an invisible horizontal "
-        "ground line, the tail lying along that line behind it so feet and tail form a tripod; forearms held "
-        "loosely in front of the chest; no ground drawn.",
-    },
-    "walking-primate": {
-        "canvas": "1536x1024 landscape",
-        "text": "walking on all fours, side view: both hands and both feet flat on an invisible horizontal "
-        "ground line; tail in its natural carry for this species; the groin covered by the hind leg, no genitals "
-        "visible; no branch or ground drawn.",
-    },
-    "swimming": {
-        "canvas": "1536x1024 landscape",
-        "text": "swimming, seen exactly from the side: body horizontal and straight, mouth closed with no teeth showing, flippers "
-        "relaxed, tail flukes horizontal and seen edge-on; no water, splash, bubbles or light rays drawn.",
-    },
-    "hauled-out-seal": {
-        "canvas": "1536x1024 landscape",
-        "text": "lying on its belly, side view, on an invisible horizontal ground line; head and chest raised "
-        "on the front flippers; hind flippers together behind; no rock, sand or water drawn.",
-    },
-    "upright-sea-lion": {
-        "canvas": "1536x1024 landscape",
-        "text": "propped upright on its front flippers, side view, on an invisible horizontal ground line; "
-        "head raised; hind flippers turned forward under the body; no rock or water drawn.",
-    },
-    "floating-back": {
-        "canvas": "1536x1024 landscape",
-        "text": "floating on its back, seen from the side: head raised and turned toward the viewer, front "
-        "paws resting on the chest, hind feet raised at the far end; no water drawn.",
-    },
-    "flying-bat": {
-        "canvas": "1536x1024 landscape",
-        "text": "in flight, seen from below and slightly in front, wings fully spread and symmetrical so the "
-        "wing membranes, fingers and the membrane between the legs are visible; head turned toward the viewer "
-        "with the face, ears and nose leaf (if any) fully visible; no background drawn.",
-    },
-    "hanging": {
-        "canvas": "1536x1024 landscape",
-        "text": "hanging below one short, straight, horizontal branch by all four limbs, back toward the "
-        "ground, head turned toward the viewer; draw only that plain bare branch, cut off cleanly at both "
-        "ends just beyond the hands and feet; no leaves.",
-    },
-    "clinging-trunk": {
-        "canvas": "1024x1536 portrait",
-        "text": "clinging to a short upright section of a smooth tree trunk, side view, head turned toward "
-        "the viewer; draw only that plain trunk section, cut off flat at the top and bottom; no leaves.",
-    },
-}
+# Pose rules (the mammal version of the bird repo's standard poses, or the butterfly ones), from groups.py.
+POSES = GROUP["poses"]
 TALL = {"Giraffa giraffa", "Giraffa tippelskirchi"}  # standing, but needs a portrait canvas
 
 
@@ -221,13 +171,13 @@ def species_counts(params, count, refresh):
 
 
 def top_species(count, refresh):
-    rows = species_counts({"taxon_id": MAMMALIA, "quality_grade": "research"}, count + 20, refresh)
+    rows = species_counts({"taxon_id": TAXON, "quality_grade": "research"}, count + 20, refresh)
     return [(r["taxon"]["id"], r["count"]) for r in rows if r["taxon"]["rank"] == "species"][:count]
 
 
 def place_species(place, count, refresh):
     """The top species in one iNaturalist place, as taxon IDs in order."""
-    q = urllib.parse.urlencode({"taxon_id": MAMMALIA, "quality_grade": "research", "place_id": place, "per_page": 200})
+    q = urllib.parse.urlencode({"taxon_id": TAXON, "quality_grade": "research", "place_id": place, "per_page": 200})
     rows = fetch(f"{INAT}/observations/species_counts?{q}", refresh)["results"]
     return [r["taxon"]["id"] for r in rows if r["taxon"]["rank"] == "species"][:count]
 
@@ -313,7 +263,7 @@ def elton_masses(refresh):
 # iNat annotation value IDs (GET /v1/controlled_terms). A reference must show a live animal, not
 # tracks, scat or bones, and not a juvenile; where the card draws a male, annotated females are
 # skipped and annotated males come first.
-SKIP_VALUES = {19, 25, 26, 27, 28, 31, 35, 8}  # dead, scat, track, bone, molt, hair, construction, juvenile
+SKIP_VALUES = GROUP["skip_values"]  # e.g. dead, scat, track, bone, juvenile; for butterflies also egg, larva, pupa
 MALE, FEMALE = 11, 10
 
 
@@ -358,7 +308,8 @@ COMMONS_SKIP = re.compile(
     r"specimens?|museum|drawings?|illustrations?|painting|engraving|lithograph|plates?|stamps?|coins?|logo|"
     r"diagram|x-ray|hunting|hunted|trophy|juveniles?|fawns?|calf|calves|cubs?|baby|babies|pups?|joeys?|"
     r"leucistic|albino|melanistic|spectrogram|sonogram|audio|costumes?|toys?|plush|statues?|sculptures?|"
-    r"mascots?|dolls?|figurines?|easter|cartoon|emoji|tattoo)\b|\.(svg|gif|tiff?|webm|ogg|ogv|pdf|djvu)$",
+    r"mascots?|dolls?|figurines?|easter|cartoon|emoji|tattoo"
+    + (r"|" + GROUP["commons_skip_extra"] if GROUP["commons_skip_extra"] else "") + r")\b|\.(svg|gif|tiff?|webm|ogg|ogv|pdf|djvu)$",
     re.I,
 )
 
@@ -669,19 +620,14 @@ def corrections_block(card):
     return ("\n\nCorrections (these win over anything above):\n" + "\n".join(f"- {c}" for c in fixes)) if fixes else ""
 
 
-IMAGE_NOTE = """Image 1: reference photos of this species (several may be combined). Use them only
-to check coat colour, markings, head, ears, horns or antlers, legs, feet, tail and
-proportions; pose and angle follow the written rules, don't copy the photos; don't
-draw watermarks, text, collars, tags or people from the photos."""
-TEXT_ONLY_NOTE = """No reference photo: draw this species from the description below and what is
-known about it; where the description is silent, keep to the plainest look typical
-of its genus rather than inventing marks."""
+PROMPT = GROUP["prompt"]
 
 
 def render_prompt(rec, card, similar_name):
     pose = POSES[card["pose"]]
-    image_note = IMAGE_NOTE if rec["sticker"]["reference"] else TEXT_ONLY_NOTE
+    image_note = PROMPT["image_note"] if rec["sticker"]["reference"] else PROMPT["text_only_note"]
     canvas = "1024x1536 portrait" if rec["scientificName"] in TALL else pose["canvas"]
+    style = PROMPT["style"].format(canvas=canvas)
     sim = f"{similar_name}, {card['similar']}" if similar_name else card["similar"]
     return f"""# {rec['names'].get('en') or rec['scientificName']} · *{rec['scientificName']}*
 
@@ -690,24 +636,13 @@ def render_prompt(rec, card, similar_name):
 {"Attach the reference photos listed below as image 1 (one image, or a board of several)." if rec["sticker"]["reference"] else "No reference photo was found: generate from the text alone."}
 
 ```
-TAIL: draw the whole tail at its true length and shape for this species. The canvas
-has room on purpose: never shorten, curl or crop the tail, ears, horns or antlers to
-make them fit.
+{PROMPT["rule"]}
 
 {image_note}
 
-{canvas} canvas. Draw only one animal, complete and centred, with space all around;
-nose, ears, feet and tail tip inside the frame. The whole background flat light grey
-#D9D9D9, no shadow; no white outline or sticker border around the animal. Realistic
-photographic look, crisp fur, like a standard image in an authoritative field guide;
-not an illustration, not a cartoon. Rules: head toward the left of the frame, camera
-at the animal's eye level, body turned slightly toward the viewer, about 15 degrees;
-head in profile or three-quarter view, with the eye, ears and muzzle fully visible;
-mouth closed. No text, labels, captions, diagrams, comparison panels or insets anywhere. Fur lies naturally and follows the body; don't add grid, scale or
-ring textures the species doesn't have; spots and stripes vary naturally in size and spacing like on a real
-animal, never in neat dot grids or a checkerboard.
+{style}
 
-This animal: {rec['names'].get('en') or rec['scientificName']}, {rec['scientificName']}. Draw the {card['draw']}.
+This {PROMPT['subject']}: {rec['names'].get('en') or rec['scientificName']}, {rec['scientificName']}. Draw the {card['draw']}.
 Pose: {pose['text']}
 Key points: {card['marks']}.
 Difference from the most similar species (must be shown): {card['difference']}
@@ -720,12 +655,7 @@ Difference from the most similar species (must be shown): {card['difference']}
 
 ## Review
 
-Score 0–4 on each: identification, coat and markings, head (eyes, ears, muzzle,
-horns or antlers), legs, feet and tail, proportions. Passes only if every score is
-at least 3, identification is 4, and it would work as this species' plate in a field
-guide. If it fails, write 1–3 corrections as sentences that can go straight into the
-prompt (e.g. "tail about a third of the body length, held low"), add them under
-"Corrections (these win over anything above):" and generate again.
+{PROMPT["review"]}
 """
 
 
@@ -803,7 +733,7 @@ def main():
     ids = [tid for tid, _ in top]
     taxa = taxa_details(ids, args.refresh)
     wd = wikidata_ids(ids, args.refresh)
-    masses = elton_masses(args.refresh)
+    masses = elton_masses(args.refresh) if GROUP["body_mass"] else {}
     review_path = DATA / "review.json"  # written by scripts/finish.py
     reviews = json.loads(review_path.read_text()) if review_path.exists() else {}
     english = {}
@@ -892,7 +822,7 @@ def main():
                 "conservation": {"iucn": iucn_status(t)},
                 "fieldMarks": card,
                 "sticker": {
-                    "file": f"stickers/{order}/{family}/{stem}.webp",
+                    "file": GROUP["stickers"].format(order=order, family=family, stem=stem),
                     "status": "pending",
                     "kind": "ai-illustration",
                     "reviewScore": None,
@@ -958,7 +888,8 @@ def main():
 
     print(f"\n{len(records)} species, {len(locales)} name locales")
     print("no field-mark card:", missing_cards or "none")
-    print("no EltonTraits mass:", missing_mass or "none")
+    if GROUP["body_mass"]:
+        print("no EltonTraits mass:", missing_mass or "none")
     print("no reusable reference photo:", [r["scientificName"] for r in records if not r["sticker"]["reference"]] or "none")
 
 

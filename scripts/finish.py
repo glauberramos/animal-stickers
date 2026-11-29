@@ -23,6 +23,12 @@ import numpy as np
 from PIL import Image, ImageFilter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+import sys  # noqa: E402
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from groups import GROUP  # noqa: E402  (STICKER_GROUP picks mammals or butterflies)
+
+DATA = GROUP["data"]
 BACKGROUND = np.array([0xD9, 0xD9, 0xD9], float)
 TOLERANCE = 18  # max RGB distance from the background grey that still counts as background
 THIN = 5  # at the final scale, parts thinner than this (whiskers) get no outline of their own
@@ -170,14 +176,14 @@ def main():
 
     if not args.recut and not args.score:
         raise SystemExit("--score is required")
-    species = {s["id"]: s for s in json.loads((ROOT / "data/species.json").read_text())["species"]}
+    species = {s["id"]: s for s in json.loads((DATA / "species.json").read_text())["species"]}
     rec = species.get(args.id)
     if not rec:
         raise SystemExit(f"{args.id} is not in data/species.json")
     out = ROOT / rec["sticker"]["file"]
     out.parent.mkdir(parents=True, exist_ok=True)
     title = f"{rec['names'].get('en')} ({rec['scientificName']})"
-    review_path = ROOT / "data/review.json"
+    review_path = DATA / "review.json"
     review = json.loads(review_path.read_text()) if review_path.exists() else {}
     if args.recut:
         args.model = review.get(args.id, {}).get("model", args.model)
