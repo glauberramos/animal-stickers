@@ -1,5 +1,77 @@
 {
+ "Abisara_echerius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Acraea_andromacha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Acraea_horta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Acraea_terpsicore": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Acytolepis_puspa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Adelpha_californica": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Adelpha_eulalia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aglais_caschmirensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Aglais_io": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aglais_milberti": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -15,7 +87,1143 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Agriades_glandon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ampittia_dioscorides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anaea_aidea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anaea_andria": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anartia_amathea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anartia_fatima": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anartia_jatrophae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anatrytone_logan": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ancyloxypha_numitor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anteos_clorinde": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthanassa_texana": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthanassa_tulcis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthene_emolus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthocharis_cardamines": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthocharis_julia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthocharis_midea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Anthocharis_sara": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Apatura_ilia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Apatura_iris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aphantopus_hyperantus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Apodemia_virgulti": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aporia_crataegi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Appias_lyncida": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Appias_olferna": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Araschnia_levana": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Archonias_nimbice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_adippe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_aglaja": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_aphrodite": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_atlantis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_callippe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_cybele": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_hesperis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_hydaspe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_hyperbius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_mormonia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_niobe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_pandora": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_paphia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Argynnis_zerene": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ariadne_ariadne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ariadne_merione": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aricia_agestis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Aricia_cramera": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ascia_monuste": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Asterocampa_celtis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Asterocampa_clyton": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Asterocampa_leilia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Atalopedes_huron": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Athyma_nefte": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Athyma_selenophora": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Atlides_halesus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Battus_philenor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Battus_polydamas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Belenois_aurota": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Belenois_creona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Belenois_java": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Biblis_hyperia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Bicyclus_safitza": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_bellona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_chariclea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_dia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_epithore": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_euphrosyne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_myrina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Boloria_selene": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Borbo_cinnara": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Brenthis_daphne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Brenthis_ino": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Brephidium_exilis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Brintesia_circe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Burnsius_albezens": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Burnsius_communis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Burnsius_oileus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Burnsius_orcus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Burnsius_orcynoides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cacyreus_marshalli": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Calephelis_nemesis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Caligo_telamonius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_augustinus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_dumetorum": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_eryphon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_gryneus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_henrici": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_niphon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Callophrys_rubi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Calpodes_ethlius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Calycopis_cecrops": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Calycopis_isobeon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Carcharodus_alceae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Carterocephalus_mandan": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Carterocephalus_palaemon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Castalius_rosimon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Catochrysops_strabo": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Catonephele_numilia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Catopsilia_florella": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Catopsilia_pomona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Catopsilia_pyranthe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cecropterus_dorantes": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cecropterus_lyciades": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cecropterus_pylades": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Celastrina_argiolus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Celastrina_echo": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Celastrina_lucia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Celastrina_neglecta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cephrenes_augiades": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cepora_nerissa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cercyonis_oetus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cercyonis_pegala": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Charaxes_bernardus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Charaxes_jasius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chilades_lajus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chioides_albofasciatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_ehrenbergii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_harrisii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_janais": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_lacinia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_nycteis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_palla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Chlosyne_theona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Choranthus_capucinus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Coenonympha_arcania": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Coenonympha_california": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Coenonympha_glycerion": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Coenonympha_pamphilus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colias_crocea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colias_eurytheme": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colias_hyale": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colias_philodice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colias_poliographus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Colobura_dirce": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cupha_erymanthis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cupido_minimus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cyaniris_semiargus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cyllopsis_gemma": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Cyrestis_thyodamas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_affinis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_chrysippus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_eresimus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_erippus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_genutia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_gilippus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Danaus_petilia": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -31,7 +1239,111 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Delias_eucharis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Delias_hyparete": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Delias_pasithoe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Dione_juno": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Dione_moneta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Dione_vanillae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Doleschallia_bisaltide": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Doxocopa_laurentia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Dryadula_phaetusa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Dryas_iulia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Dynamine_postverta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eantis_tamenund": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Echinargus_isola": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Elymnias_hypermnestra": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -47,7 +1359,879 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Erebia_aethiops": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erebia_epipsodea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erebia_euryale": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erebia_ligea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erebia_medusa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_baptisiae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_brizo": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_funeralis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_horatius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_icelus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_juvenalis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_propertius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_tages": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Erynnis_tristis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euchrysops_cnejus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eueides_isabella": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eumaeus_atala": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_anicia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_aurinia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_chalcedona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_colon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_editha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphydryas_phaeton": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euphyes_vestris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euploea_core": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euploea_corinna": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euploea_midamus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euploea_mulciber": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euploea_tulliolus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euptoieta_claudia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euptoieta_hegesia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_blanda": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_brigitta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_daira": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_hecabe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_lisa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_mandarina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_mexicana": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_nicippe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurema_proterpia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Eurytides_marcellus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Euthalia_aconthea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Everes_amyntula": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Everes_argiades": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Everes_comyntas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Faunis_eumeus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Favonius_quercus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Feniseca_tarquinius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Geitoneura_acantha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Geitoneura_klugii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Glaucopsyche_alexis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Glaucopsyche_lygdamus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Gonepteryx_cleopatra": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Gonepteryx_rhamni": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Graphium_agamemnon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Graphium_anthedon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Graphium_doson": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Graphium_sarpedon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hamadryas_amphinome": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hamadryas_februa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hamadryas_feronia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hamearis_lucina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hebomoia_glaucippe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hedone_vibex": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliconius_charithonia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliconius_erato": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliconius_ethilla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliconius_sara": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliopetes_ericetorum": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliopetes_laviana": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliophorus_epicles": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heliophorus_ila": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hemiargus_ceraunus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hemiargus_hanno": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heraclides_anchisiades": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heraclides_cresphontes": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heraclides_rumiko": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heraclides_thoas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hermeuptychia_sosybius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hesperia_colorado": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hesperia_comma": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hestina_assimilis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heteronympha_merope": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Heteropterus_morpheus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hipparchia_fidia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hipparchia_semele": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hipparchia_statilinus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Historis_odius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Hylephila_phyleus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypanartia_lethe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypocysta_metirius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypolimnas_anomala": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypolimnas_bolina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypolimnas_misippus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Hypolycaena_erylus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Iambrix_salsala": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Icaricia_acmon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Icaricia_icarioides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Icaricia_lupini": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Icaricia_saepiolus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ideopsis_similis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Iphiclides_feisthamelii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Iphiclides_podalirius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Issoria_lathonia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ixias_pyrene": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Jamides_alecto": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Jamides_bochus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Jamides_celeno": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_almana": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_atlites": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -63,7 +2247,423 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Junonia_genoveva": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_grisea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_hedonia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_hierta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_iphita": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_lemonias": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_natalica": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_neildi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_oenone": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_orithya": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Junonia_villida": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Kaniska_canace": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Kricogonia_lyside": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lampides_boeticus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lasiommata_maera": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lasiommata_megera": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lebadea_martha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptidea_sinapis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptophobia_aripa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptosia_nina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptotes_cassius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptotes_marina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptotes_pirithous": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Leptotes_plinius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lerema_accius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lerodea_eufala": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lethe_anthedon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lethe_appalachia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lethe_confusa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lethe_europa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lethe_eurydice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lexias_pardalis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Libythea_celtis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Libytheana_carinenta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_archippus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Limenitis_arthemis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_camilla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_lorquini": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_populi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_reducta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limenitis_weidemeyerii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Limochores_mystic": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lon_hobomok": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lon_melane": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lon_taxiles": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lon_zabulon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lopinga_achine": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Loxura_atymnus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Luthrodes_pandava": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lycaena_alciphron": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lycaena_dispar": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lycaena_hippothoe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lycaena_hypophlaeas": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -79,7 +2679,279 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Lycaena_tityrus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Lycaena_virgaureae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Maniola_jurtina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Marpesia_chiron": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Marpesia_petreus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Mechanitis_polymnia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Megisba_malaya": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Megisto_cymela": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melanargia_galathea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melanargia_lachesis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melanis_pixe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melanitis_leda": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melanitis_phedima": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melitaea_athalia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melitaea_cinxia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melitaea_diamina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melitaea_didyma": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Melitaea_phoebe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Mestra_amymone": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Microtia_elva": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Minois_dryas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Moduza_procris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Morpho_helenor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Mycalesis_mineus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Mycalesis_mucianus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Mylothris_agathina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Myscelia_ethusa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nacaduba_berenice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nacaduba_kurava": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nathalis_iole": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Neophasia_menapia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Neopithecops_zalmora": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Neptis_hylas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Neptis_rivularis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Neptis_sappho": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -95,7 +2967,239 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Nymphalis_californica": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nymphalis_l-album": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nymphalis_polychloros": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Nymphalis_xanthomelas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Oarisma_aurantiaca": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Oarisma_minima": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ochlodes_sylvanoides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ocybadistes_walkeri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Orsotriaena_medus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ortilia_ithra": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pachliopta_aristolochiae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pachliopta_hector": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Panoquina_ocola": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_aegeus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_agenor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_anactus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_bianor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_canadensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_clytia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_demodocus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_demoleus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_eurymedon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_garamas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Papilio_glaucus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_helenus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_machaon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_multicaudata": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_palamedes": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_paris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_polytes": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -111,7 +3215,223 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Papilio_protenor": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_rutulus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_solstitius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_troilus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Papilio_xuthus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parantica_aglea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Pararge_aegeria": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pareronia_anais": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parnara_guttata": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parnassius_apollo": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parnassius_clodius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parnassius_mnemosyne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parnassius_smintheus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parrhasius_m-album": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Parthenos_sylvia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pelopidas_mathias": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phaedyma_columella": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phalanta_phalantha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phoebis_agarithe": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phoebis_philea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phoebis_sennae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pholisora_catullus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phulia_mercedis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phyciodes_cocyta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phyciodes_graphica": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phyciodes_mylitta": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phyciodes_phaon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Phyciodes_pulchella": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -127,7 +3447,135 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Pieris_canidia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pieris_mannii": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pieris_marginalis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pieris_napi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pieris_oleracea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Pieris_rapae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Plebejus_anna": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Plebejus_argus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Plebejus_argyrognomon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Plebejus_idas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Plebejus_melissa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Poanes_viator": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polites_egeremet": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polites_otho": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polites_peckius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polites_sabuleti": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polites_themistocles": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -143,7 +3591,327 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Polygonia_c-aureum": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_comma": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_faunus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_gracilis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_interrogationis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_progne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polygonia_satyrus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polyommatus_amandus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polyommatus_bellargus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Polyommatus_coridon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Polyommatus_icarus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pontia_daplidice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pontia_edusa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pontia_occidentalis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pontia_protodice": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Prosotas_dubiosa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Prosotas_nora": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pseudozizeeria_maha": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pyrgus_malvae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pyrgus_malvoides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pyronia_bathseba": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pyronia_cecilia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Pyronia_tithonus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Rapala_manea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Riodina_lysippoides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_calanus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_esculi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_favonius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_ilicis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_liparops": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_saepium": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_spini": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_titus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Satyrium_w-album": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Scolitantides_orion": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Siproeta_epaphus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Siproeta_stelenes": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Smyrna_blomfildia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Spialia_sertorius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Spicauda_procne": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Strymon_istapa": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
@@ -159,6 +3927,222 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Suastus_gremius": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Suniana_sunias": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Symbrenthia_lilaea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tagiades_litigiosa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Talicada_nyseus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tanaecia_lepidea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tegosa_claudina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Telchinia_issoria": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Telchinia_serena": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tharsalea_helloides": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tharsalea_heteronea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tharsalea_hyllus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tharsalea_mariposa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Thecla_betulae": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Theclinesthes_serpentatus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Thymelicus_acteon": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Thymelicus_lineola": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Thymelicus_sylvestris": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tirumala_hamata": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tirumala_limniace": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tirumala_septentrionis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Tisiphone_abeona": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Trapezites_symmomus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Troides_helena": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Udaspes_folus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Urbanus_proteus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_annabella": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Vanessa_atalanta": {
   "status": "approved",
   "reviewScore": 90,
@@ -167,7 +4151,175 @@
   "generated": "2026-11-29",
   "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
  },
+ "Vanessa_braziliensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
  "Vanessa_cardui": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_carye": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_gonerilla": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_indica": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_itea": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_kershawi": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vanessa_virginiensis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vernia_verna": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Vindula_dejone": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Xenophanes_tryxus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ypthima_baldus": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Ypthima_huebneri": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zeltus_amasa": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zemeros_flegyas": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zerene_cesonia": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zerynthia_polyxena": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zerynthia_rumina": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zizeeria_karsandra": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zizeeria_knysna": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zizina_otis": {
+  "status": "approved",
+  "reviewScore": 90,
+  "meetsQualityBar": true,
+  "model": "gpt-image-2.5-flare (medium)",
+  "generated": "2026-11-29",
+  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+ },
+ "Zizula_hylax": {
   "status": "approved",
   "reviewScore": 90,
   "meetsQualityBar": true,
