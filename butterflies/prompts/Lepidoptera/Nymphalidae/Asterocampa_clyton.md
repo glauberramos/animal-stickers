@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): upperside is plainer t
 
 ## References
 
-- [Greg Hume](https://commons.wikimedia.org/wiki/File:TE-dorsal.jpg), CC BY-SA 3.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/TE-dorsal.jpg/1280px-TE-dorsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Kristof Zyskowski &amp; Yulia Bereshpolova](https://commons.wikimedia.org/wiki/File:Asterocampa_clyton_louisa_(Tawny_Emperor)_female.jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Asterocampa_clyton_louisa_%28Tawny_Emperor%29_female.jpg/1280px-Asterocampa_clyton_louisa_%28Tawny_Emperor%29_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [xpda](https://commons.wikimedia.org/wiki/File:Asterocampa_clyton_P1080800a.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Asterocampa_clyton_P1080800a.jpg/1280px-Asterocampa_clyton_P1080800a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Kevin D. Arvin, , Bugwood.org](https://commons.wikimedia.org/wiki/File:Asterocampa_clyton.jpg), CC BY 3.0 us · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Asterocampa_clyton.jpg/500px-Asterocampa_clyton.jpg)
+- [Laura Gaudette](https://www.inaturalist.org/observations/56026204), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/89251528/large.jpeg)
+- [Daniel S. Katz](https://www.inaturalist.org/observations/173691578), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/301662204/large.jpeg)
+- [Rodolfo Salinas Villarreal](https://www.inaturalist.org/observations/182880764), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/318950567/large.jpg)
+- [Chris Acree](https://www.inaturalist.org/observations/294641580), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/530348846/large.jpg)
 
 ## Review
 

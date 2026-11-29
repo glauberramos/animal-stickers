@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): underside has cleaner,
 
 ## References
 
-- [Sandipoutsider](https://commons.wikimedia.org/wiki/File:Open_wing_Mud_puddle_activity_of_Lampides_boeticus_(Linnaeus,_1767)_%E2%80%93_Pea_Blue_(Male)_WLB_DSC_7797.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg/1280px-Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Alpsdake](https://commons.wikimedia.org/wiki/File:Lampides_boeticus_2011-11-03.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Lampides_boeticus_2011-11-03.jpg/960px-Lampides_boeticus_2011-11-03.jpg)
-- [B Savit](https://commons.wikimedia.org/wiki/File:Close_wing_nectaring_position_of_Lampides_boeticus_(Linnaeus,_1767)_-_Pea_Blue.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg/1280px-Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Zeynel Cebeci](https://commons.wikimedia.org/wiki/File:Lampides_boeticus_-_Lampides_01-1.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lampides_boeticus_-_Lampides_01-1.jpg/1280px-Lampides_boeticus_-_Lampides_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Mike Kerry](https://www.inaturalist.org/photos/94496622), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/94496622/large.jpg)
+- [Afsar Nayakkan](https://www.inaturalist.org/observations/273634357), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/492111997/large.jpeg)
+- [SteveM4560](https://www.inaturalist.org/observations/217851185), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/385446127/large.jpg)
+- [Liubov Ilminska](https://www.inaturalist.org/observations/237968134), CC0 · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/423583466/large.jpeg)
 
 ## Review
 

@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): male is much whiter, w
 
 ## References
 
-- [Vijaybarve](https://commons.wikimedia.org/wiki/File:VB_078_Common_Albatross_Female.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/VB_078_Common_Albatross_Female.jpg/500px-VB_078_Common_Albatross_Female.jpg)
-- [Vinayaraj](https://commons.wikimedia.org/wiki/File:Appias_albina_swinhoei_Moore,_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_(6).jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Appias_albina_swinhoei_Moore%2C_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_%286%29.jpg/1280px-Appias_albina_swinhoei_Moore%2C_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Haneesh K M.](https://commons.wikimedia.org/wiki/File:Common_Albatross,_Appias_albina_female_(5220505435).jpg), CC0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Common_Albatross%2C_Appias_albina_female_%285220505435%29.jpg/1280px-Common_Albatross%2C_Appias_albina_female_%285220505435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Hsu Hong Lin from 南投縣集集鎮, 中華民國](https://commons.wikimedia.org/wiki/File:120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61(%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D)_(19043535705).jpg), CC BY 2.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61%28%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D%29_%2819043535705%29.jpg/1280px-120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61%28%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D%29_%2819043535705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Gerard Chartier](https://www.inaturalist.org/observations/62767664), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/100626473/large.jpg)
+- [Tejas M](https://www.inaturalist.org/observations/188639562), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/330226736/large.jpeg)
+- [Dinesh Valke](https://www.inaturalist.org/observations/69294496), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/112417609/large.jpg)
+- [Firos AK](https://www.inaturalist.org/observations/19529278), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/30054781/large.jpeg)
 
 ## Review
 

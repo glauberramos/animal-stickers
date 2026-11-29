@@ -2,7 +2,7 @@
  "version": "0.10.0-draft",
  "taxonomy": "iNaturalist",
  "count": 1000,
- "built": "2026-11-28",
+ "built": "2026-11-29",
  "species": [
   {
    "id": "Danaus_plexippus",
@@ -7728,36 +7728,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Open_wing_Mud_puddle_activity_of_Lampides_boeticus_(Linnaeus,_1767)_%E2%80%93_Pea_Blue_(Male)_WLB_DSC_7797.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg/1280px-Open_wing_Mud_puddle_activity_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_%E2%80%93_Pea_Blue_%28Male%29_WLB_DSC_7797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Sandipoutsider",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Sandipoutsider, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/94496622",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/94496622/large.jpg",
+       "author": "Mike Kerry",
+       "license": "CC BY",
+       "attribution": "(c) Mike Kerry, some rights reserved (CC BY), uploaded by Mike Kerry"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Lampides_boeticus_2011-11-03.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Lampides_boeticus_2011-11-03.jpg/960px-Lampides_boeticus_2011-11-03.jpg",
-       "author": "Alpsdake",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Alpsdake, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/273634357",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/492111997/large.jpeg",
+       "author": "Afsar Nayakkan",
+       "license": "CC BY",
+       "attribution": "(c) Afsar Nayakkan, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Close_wing_nectaring_position_of_Lampides_boeticus_(Linnaeus,_1767)_-_Pea_Blue.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg/1280px-Close_wing_nectaring_position_of_Lampides_boeticus_%28Linnaeus%2C_1767%29_-_Pea_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "B Savit",
-       "license": "CC BY-SA 4.0",
-       "attribution": "B Savit, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/217851185",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/385446127/large.jpg",
+       "author": "SteveM4560",
+       "license": "CC BY",
+       "attribution": "(c) SteveM4560, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Lampides_boeticus_-_Lampides_01-1.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lampides_boeticus_-_Lampides_01-1.jpg/1280px-Lampides_boeticus_-_Lampides_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Zeynel Cebeci",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/237968134",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/423583466/large.jpeg",
+       "author": "Liubov Ilminska",
+       "license": "CC0",
+       "attribution": "no rights reserved"
       }
      ]
     },
@@ -8538,36 +8538,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:TE-dorsal.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/TE-dorsal.jpg/1280px-TE-dorsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Greg Hume",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Greg Hume, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/56026204",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/89251528/large.jpeg",
+       "author": "Laura Gaudette",
+       "license": "CC BY",
+       "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Asterocampa_clyton_louisa_(Tawny_Emperor)_female.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Asterocampa_clyton_louisa_%28Tawny_Emperor%29_female.jpg/1280px-Asterocampa_clyton_louisa_%28Tawny_Emperor%29_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Kristof Zyskowski &amp; Yulia Bereshpolova",
-       "license": "CC BY 2.0",
-       "attribution": "Kristof Zyskowski &amp; Yulia Bereshpolova, CC BY 2.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/173691578",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/301662204/large.jpeg",
+       "author": "Daniel S. Katz",
+       "license": "CC BY",
+       "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Asterocampa_clyton_P1080800a.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Asterocampa_clyton_P1080800a.jpg/1280px-Asterocampa_clyton_P1080800a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "xpda",
-       "license": "CC BY-SA 4.0",
-       "attribution": "xpda, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/182880764",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/318950567/large.jpg",
+       "author": "Rodolfo Salinas Villarreal",
+       "license": "CC BY",
+       "attribution": "(c) Rodolfo Salinas Villarreal, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Asterocampa_clyton.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Asterocampa_clyton.jpg/500px-Asterocampa_clyton.jpg",
-       "author": "Kevin D. Arvin, , Bugwood.org",
-       "license": "CC BY 3.0 us",
-       "attribution": "Kevin D. Arvin, , Bugwood.org, CC BY 3.0 us, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/294641580",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/530348846/large.jpg",
+       "author": "Chris Acree",
+       "license": "CC BY-SA",
+       "attribution": "(c) Chris Acree, some rights reserved (CC BY-SA)"
       }
      ]
     },
@@ -33083,36 +33083,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Bolboreta_Mandaio_(Galicia)_07-05-2006_1.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg/500px-Bolboreta_Mandaio_%28Galicia%29_07-05-2006_1.jpg",
-       "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia), CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/75382952",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/75382952/large.jpg",
+       "author": "xulescu_g",
+       "license": "CC BY-SA",
+       "attribution": "(c) xulescu_g, some rights reserved (CC BY-SA), uploaded by xulescu_g"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Alexis-Bl%C3%A4uling_(Glaucopsyche_alexis)_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_(cropped).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg/1280px-Alexis-Bl%C3%A4uling_%28Glaucopsyche_alexis%29_im_FFH-Gebiet_Taubergrund_Weikersheim-Niederstetten_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Peter Mühleck",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Peter Mühleck, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/12047803",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/12047803/large.jpg",
+       "author": "Kostas Zontanos",
+       "license": "CC BY",
+       "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg/1280px-Butterfly_Green-underside_Blue_-_Glaucopsyche_alexis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Zeynel Cebeci",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/361551050",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/659836605/large.jpg",
+       "author": "Gilles San Martin",
+       "license": "CC BY-SA",
+       "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Butterfly_atop_Vesuvius_(5948972279).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Butterfly_atop_Vesuvius_%285948972279%29.jpg/1280px-Butterfly_atop_Vesuvius_%285948972279%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Thomas Shahan",
-       "license": "CC BY 2.0",
-       "attribution": "Thomas Shahan, CC BY 2.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/4751183",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/5777847/large.jpeg",
+       "author": "purperlibel",
+       "license": "CC BY-SA",
+       "attribution": "(c) purperlibel, some rights reserved (CC BY-SA)"
       }
      ]
     },
@@ -54060,36 +54060,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hipparchia_fagi1.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hipparchia_fagi1.jpg/500px-Hipparchia_fagi1.jpg",
-       "author": "J.F. Gaffard Jeffdelonge at fr.wikipedia",
-       "license": "CC BY-SA 3.0",
-       "attribution": "J.F. Gaffard Jeffdelonge at fr.wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/8638565",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/8638565/large.jpg",
+       "author": "Dumi",
+       "license": "CC BY-SA",
+       "attribution": "(c) Dumi, some rights reserved (CC BY-SA)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:20_-_Sumska_skrivalica_(Hipparchia_fagi).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/20_-_Sumska_skrivalica_%28Hipparchia_fagi%29.jpg/1280px-20_-_Sumska_skrivalica_%28Hipparchia_fagi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Misa.stefanovic.07",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Misa.stefanovic.07, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/photos/8638561",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/8638561/large.jpg",
+       "author": "Didier Descouens",
+       "license": "CC BY-SA",
+       "attribution": "(c) Didier Descouens, some rights reserved (CC BY-SA)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fiori_prelibati.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fiori_prelibati.jpg/1280px-Fiori_prelibati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Albarubescens",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Albarubescens, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/401514887",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/736961872/large.jpg",
+       "author": "Matteo Negro",
+       "license": "CC BY-SA",
+       "attribution": "(c) Matteo Negro, some rights reserved (CC BY-SA)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hipparchia_fagi_1.jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hipparchia_fagi_1.jpg/1280px-Hipparchia_fagi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Ivan Medenica",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Ivan Medenica, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/297320444",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/535437219/large.jpg",
+       "author": "naturalist_ua_97",
+       "license": "CC BY",
+       "attribution": "(c) naturalist_ua_97, some rights reserved (CC BY)"
       }
      ]
     },
@@ -78591,36 +78591,36 @@
      "type": "board",
      "items": [
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:VB_078_Common_Albatross_Female.jpg",
-       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/VB_078_Common_Albatross_Female.jpg/500px-VB_078_Common_Albatross_Female.jpg",
-       "author": "Vijaybarve",
-       "license": "CC BY-SA 3.0",
-       "attribution": "Vijaybarve, CC BY-SA 3.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/62767664",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/100626473/large.jpg",
+       "author": "Gerard Chartier",
+       "license": "CC BY",
+       "attribution": "(c) Gerard Chartier, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Appias_albina_swinhoei_Moore,_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_(6).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Appias_albina_swinhoei_Moore%2C_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_%286%29.jpg/1280px-Appias_albina_swinhoei_Moore%2C_1905_%E2%80%93_Sahyadri_Common_Albatross_at_Kottiyoor_Wildlife_Sanctuary_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Vinayaraj",
-       "license": "CC BY-SA 4.0",
-       "attribution": "Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/188639562",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/330226736/large.jpeg",
+       "author": "Tejas M",
+       "license": "CC BY",
+       "attribution": "(c) Tejas M, some rights reserved (CC BY)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Common_Albatross,_Appias_albina_female_(5220505435).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Common_Albatross%2C_Appias_albina_female_%285220505435%29.jpg/1280px-Common_Albatross%2C_Appias_albina_female_%285220505435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Haneesh K M.",
-       "license": "CC0",
-       "attribution": "Haneesh K M., CC0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/69294496",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/112417609/large.jpg",
+       "author": "Dinesh Valke",
+       "license": "CC BY-SA",
+       "attribution": "(c) Dinesh Valke, some rights reserved (CC BY-SA)"
       },
       {
-       "source": "commons",
-       "page": "https://commons.wikimedia.org/wiki/File:120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61(%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D)_(19043535705).jpg",
-       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61%28%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D%29_%2819043535705%29.jpg/1280px-120%E5%B0%96%E7%BF%85%E7%B2%89%E8%9D%B61%28%E9%82%B1%E7%BE%8E%E8%98%AD%E6%94%9D%29_%2819043535705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-       "author": "Hsu Hong Lin from 南投縣集集鎮, 中華民國",
-       "license": "CC BY 2.0",
-       "attribution": "Hsu Hong Lin from 南投縣集集鎮, 中華民國, CC BY 2.0, via Wikimedia Commons"
+       "source": "inaturalist",
+       "page": "https://www.inaturalist.org/observations/19529278",
+       "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/30054781/large.jpeg",
+       "author": "Firos AK",
+       "license": "CC BY",
+       "attribution": "(c) Firos AK, some rights reserved (CC BY)"
       }
      ]
     },

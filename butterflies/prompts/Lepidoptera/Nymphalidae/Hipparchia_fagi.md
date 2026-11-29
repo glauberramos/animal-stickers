@@ -34,10 +34,10 @@ Difference from the most similar species (must be shown): larger and colder grey
 
 ## References
 
-- [J.F. Gaffard Jeffdelonge at fr.wikipedia](https://commons.wikimedia.org/wiki/File:Hipparchia_fagi1.jpg), CC BY-SA 3.0 · [image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hipparchia_fagi1.jpg/500px-Hipparchia_fagi1.jpg)
-- [Misa.stefanovic.07](https://commons.wikimedia.org/wiki/File:20_-_Sumska_skrivalica_(Hipparchia_fagi).jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/20_-_Sumska_skrivalica_%28Hipparchia_fagi%29.jpg/1280px-20_-_Sumska_skrivalica_%28Hipparchia_fagi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Albarubescens](https://commons.wikimedia.org/wiki/File:Fiori_prelibati.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fiori_prelibati.jpg/1280px-Fiori_prelibati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-- [Ivan Medenica](https://commons.wikimedia.org/wiki/File:Hipparchia_fagi_1.jpg), CC BY-SA 4.0 · [image](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hipparchia_fagi_1.jpg/1280px-Hipparchia_fagi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+- [Dumi](https://www.inaturalist.org/photos/8638565), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8638565/large.jpg)
+- [Didier Descouens](https://www.inaturalist.org/photos/8638561), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/8638561/large.jpg)
+- [Matteo Negro](https://www.inaturalist.org/observations/401514887), CC BY-SA · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/736961872/large.jpg)
+- [naturalist_ua_97](https://www.inaturalist.org/observations/297320444), CC BY · [image](https://inaturalist-open-data.s3.amazonaws.com/photos/535437219/large.jpg)
 
 ## Review
 
