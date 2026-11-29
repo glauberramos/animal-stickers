@@ -89,11 +89,11 @@
  },
  "Adelpha_iphicleola": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Adelpha_syma": {
   "status": "approved",
@@ -625,11 +625,11 @@
  },
  "Athyma_cama": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Athyma_nefte": {
   "status": "approved",
@@ -1169,11 +1169,11 @@
  },
  "Catonephele_numilia": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Catopsilia_florella": {
   "status": "approved",
@@ -1417,11 +1417,11 @@
  },
  "Chlosyne_hippodrome": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Chlosyne_hoffmanni": {
   "status": "approved",
@@ -1641,11 +1641,11 @@
  },
  "Cupha_erymanthis": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Cupha_prosope": {
   "status": "approved",
@@ -1897,11 +1897,11 @@
  },
  "Dynamine_tithia": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Eantis_pallida": {
   "status": "approved",
@@ -2169,11 +2169,11 @@
  },
  "Eueides_aliphera": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Eueides_isabella": {
   "status": "approved",
@@ -2353,11 +2353,11 @@
  },
  "Eurema_albula": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Eurema_brigitta": {
   "status": "approved",
@@ -2665,11 +2665,11 @@
  },
  "Hamanumida_daedalus": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Hamearis_lucina": {
   "status": "approved",
@@ -3113,11 +3113,11 @@
  },
  "Hypolimnas_anthedon": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Hypolimnas_bolina": {
   "status": "approved",
@@ -3345,11 +3345,11 @@
  },
  "Junonia_oenone": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Junonia_orithya": {
   "status": "approved",
@@ -3365,7 +3365,7 @@
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "reviewed by Claude against the reference photos and card; passed on round 2 (2026-11-29)"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 3 after a strict re-review (2026-11-29)"
  },
  "Junonia_villida": {
   "status": "approved",
@@ -3401,11 +3401,11 @@
  },
  "Kricogonia_lyside": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Lamproptera_curius": {
   "status": "approved",
@@ -3665,11 +3665,11 @@
  },
  "Lon_taxiles": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Lon_vitellina": {
   "status": "approved",
@@ -3809,11 +3809,11 @@
  },
  "Marpesia_chiron": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Marpesia_petreus": {
   "status": "approved",
@@ -3985,11 +3985,11 @@
  },
  "Mestra_amymone": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Methona_confusa": {
   "status": "approved",
@@ -4177,11 +4177,11 @@
  },
  "Nathalis_iole": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Neope_muirheadii": {
   "status": "approved",
@@ -4257,11 +4257,11 @@
  },
  "Nica_flavilla": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Notocrypta_curvifascia": {
   "status": "approved",
@@ -4857,11 +4857,11 @@
  },
  "Phaedyma_shepherdi": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Phalanta_phalantha": {
   "status": "approved",
@@ -5441,11 +5441,11 @@
  },
  "Riodina_lysippoides": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Rohana_parisatis": {
   "status": "approved",
@@ -5825,11 +5825,11 @@
  },
  "Tanaecia_julii": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Tanaecia_lepidea": {
   "status": "approved",
@@ -6113,11 +6113,11 @@
  },
  "Urbanus_proteus": {
   "status": "approved",
-  "reviewScore": 90,
+  "reviewScore": 85,
   "meetsQualityBar": true,
   "model": "gpt-image-2.5-flare (medium)",
   "generated": "2026-11-29",
-  "note": "made from openly licensed references (2026-11-29); reviewed by Claude against the reference photos and card"
+  "note": "reviewed by Claude against the reference photos and card; redrawn on round 2 after a strict re-review (2026-11-29)"
  },
  "Vanessa_annabella": {
   "status": "approved",

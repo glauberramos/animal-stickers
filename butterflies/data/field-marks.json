@@ -576,7 +576,10 @@
   "marks": "very tiny sulphur with narrow pointed forewings and rounded hindwings; bright lemon-yellow ground colour with a slight orange flush near the forewing base; forewing has a dark gray-black leading edge and a broad black apical patch wrapping around the pointed tip, with two small yellow spots inside the black near the outer edge; hindwing yellow with a narrow black outer border and dark dusting at the base; fringes pale; body slender and yellow-gray; antennae dark with pale clubs",
   "similar": "Pyrisitia lisa",
   "difference": "much smaller, with a sharper pointed forewing and a more solid black apical patch instead of broader rounded yellow wings with lighter black edging",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Lemon-yellow upperside with a black forewing tip, a broad black bar along the trailing (inner) edge of the forewing, and black along the front edge of the hindwing, as in the reference photos."
+  ]
  },
  "Colias philodice": {
   "pose": "open-dorsal",
@@ -632,7 +635,10 @@
   "marks": "large spread-wing skipper; dark chocolate-brown wings; forewing long and pointed with a curved row of three tiny translucent white subapical spots and two or three larger glassy white spots in the middle; hindwing dark brown with two very long, narrow tails projecting from each hindwing; basal half of wings and thorax washed with iridescent blue-green; abdomen stout and dark with bluish green hairs; antennae dark with pale rings and strongly hooked clubs",
   "similar": "Urbanus dorantes",
   "difference": "tails are much longer and thinner; upperside has a stronger blue-green basal sheen and larger glassy forewing spots",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Upperside: brown wings with the bases of both wings and the body shining iridescent blue-green; a band of square translucent white spots across the forewing; long brown hindwing tails."
+  ]
  },
  "Lerema accius": {
   "pose": "open-dorsal",
@@ -1827,7 +1833,10 @@
   "marks": "medium nymphalid with rounded hindwings and slightly pointed forewing tips; warm tawny orange ground colour; forewing has a dark brown costa and blackish apical corner with three small white spots near the tip and one white spot below them; black wavy lines and short black bars cross the orange forewing; hindwing orange with a broad dark brown outer border, a row of six dark submarginal crescents and pale orange lunules along the edge; wing edges scalloped; no tails; body brown-orange; antennae dark with pale-tipped clubs",
   "similar": "Cupha prosope",
   "difference": "forewing apex shows clearer white spots and the upperside is brighter tawny orange with a more even dark hindwing border",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: orange-tawny upperside with a broad pale yellow to cream band crossing the middle of the forewing, a dark brown forewing tip and outer border, and a row of small dark spots on the hindwing."
+  ]
  },
  "Acytolepis puspa": {
   "pose": "open-dorsal",
@@ -2043,7 +2052,10 @@
   "marks": "medium-sized nymphalid with rounded forewings and scalloped hindwings; forewing warm tawny orange over most of the wing, with a dark brown to black apex and outer border; forewing apex has three small white subapical spots; a short dark bar crosses the forewing cell and a few small dark spots sit beyond it; hindwing mostly creamy white to very pale yellow, with a broad orange band along the outer half and a thin dark brown outer edge; hindwing has a row of small dark marginal dots in the orange band; body slim and brown above; antennae dark with pale-tipped clubs",
   "similar": "Anthanassa texana",
   "difference": "hindwing is mostly pale creamy white with a simple orange outer band, not orange-brown and checkered with many black crescent bands",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: upperside pale grey-white to cream on both wings, with a broad orange to apricot band along the outer edge of the hindwing and a few dark spots near the forewing tip; the forewing is not orange."
+  ]
  },
  "Callophrys augustinus": {
   "pose": "closed-lateral",
@@ -2163,7 +2175,10 @@
   "marks": "medium sulphur with pointed forewings and rounded hindwings; upperside pale lemon yellow to creamy white; forewing has a broad black-brown triangular apical patch with a jagged inner edge, a black outer margin, and one round black cell spot; hindwing paler yellow-white with only a thin dark line along the outer edge, strongest near the apex; no tails; body yellow-white and slender; antennae reddish brown with darker clubs",
   "similar": "Phoebis sennae",
   "difference": "smaller and paler, with a sharply jagged black forewing apex and almost unmarked hindwing instead of the larger solid yellow Cloudless Sulphur pattern",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: whitish to very pale greenish-white wings with a soft yellow flush at the base of the forewing; no black forewing tip and no black spot; at most a short black bar on the front edge of the hindwing."
+  ]
  },
  "Papilio paris": {
   "pose": "open-dorsal",
@@ -2515,7 +2530,10 @@
   "marks": "medium daggerwing with angular wings and a long pointed tail on each hindwing plus a shorter tornal point; ground colour bright orange; forewing has a black costa, black apex, and five or six narrow black transverse bands crossing from the costa toward the inner margin, with the outer bands broken into dark bars between veins; hindwing orange with four narrow black bands crossing the wing, a black outer border, and small pale orange spots inside the border; tails black-edged and sharply dagger-like; body dark brown above with orange hairs; antennae black with small clubs",
   "similar": "Marpesia petreus",
   "difference": "has many narrow black bands across both wings; Marpesia petreus is more uniform ruddy orange with fewer, broader dark markings",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Upperside dark chocolate-brown crossed by three or four narrow paler tawny stripes running parallel across both wings; small white spots near the forewing tip; one long thin tail on each hindwing; not bright orange."
+  ]
  },
  "Plebejus idas": {
   "pose": "open-dorsal",
@@ -2611,7 +2629,10 @@
   "marks": "medium pansy with broad rounded wings; forewing dark brown to black with a large violet-blue patch over the basal and inner half, a warm orange-red diagonal band across the outer half, two small white subapical spots near the tip, and small black eyespots ringed orange; hindwing mostly iridescent violet-blue with a broad black outer border, two black eyespots ringed orange in the outer half, and a thin pale fringe; body dark brown with blue sheen; antennae black with pale tips",
   "similar": "Junonia orithya",
   "difference": "forewing has a conspicuous orange-red diagonal band and a large blue inner patch; Junonia orithya male has a stronger white subapical band and a darker, plainer forewing",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: velvety black upperside; a single bright blue spot on each hindwing; white spots and a white band across the forewing tip area; no large blue or purple areas on the forewing and no orange bar."
+  ]
  },
  "Everes amyntula": {
   "pose": "open-dorsal",
@@ -3750,7 +3771,10 @@
   "marks": "very small metalmark with rounded wings held flat; dark chocolate-brown to black ground colour; forewing with a narrow orange-red band across the middle from the leading edge toward the inner edge, plus two tiny white spots near the tip; hindwing with a matching orange-red central patch and a row of minute pale metallic specks just inside the outer margin; outer margins thinly black and slightly scalloped; body slim and dark with a few pale rings; antennae black-and-white ringed with clubbed tips",
   "similar": "Riodina lysippus",
   "difference": "smaller and darker, with a narrow red-orange band and only tiny white apical spots; Riodina lysippus shows larger pale patches and a broader, more conspicuous forewing band",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: dark brown wings crossed by a narrow pale yellow band on each wing, the band edged with a thin red line; the bands are yellow, not orange."
+  ]
  },
  "Myscelia ethusa": {
   "pose": "open-dorsal",
@@ -4073,7 +4097,10 @@
   "marks": "small dark tropical skipper with compact body and pointed forewings; upperside deep chocolate brown; forewing with a diagonal band of semi-transparent white spots, made of two rectangular central spots, one smaller spot below them, and three tiny apical dots near the tip; hindwing plain dark brown with only a faint paler oval patch near the middle and no orange; outer margins smooth, fringes pale buff and lightly checkered; body dark brown and hairy; antennae brown with pale rings and hooked clubs",
   "similar": "Urbanus proteus",
   "difference": "much shorter and rounder, with no long hindwing tails and no greenish body; the forewing has only small glassy white spots instead of the larger spotted long-tailed skipper pattern",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: male upperside bright golden-orange with a dark brown border and a dark brown stigma on the forewing; not plain dark brown."
+  ]
  },
  "Argynnis zerene": {
   "pose": "open-dorsal",
@@ -4353,7 +4380,10 @@
   "marks": "large robust nymphalid; upperside velvety black with metallic blue frosting over the basal half, strongest on the hindwings; each forewing has one broad orange-yellow diagonal band running from the middle of the costa across the outer cell to the inner margin before the tornus, divided by black veins; each hindwing has a broad orange-yellow transverse band across the middle from the inner margin almost to the costa, leaving a black base and a wide black outer border; wing edges slightly scalloped; body black with a bluish sheen; antennae black with clubbed tips",
   "similar": "Catonephele acontius",
   "difference": "has blue-frosted basal scaling and a broader continuous orange band on the hindwing; Catonephele acontius is plainer black with more separated orange patches",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Male as in the reference photos: velvety black wings; one large rounded orange patch in the middle of each forewing and one orange patch in the middle of each hindwing (six orange patches visible in total when open), with a faint blue sheen near the wing bases; no orange band along the forewing tip."
+  ]
  },
  "Hypolimnas anomala": {
   "pose": "open-dorsal",
@@ -4689,7 +4719,10 @@
   "marks": "medium-sized nymphalid with rounded, slightly scalloped wings; warm tawny orange-brown ground colour; every wing covered with many evenly spaced round white spots, each spot encircled by a black ring, giving a guineafowl pattern; forewing has three loose rows of these black-ringed white spots plus smaller spots in the cell; hindwing has four curved rows of black-ringed white spots from base to outer edge; outer margins dark brown with pale scalloped fringe; slender brown body with pale speckling; antennae dark with small clubs",
   "similar": "Precis octavia",
   "difference": "covered evenly with many small black-ringed white spots, not broad orange-red patches or a few large eyespots",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: the ground colour is cool slate grey to grey-brown, not warm tan; covered evenly with many small white dots each ringed in black, in rows across both wings."
+  ]
  },
  "Hypanartia bella": {
   "pose": "open-dorsal",
@@ -5202,14 +5235,14 @@
   "drafted": "gpt-5.5"
  },
  "Eooxylides tharis": {
-  "pose": "open-dorsal",
-  "draw": "adult male, upperside",
+  "pose": "closed-lateral",
+  "draw": "adult, underside (wings closed)",
   "marks": "small imperial lycaenid with angular forewings and tailed hindwings; upperside bright shining sky blue; forewing costa and outer margin broadly dark brown to black; a distinct oval black scent brand sits in the middle of each forewing just below the cell; hindwing mostly blue with a narrow black outer border; hindwing tornus has a black eyespot capped with orange scaling; two fine hindwing tails, one long and one shorter, dark with pale tips; body blue above with dark head and thorax; antennae black and white ringed with clubbed tips",
   "similar": "Eooxylides meduana",
   "difference": "male shows a clear black oval brand on the forewing upperside and a brighter blue ground colour",
   "drafted": "gpt-5.5",
   "corrections": [
-   "Not blue: draw the wings closed (underside) as in the reference photos: forewing and front of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae."
+   "Underside as in the reference photos: forewing and front half of the hindwing bright orange; rear of the hindwing white with black spots and lines; two very long, thin, curled white tails from the hindwing; black-and-white banded antennae."
   ]
  },
  "Limenitis sulpitia": {
@@ -6426,7 +6459,10 @@
   "marks": "medium sister butterfly with velvety black-brown wings; forewing has a curved orange-red band on the outer half from costa toward the middle, three white spots forming a short broken band across the central wing, and two small pale apical spots; hindwing has one broad creamy-white band crossing the middle, nearly straight and widest near the inner margin; outer borders dark with a thin row of pale brown submarginal marks; body dark brown; antennae black with pale clubs",
   "similar": "Adelpha iphiclus",
   "difference": "white hindwing band is broader and straighter, and the orange on the forewing is a compact outer band rather than a more extensive orange patching",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "No tails: hindwing edge rounded and only gently scalloped; dark brown wings with a broad orange patch near the forewing tip and a white band crossing both wings as in the reference photos."
+  ]
  },
  "Myscelia orsis": {
   "pose": "open-dorsal",
@@ -6832,7 +6868,10 @@
   "marks": "medium admiral-like butterfly with angular forewings; ground colour blackish brown; forewing with a broad orange bar through the cell, a row of three large orange rectangular spots forming a broken oblique band from the costa to the middle, two small orange subapical spots near the tip, and a thin orange line near the outer margin; hindwing with one broad straight orange band across the middle from the costa almost to the inner margin and a separate row of small orange lunules just inside the black outer border; wing fringes black and white checkered; body black above; antennae black with pale tips",
   "similar": "Athyma nefte",
   "difference": "orange bands are broader and more staff-like, especially the single straight hindwing band; Athyma nefte has paler, more broken banding",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "Male as in most reference photos: black-brown wings with a broad white band crossing both wings, an orange spot near the forewing tip, and a thin white line along the hindwing edge; not the orange-banded female."
+  ]
  },
  "Amblyscirtes hegon": {
   "pose": "open-dorsal",
@@ -6880,7 +6919,10 @@
   "marks": "medium-large brush-foot with broad angular forewings and scalloped hindwings; deep chocolate-brown to blackish ground colour; each forewing has a wide oblique pale bluish-white band crossing from the leading edge near the tip to the inner margin, narrowing toward the lower edge; forewing apex and outer margin remain dark brown; each hindwing has a broad pale blue-grey median band across the centre, bordered by dark brown at the base and by a wide dark outer border; outer hindwing border contains a faint row of darker submarginal chevrons; body dark brown; antennae black with pale-tipped clubs",
   "similar": "Tanaecia lepidea",
   "difference": "the pale bands are cleaner bluish white and broader, especially on the hindwing, while Tanaecia lepidea is greyer and more evenly brown with less sharply contrasting bands",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: warm orange-brown to tawny upperside with fine darker brown wavy lines and V-marks across both wings, and a narrow pale blue to whitish border along the outer edge of the hindwing; no broad white or blue bands across the wings."
+  ]
  },
  "Delias argenthona": {
   "pose": "open-dorsal",
@@ -7248,7 +7290,10 @@
   "marks": "medium-large gliding butterfly with long forewings and rounded hindwings; ground colour black to very dark brown; forewing with a broad white band made of large rectangular spots crossing the middle from the leading edge to the inner margin, plus three small white subapical spots near the tip; hindwing with a broad continuous white median band from costa to inner margin, a dark outer border, and a fine row of small pale marginal dots; wing margins slightly scalloped; body black above with pale side streaks; antennae black with small clubs",
   "similar": "Neptis hylas",
   "difference": "white band is broader and more continuous across both wings, with fewer thin separated stripes; overall wing shape is larger and more aeroplane-like",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: dark brown upperside with three cream to pale yellow bands, the classic sailer pattern (a broad pale band across the middle of the forewing, a streak below it, and two narrow pale bands across the hindwing); the bands cream-yellow, not bright white."
+  ]
  },
  "Sericinus montela": {
   "pose": "open-dorsal",
@@ -7443,7 +7488,10 @@
   "marks": "medium biblidine with rounded forewings and scalloped hindwings; upperside vivid mandarin orange; forewing has a broad dark brown to black outer border, black costa, and a black apical patch containing three small white subapical spots; orange forewing field has a short dark bar at the end of the cell; hindwing mostly orange with a broad dark brown outer border and a dark brown inner margin; a row of small pale orange crescents sits just inside the hindwing border; body dark brown above; antennae dark with small clubs",
   "similar": "Temenis laothoe",
   "difference": "forewing apex is blackish with distinct small white spots, and the orange field is bordered by broader dark margins; Temenis laothoe is cleaner orange with a more open, less blackened apex",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: upperside dark brown to black with a broad orange band crossing the middle of the forewing and a broad orange patch on the hindwing; not mostly orange."
+  ]
  },
  "Chlosyne hippodrome": {
   "pose": "open-dorsal",
@@ -7451,7 +7499,10 @@
   "marks": "small to medium checkerspot with rounded wings; black-brown ground colour; forewing has a large simple orange patch filling the basal and middle area, cut by black veins, with a curved row of small cream-white spots near the black apex; outer forewing border black with tiny pale marginal dots; hindwing black-brown with a broad orange median band made of rectangular blocks and a single row of small orange crescents along the outer edge; wing fringes checkered pale and dark; body blackish with orange-brown hairs; antennae black with pale-ringed clubs",
   "similar": "Chlosyne lacinia",
   "difference": "dorsal pattern is simpler, with one broad orange hindwing band and fewer cream checks; Bordered Patch has more numerous pale and orange spots in several rows",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: black upperside with a row of small white spots near the forewing tip and a short creamy-white band across the hindwing; no broad orange bands."
+  ]
  },
  "Myscelia cyananthe": {
   "pose": "open-dorsal",
@@ -7518,7 +7569,10 @@
   "marks": "medium-large diadem with rounded wings; velvety black-brown ground colour; forewing with a broad oblique white band running from the leading edge near the middle to the lower outer wing, plus two or three small white spots near the apex; hindwing with a broad white median band across the centre and a row of small white submarginal dots inside the dark border; outer margins dark and slightly scalloped; body black-brown with a few pale dots on the thorax; antennae black with pale-tipped clubs",
   "similar": "Hypolimnas bolina",
   "difference": "has plain white bands across both wings and lacks the male bolina's large blue-violet iridescent patches",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: black-brown upperside with a large white patch on the hindwing and a white band of large spots crossing the forewing, plus rows of small white dots near the edges; the hindwing patch is white, edged softly, and the forewing has a clear diagonal white band."
+  ]
  },
  "Atrytonopsis hianna": {
   "pose": "open-dorsal",
@@ -7590,7 +7644,10 @@
   "marks": "small sulphur with rounded wings; ground colour ghostly chalk-white to very pale lemon; forewing has a dark brown to black apical cap and narrow black outer border, widest at the tip and tapering to the tornus; hindwing nearly plain pale white-yellow with only a very thin dark outer line; no orange patches or dark bars across the middle of the wings; body pale yellow-white with a grey-black thorax; antennae blackish with short clubs",
   "similar": "Eurema daira",
   "difference": "much paler and cleaner, with no orange-yellow basal wash and no strong barred or checkered dark pattern on the hindwing",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: wings pure white to very pale cream with only a narrow black border at the forewing tip; the forewing black tip is small; hindwing white without black edge; not cream-yellow."
+  ]
  },
  "Junonia sophia": {
   "pose": "open-dorsal",
@@ -7600,7 +7657,8 @@
   "difference": "smaller, with much smaller eyespots and a darker forewing apex; lacks the huge peacock-like hindwing eyespots of Junonia almana",
   "drafted": "gpt-5.5",
   "corrections": [
-   "As in the reference photos: dark brown wings with a broad white to cream band across the middle of both wings, orange-red bands near the wing bases, and a row of small orange marks near the outer edge; not an all-orange pansy."
+   "As in the reference photos: dark brown wings with a broad white to cream band across the middle of both wings, orange-red bands near the wing bases, and a row of small orange marks near the outer edge; not an all-orange pansy.",
+   "Little Pansy as in the reference photos: dark brown wings with a broad pale cream to white band crossing the middle of both wings, a narrow orange-red zone at the wing bases, and a row of small dark eyespots near the outer edges; mostly brown and cream, with only a little orange."
   ]
  },
  "Heraclides hectorides": {
@@ -7764,7 +7822,10 @@
   "marks": "medium longwing with long narrow rounded forewings; forewing black on the outer half and along the costa, with an orange basal half crossed by black veins; a broad oblique lemon-yellow band of three connected spots crosses the outer forewing, with two smaller yellow spots nearer the apex; hindwing bright orange with black veins, a black scalloped band just inside the outer edge, and a broad black outer border; wing margins rounded and tail-less; body slender black with yellowish side stripes; antennae long, thin, and black",
   "similar": "Eueides isabella",
   "difference": "forewing outer half is mostly black with a separate oblique yellow band, while Eueides isabella is more continuously orange with heavier black striping and less isolated yellow patching",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: bright orange wings with a narrow black border and a thin black forewing tip; no yellow spots; slender long forewings."
+  ]
  },
  "Hedone praeceps": {
   "pose": "open-dorsal",
@@ -7927,7 +7988,10 @@
   "marks": "small nymphalid with short rounded hindwings and pointed forewing tips; upperside dark chocolate-brown to black; forewing has a shining blue-green basal field filling the inner half and ending in a scalloped edge before the dark outer half, plus two tiny white subapical dots near the tip; hindwing has a broad metallic blue-green central patch from the base to beyond the middle, enclosed by a wide black-brown costa and outer border; outer margins smooth, without tails; body dark with blue-green hairs on thorax; antennae black with small clubs",
   "similar": "Dynamine postverta",
   "difference": "blue-green area is broader and more solid, with only two tiny forewing apical dots instead of larger white bands or patches",
-  "drafted": "gpt-5.5"
+  "drafted": "gpt-5.5",
+  "corrections": [
+   "As in the reference photos: male upperside with a deep blue-green iridescent sheen over most of both wings and a dark brown to black forewing tip with a few small white spots; the blue covers the wings more fully and has a green tint."
+  ]
  },
  "Ypthima ceylonica": {
   "pose": "closed-lateral",
