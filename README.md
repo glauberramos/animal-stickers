@@ -20,10 +20,6 @@ It follows the model of [huashu-bird-sticker](https://github.com/alchaincyf/huas
 
 On iNaturalist, mammal observations are concentrated in few species: the top 100 cover about 73% of research-grade mammal observations and the top 500 about 94%. So the list grows in order of observations, and even a small set fills most of a typical user's mammal collage.
 
-## Butterflies
-
-The same pipeline also makes **1,000 butterfly stickers** for iNaturalist's top 1,000 butterfly species, in [`butterflies/`](butterflies/README.md).
-
 ## What's inside
 
 | | |

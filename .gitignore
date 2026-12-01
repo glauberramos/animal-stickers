@@ -4,4 +4,3 @@
 __pycache__/
 *.tmp
 data/*.lock
-butterflies/data/*.lock
